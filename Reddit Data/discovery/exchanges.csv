@@ -1,0 +1,32 @@
+exchange,role,stratum,t0,criterion,citation,founded,language,variants
+Mt. Gox,case,A,2014-02-07,F1,VERIFY,2010,EN,mtgox;mt_gox;mtgox_
+BitGrail,case,A,2018-02-08,F1,VERIFY,2017,EN/IT,bitgrail
+Cryptopia,case,A,2019-01-15,F1,VERIFY,2014,EN,cryptopia
+QuadrigaCX,case,A,2019-01-28,F1,VERIFY (fraud predates t0; sensitivity analysis),2013,EN,quadriga;quadrigacx
+FCoin,case,A,2020-02-17,F1,VERIFY,2018,ZH,fcoin
+Thodex,case,A,2021-04-21,F1,VERIFY,2017,TR,thodex
+Celsius,case,A,2022-06-12,F1,VERIFY,2017,EN,celsius;celsiusnetwork
+Voyager,case,A,2022-07-01,F1,VERIFY,2018,EN,voyager;voyagerexchange;investvoyager
+FTX,case,A,2022-11-08,F1,VERIFY,2019,EN,ftx;ftx_official;ftxofficial
+BlockFi,case,A,2022-11-10,F1,VERIFY,2017,EN,blockfi
+Bittrex,case,A,2023-05-08,F2,VERIFY (wind-down announced 2023-03-31),2014,EN,bittrex
+OneCoin,lexicon,B,2017-04-01,F3,VERIFY,2014,EN,onecoin
+CentraTech,lexicon,B,2018-04-02,F3,VERIFY,2016,EN,centra;centratech
+Bitfinex,negative,N,2016-08-02,incident,VERIFY,2012,EN,bitfinex;=bitfinex
+Coincheck,negative,N,2018-01-26,incident,VERIFY,2012,EN/JA,coincheck
+Binance,negative,N,2019-05-07,incident,VERIFY,2017,EN,binance;=binance
+KuCoin,negative,N,2020-09-26,incident,VERIFY,2017,EN,kucoin
+Coinbase,pool,P,,,,2012,EN,coinbase
+Kraken,pool,P,,,,2011,EN,kraken;krakensupport
+Bitstamp,pool,P,,,,2011,EN,bitstamp
+Gemini,pool,P,,,,2014,EN,gemini;=gemini
+Poloniex,pool,P,,,,2014,EN,poloniex
+OKX,pool,P,,,,2017,EN,okx;okex
+Huobi,pool,P,,,,2013,EN,huobi
+Gate.io,pool,P,,,,2013,EN,gateio;gate_io
+Crypto.com,pool,P,,,,2016,EN,crypto_com;cryptocom
+Nexo,pool,P,,,,2018,EN,nexo
+Uphold,pool,P,,,,2015,EN,uphold
+Bitpanda,pool,P,,,,2014,EN,bitpanda
+Luno,pool,P,,,,2013,EN,luno
+CEX.IO,pool,P,,,,2013,EN,cexio;cex_io
