@@ -22,7 +22,12 @@ What this proves, concretely (not just claims about it):
      round, using only chain-committed (pseudonymous, masked) updates.
 """
 
-import numpy as np
+try:
+    import numpy as np
+except ModuleNotFoundError as exc:
+    raise SystemExit(
+        "This demo requires NumPy. Install it first with: pip install numpy"
+    ) from exc
 
 from blockchain import Blockchain
 from stealth import ClientIdentity
