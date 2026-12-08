@@ -79,9 +79,9 @@ def candidates(ex):
     return list(out.values())
 
 # ---------- 2. weekly post counts for a subreddit (one call, whole period)
-def weekly(sub):
-    d = cached(f"ts_{sub.lower()}", lambda: get("time_series", {
-        "key": f"r/{sub}/posts/count", "precision": "week", "after": TS_AFTER, "before": TS_BEFORE}))
+def weekly(sub, kind="posts"):
+    d = cached(f"ts_{sub.lower()}" + ("" if kind == "posts" else f"_{kind}"), lambda: get("time_series", {
+        "key": f"r/{sub}/{kind}/count", "precision": "week", "after": TS_AFTER, "before": TS_BEFORE}))
     rows = d.get("data", d) if isinstance(d, dict) else (d or [])
     out = {}
     for r in rows if isinstance(rows, list) else []:
@@ -213,6 +213,28 @@ def agreement(fa, fb):
         for k in dis: w.writerow([*k, a[k], b[k], ""])
     print(f"{len(dis)} disagreements -> discovery_disagreements.csv (fill 'final' together)")
 
+def comments_check():
+    """Data-sufficiency with comments included, for case and negative-arm subreddits (counts only)."""
+    rows = [r for r in csv.DictReader(open("candidates_all.csv", encoding="utf-8"))
+            if r["role"] in ("case", "negative") and int(float(r["posts_total_archive"] or 0)) >= 50]
+    out = []
+    for r in rows:
+        wp, wc = weekly(r["subreddit"]), weekly(r["subreddit"], "comments")
+        both = {t: wp.get(t, 0) + wc.get(t, 0) for t in set(wp) | set(wc)}
+        p52, okp, medp = window_stats(wp, r["t0"])
+        c52, okc, medc = window_stats(wc, r["t0"])
+        b52, okb, medb = window_stats(both, r["t0"])
+        out.append(dict(exchange=r["exchange"], role=r["role"], t0=r["t0"], subreddit=r["subreddit"],
+                        months_before_t0=r["months_before_t0"],
+                        posts_weeks_ge30=okp, posts_median_wk=medp,
+                        comments_weeks_ge30=okc, comments_median_wk=medc,
+                        both_weeks_ge30=okb, both_median_wk=medb))
+        print(f"  {r['exchange']:10s} r/{r['subreddit']:20s} posts {okp:2d}/26 (med {medp:4d})  "
+              f"comments {okc:2d}/26 (med {medc:5d})  both {okb:2d}/26 (med {medb:5d})")
+    with open("sufficiency_with_comments.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, out[0].keys()); w.writeheader(); w.writerows(out)
+    print("-> sufficiency_with_comments.csv")
+
 def probe():
     print(json.dumps(get("subreddits/search", {"subreddit_prefix": "celsius", "limit": 3,
           "fields": "display_name,subscribers,created_utc,public_description"}), indent=1)[:1500])
@@ -225,5 +247,6 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["--probe"]: probe()
     elif a[:1] == ["--sheets"]: sheets()
+    elif a[:1] == ["--comments"]: comments_check()
     elif a[:1] == ["--agreement"]: agreement(a[1], a[2])
     else: run(); sheets()
