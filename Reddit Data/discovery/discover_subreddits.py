@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 BASE = "https://arctic-shift.photon-reddit.com/api"
 CACHE = "discovery_cache"
 PAUSE = 3.0
-TS_AFTER, TS_BEFORE = "2011-01-01", "2024-06-01"
+TS_AFTER, TS_BEFORE = "2011-01-01", "2025-06-01"   # extended to cover WazirX (t0 2024)
 POOL_SAMPLE_YEARS = range(2016, 2024)
 
 def utc(s): return datetime.fromisoformat(s).replace(tzinfo=timezone.utc)
@@ -80,8 +80,17 @@ def candidates(ex):
 
 # ---------- 2. weekly post counts for a subreddit (one call, whole period)
 def weekly(sub, kind="posts"):
-    d = cached(f"ts_{sub.lower()}" + ("" if kind == "posts" else f"_{kind}"), lambda: get("time_series", {
+    base = f"ts_{sub.lower()}" + ("" if kind == "posts" else f"_{kind}")
+    old = os.path.join(CACHE, base + ".json")
+    if os.path.exists(old):                     # series cached before the range was extended to 2025
+        prev = _parse_series(json.load(open(old)))
+        if sum(prev.values()) < 50:             # too small to matter: reuse it instead of re-downloading
+            return prev
+    d = cached(base + "_to2025", lambda: get("time_series", {
         "key": f"r/{sub}/{kind}/count", "precision": "week", "after": TS_AFTER, "before": TS_BEFORE}))
+    return _parse_series(d)
+
+def _parse_series(d):
     rows = d.get("data", d) if isinstance(d, dict) else (d or [])
     out = {}
     for r in rows if isinstance(rows, list) else []:
@@ -141,7 +150,12 @@ def run():
                 pre52 = weeks_ok = med = None
                 share, n = mention_share(sub, variants, [f"{y}-06-01" for y in POOL_SAMPLE_YEARS])
             months_before = round((utc(ex["t0"]) - created).days / 30.4, 1) if ex["t0"] else None
-            auto = (total >= 50 and share is not None and share > 0.5 and
+            # agreed rule (Dec 2026): the name or description identifies the exchange, at least 25% of
+            # sampled posts name it, and the subreddit existed at least 12 months before t0
+            names = {v.replace(" ", "").replace(".", "") for v in variants}
+            ident = any(v and (v in sub.lower() or v in (s.get("public_description") or "").lower().replace(" ", "").replace(".", ""))
+                        for v in names)
+            auto = (total >= 50 and ident and share is not None and share >= 0.25 and
                     (months_before is None or months_before >= 12))
             rows.append(dict(exchange=ex["exchange"], role=ex["role"], t0=ex["t0"], subreddit=sub,
                              created=created.date().isoformat(), months_before_t0=months_before,
@@ -161,7 +175,16 @@ def sheets():
     from openpyxl.worksheet.datavalidation import DataValidation
     rows = list(csv.DictReader(open("candidates_all.csv", encoding="utf-8")))
     rows = [r for r in rows if int(float(r["posts_total_archive"] or 0)) >= 50]
+    allrows = rows
     for coder in ("A", "B"):
+        target = f"coding_{coder}.xlsx"
+        rows = allrows
+        if os.path.exists(target):               # keep existing coding; put only new candidates in a second sheet
+            done = set(_read_coding(target, keep_blank=True))
+            rows = [r for r in allrows if (r["exchange"], r["subreddit"]) not in done]
+            target = f"coding_{coder}_new.xlsx"
+            if not rows:
+                print(f"{coder}: no new candidates"); continue
         wb = Workbook(); ws = wb.active; ws.title = "Candidates"
         cols = list(rows[0].keys()) + ["keep (Y/N)", "reason"]
         for j, c in enumerate(cols, 1):
@@ -183,21 +206,26 @@ def sheets():
             "Write a short reason for every N (e.g. 'generic trading', 'unrelated: temperature', 'fan/meme sub').",
             "If two subreddits are both the exchange's community, keep both.",
             "Code independently; do not compare with the other coder until both are done.",
-            "Column passes_auto_rules = Y means: >= 50 posts, > 50% of sampled posts name the exchange,",
-            "and the subreddit existed >= 12 months before t0. It is a hint, not the decision."], 1):
+            "Column passes_auto_rules = Y means: >= 50 posts, the name or description identifies the exchange,",
+            ">= 25% of sampled posts name it, and the subreddit existed >= 12 months before t0. A hint, not the decision."], 1):
             g.cell(i, 1, line).font = Font(name="Arial", bold=(i == 1))
         g.column_dimensions["A"].width = 120
-        wb.save(f"coding_{coder}.xlsx")
-    print(f"{len(rows)} candidates -> coding_A.xlsx, coding_B.xlsx")
+        wb.save(target)
+        print(f"{coder}: {len(rows)} candidates -> {target}")
+
+def _read_coding(f, keep_blank=False):
+    from openpyxl import load_workbook
+    out = {}
+    for path in (f, f.replace(".xlsx", "_new.xlsx")):   # the main sheet plus any later additions
+        if not os.path.exists(path): continue
+        ws = load_workbook(path, data_only=True)["Candidates"]
+        h = [c.value for c in ws[1]]
+        for r in ws.iter_rows(min_row=2, values_only=True):
+            out[(r[h.index("exchange")], r[h.index("subreddit")])] = r[h.index("keep (Y/N)")]
+    return out
 
 def agreement(fa, fb):
-    from openpyxl import load_workbook
-    def read(f):
-        ws = load_workbook(f, data_only=True)["Candidates"]
-        h = [c.value for c in ws[1]]
-        return {(r[h.index("exchange")], r[h.index("subreddit")]): r[h.index("keep (Y/N)")]
-                for r in ws.iter_rows(min_row=2, values_only=True)}
-    a, b = read(fa), read(fb)
+    a, b = _read_coding(fa), _read_coding(fb)
     keys = [k for k in a if a[k] in ("Y", "N") and b.get(k) in ("Y", "N")]
     if not keys:
         print(f"No rows coded by both yet (coder A: {sum(v in ('Y','N') for v in a.values())} rows, "
@@ -228,9 +256,12 @@ def comments_check():
                         months_before_t0=r["months_before_t0"],
                         posts_weeks_ge30=okp, posts_median_wk=medp,
                         comments_weeks_ge30=okc, comments_median_wk=medc,
-                        both_weeks_ge30=okb, both_median_wk=medb))
-        print(f"  {r['exchange']:10s} r/{r['subreddit']:20s} posts {okp:2d}/26 (med {medp:4d})  "
-              f"comments {okc:2d}/26 (med {medc:5d})  both {okb:2d}/26 (med {medb:5d})")
+                        both_weeks_ge30=okb, both_median_wk=medb,
+                        # agreed rule (Dec 2026): posts + comments >= 30 in every one of the 26 weeks
+                        passes_activity_rule="Y" if okb == 26 else "N"))
+        print(f"  {r['exchange']:10s} r/{r['subreddit']:22s} posts {okp:2d}/26 (med {medp:4d})  "
+              f"comments {okc:2d}/26 (med {medc:5d})  both {okb:2d}/26 (med {medb:5d})  "
+              f"{'PASS' if okb == 26 else 'fail'}")
     with open("sufficiency_with_comments.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, out[0].keys()); w.writeheader(); w.writerows(out)
     print("-> sufficiency_with_comments.csv")

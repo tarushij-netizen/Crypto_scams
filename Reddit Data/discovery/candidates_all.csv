@@ -1,5 +1,5 @@
 exchange,role,t0,subreddit,created,months_before_t0,subscribers_now,posts_total_archive,posts_52w_before_t0,weeks_ge30_of_26,median_posts_week_26w,mention_share,mention_sample_n,passes_auto_rules,description
-Mt. Gox,case,2014-02-07,mtgoxinsolvency,2014-02-25,-0.6,11880,7863,0,0,0,0.62,500,N,MtGoxInsolvency is the sub for those affected by the failure of MtGox and who are now part of the formal MtGox Insolvency process being run out of Tokyo through the Japanese court system.
+Mt. Gox,case,2014-02-07,mtgoxinsolvency,2014-02-25,-0.6,11880,9608,0,0,0,0.62,500,N,MtGoxInsolvency is the sub for those affected by the failure of MtGox and who are now part of the formal MtGox Insolvency process being run out of Tokyo through the Japanese court system.
 Mt. Gox,case,2014-02-07,mtgoxnft_public,2022-04-04,-98.0,191,0,,,,,0,N,"This subreddit is dedicated to all former MTGOX users who claimed or consider to claim their MtgoxNFT from mtgoxnft.net.
 Its purpose is to gather a community around these users who want to build something new upon the Mtgox disaster.
 Let's talk together about what we should do!"
@@ -16,7 +16,7 @@ Both Japanese and English posts are welcomed.
 
 Any negative posts to creditors will be secluded and checked if it is a delaying action o"
 BitGrail,case,2018-02-08,BitGrailExchange,2018-01-18,0.7,1903,1598,800,3,0,0.5,500,N,
-Cryptopia,case,2019-01-15,Cryptopia,2014-02-28,58.6,6922,4238,1618,0,5,0.55,500,Y,Subreddit discussing Cryptopia or anything related to Cryptopia. 
+Cryptopia,case,2019-01-15,Cryptopia,2014-02-28,58.6,6922,4758,1618,0,5,0.55,500,Y,Subreddit discussing Cryptopia or anything related to Cryptopia. 
 Cryptopia,case,2019-01-15,cryptopia_land,2021-08-17,-31.1,2083,0,,,,,0,N,"Cryptopia Land is a blockchain based, real economy, play2earn game."
 Cryptopia,case,2019-01-15,Cryptopia_Official,2022-03-02,-37.6,250,0,,,,,0,N,"Cryptopia is an independent city-state society based on the blockchain, where citizens can buy, sell, vote, and perform other essential activities using a safe, secure, and transparent system."
 Cryptopia,case,2019-01-15,CryptopiaOfficial,2018-09-18,3.9,89,0,,,,,0,N,"The Official, monitored Cryptopia Exchange subreddit.
@@ -30,7 +30,7 @@ Cryptopia,case,2019-01-15,Cryptopia_World,2021-09-27,-32.5,55,0,,,,,0,N,"Cryptop
 Cryptopia,case,2019-01-15,CryptopiaShow,2025-01-04,-71.8,4,0,,,,,0,N,The offical subreddit for all things Cryptopia (formally Continuity Discharge) and other things we yap about
 Cryptopia,case,2019-01-15,Cryptopia_OFCL,2023-01-20,-48.3,1,0,,,,,0,N,
 Cryptopia,case,2019-01-15,CryptopiaWorld,2021-09-27,-32.5,1,0,,,,,0,N,
-QuadrigaCX,case,2019-01-28,QuadrigaCX,2014-02-10,59.6,6040,7208,2916,12,29,0.43,500,N,"QuadrigaCX - believed to be Canada's largest bitcoin exchange. Currently in bankruptcy. Hundreds of millions of dollars, the life savings and hard work of thousands of Canadians, are missing. Join our community to share stories, meet other affected users, get help with claim filing, or receive updat"
+QuadrigaCX,case,2019-01-28,QuadrigaCX,2014-02-10,59.6,6040,7238,2916,12,29,0.43,500,Y,"QuadrigaCX - believed to be Canada's largest bitcoin exchange. Currently in bankruptcy. Hundreds of millions of dollars, the life savings and hard work of thousands of Canadians, are missing. Join our community to share stories, meet other affected users, get help with claim filing, or receive updat"
 QuadrigaCX,case,2019-01-28,QuadrigaCX2,2019-02-01,-0.2,1761,0,,,,,0,N,Made in the case /r/QuadrigaCX is locked or deleted
 QuadrigaCX,case,2019-01-28,QuadrigaInitiative,2019-07-22,-5.8,386,0,,,,,0,N,"EIR is an early-stage community initiative exploring better ways to prevent financial fraud, support people affected by financial loss, and create pathways toward recovery and restoration.
 https://quadrigainitiative.com/?r=90"
@@ -39,7 +39,7 @@ QuadrigaCX,case,2019-01-28,QuadrigacxCustomers,2019-02-03,-0.2,54,0,,,,,0,N,"Sub
 "
 FCoin,case,2020-02-17,FCoin_Official,2018-07-24,18.8,386,0,,,,,0,N,FCoin is the world’s first transparent digital asset trading platform and will distribute 80% of its revenue to FT holders.
 FCoin,case,2020-02-17,fcoins,2022-06-22,-28.2,1,0,,,,,0,N,
-Celsius,case,2022-06-12,CelsiusNetwork,2017-09-16,56.9,54304,35969,10448,26,141,0.53,500,Y,"Previously the subreddit of the now-bankrupt firm, Celsius Network.
+Celsius,case,2022-06-12,CelsiusNetwork,2017-09-16,56.9,54304,37263,10448,26,141,0.53,500,Y,"Previously the subreddit of the now-bankrupt firm, Celsius Network.
 
 
 The moderation team's goal is to be a source of unbiased, reliable information for those navigating the bankruptcy process.
@@ -76,8 +76,8 @@ Quem estiver interessado em se inscrever e receber 50$ em Bitcoin, basta inscrev
 Celsius,case,2022-06-12,CelsiusUCCRepeater,2023-02-19,-8.3,1,0,,,,,0,N,
 Celsius,case,2022-06-12,CelsiusDating,2025-10-25,-40.5,1,0,,,,,0,N,Discussing the dating app Celsius: Next Degree Dating.
 Celsius,case,2022-06-12,celsius_stretto_usd,2024-03-23,-21.4,0,0,,,,,0,N,Looking for some help here. Has anyone else gotten an email from stretto/celsius saying that their distribution check has been sent but you still haven't received it? I received such an email March 15th (a week ago) but have not received anything in the mail and am not confident I will.  It should h
-Voyager,case,2022-07-01,voyager,2011-06-19,132.5,54631,6587,956,0,16,0.32,500,N,"Welcome to the official (technically) Star Trek: Voyager subreddit! This subreddit exists so that we fans of the show can talk about it and its characters and themes! This is an inclusive, safe environment for Trekkies who love our little Intrepid-class ship! Welcome, and have a nice visit!"
-Voyager,case,2022-07-01,VoyagerExchange,2018-12-29,42.1,10179,5758,1278,0,16,0.48,500,N,Voyager Exchange unofficial community
+Voyager,case,2022-07-01,voyager,2011-06-19,132.5,54631,8324,956,0,16,0.32,500,Y,"Welcome to the official (technically) Star Trek: Voyager subreddit! This subreddit exists so that we fans of the show can talk about it and its characters and themes! This is an inclusive, safe environment for Trekkies who love our little Intrepid-class ship! Welcome, and have a nice visit!"
+Voyager,case,2022-07-01,VoyagerExchange,2018-12-29,42.1,10179,5986,1278,0,16,0.48,500,Y,Voyager Exchange unofficial community
 Voyager,case,2022-07-01,VoyagersofNera,2023-12-06,-17.2,1164,0,,,,,0,N,We’re a coop survival crafting game in the magical world of Nera.  
 Voyager,case,2022-07-01,VoyagerStock,2021-04-13,14.6,1138,0,,,,,0,N,"A subreddit dedicated to Voyager Digital stock-centric (OTCMKTS:VYGVQ / TSX:VOYG) discussions, focusing on market news, forecasts, partnerships, and product or service announcements. Related wealth management, FinTech, macroeconomic trends, and cryptocurrency platform discussions welcome. Opinions a"
 Voyager,case,2022-07-01,VoyagerCrypto,2021-02-12,16.5,892,0,,,,,0,N,Voyager Crypto is a place for people to discuss crypto and share there thoughts on the crypto market. Sadly voyager crypto has went bankrupt and is currently in the process of being bought out.
@@ -183,7 +183,7 @@ FTX,case,2022-11-08,FTXUsStocks,2022-03-31,7.3,1,0,,,,,0,N,
 FTX,case,2022-11-08,FTXBITGoscam,2025-06-01,-30.8,1,0,,,,,0,N,"FTX / BITCo community 
 crypto scams"
 FTX,case,2022-11-08,ftxbankruptc,2022-11-26,-0.6,1,0,,,,,0,N,
-BlockFi,case,2022-11-10,blockfi,2018-07-24,51.6,28984,13886,2525,6,17,0.52,500,Y,"A subreddit dedicated to discussion of BlockFi, a bankrupt crypto lender.
+BlockFi,case,2022-11-10,blockfi,2018-07-24,51.6,28984,15313,2525,6,17,0.52,500,Y,"A subreddit dedicated to discussion of BlockFi, a bankrupt crypto lender.
 
 (Please note that this subreddit is not affiliated with BlockFi.)"
 BlockFi,case,2022-11-10,BlockFiBankruptcy,2022-11-28,-0.6,712,0,,,,,0,N,
@@ -214,7 +214,7 @@ BlockFi,case,2022-11-10,blockfights,2026-05-22,-42.4,1,0,,,,,0,N,"The home of BL
 BlockFi,case,2022-11-10,blockfibankruptme,2023-08-31,-9.7,1,0,,,,,0,N,
 BlockFi,case,2022-11-10,BlockFi_help_needed,2022-04-06,7.1,0,0,,,,,0,N,
 BlockFi,case,2022-11-10,BlockFinotofficial,2022-11-28,-0.6,0,0,,,,,0,N,
-Bittrex,case,2023-05-08,Bittrex,2014-07-16,105.8,9228,6631,481,3,6,0.36,500,N,Bittrex is a US-based cryptocurrency exchange.
+Bittrex,case,2023-05-08,Bittrex,2014-07-16,105.8,9228,6914,481,3,6,0.36,500,Y,Bittrex is a US-based cryptocurrency exchange.
 Bittrex,case,2023-05-08,BittrexScam,2017-11-22,65.5,451,0,,,,,0,N,"We talk here about what can be done about the Bittrex issues, what we know, how we can get support to respond, and the like"
 Bittrex,case,2023-05-08,bittrex_trading,2017-09-29,67.3,222,0,,,,,0,N,"A place to discuss news, topics, events surrounding the Bittrex Cryptocurrency Exchange
 
@@ -240,15 +240,15 @@ Bitfinex,negative,2016-08-02,Bitfinexissue,2025-05-22,-105.8,1,0,,,,,0,N,All Pro
 Bitfinex,negative,2016-08-02,Bitfinexkyc,2025-05-22,-105.8,1,0,,,,,0,N,All problems with bitfinex
 Bitfinex,negative,2016-08-02,Bitfinex_Exchange,2020-07-16,-47.5,1,0,,,,,0,N,"The original Bitfinex exchange subreddit is locked for new posts - This subreddit is dedicated to an open discussion of the Bitfinex cryptocurrency exchange and related news, asset listings and more."
 Coincheck,negative,2018-01-26,coincheck,2017-07-02,6.8,92,0,,,,,0,N,
-Binance,negative,2019-05-07,binance,2017-07-01,22.2,941602,140631,7117,26,118,0.55,500,Y,"A place to interact with the community, and discuss all things crypto and Binance! 
+Binance,negative,2019-05-07,binance,2017-07-01,22.2,941602,140683,7117,26,118,0.55,500,Y,"A place to interact with the community, and discuss all things crypto and Binance! 
 "
-Binance,negative,2019-05-07,BinanceCrypto,2022-11-12,-42.3,77130,483,0,0,0,0.11,500,N,"Welcome to our subreddit! This is an UNOFFICIAL
+Binance,negative,2019-05-07,BinanceCrypto,2022-11-12,-42.3,77130,810,0,0,0,0.11,500,N,"Welcome to our subreddit! This is an UNOFFICIAL
  Binance group for Binance members!"
-Binance,negative,2019-05-07,BinanceUS,2019-09-17,-4.4,25348,10447,0,0,0,0.53,500,N,Access 190+ cryptocurrencies and explore the world of Web3 with confidence. U.S. regulated. Trusted by millions.
+Binance,negative,2019-05-07,BinanceUS,2019-09-17,-4.4,25348,13598,0,0,0,0.53,500,N,Access 190+ cryptocurrencies and explore the world of Web3 with confidence. U.S. regulated. Trusted by millions.
 Binance,negative,2019-05-07,BinanceTrading,2017-12-24,16.4,16567,52041,624,3,1,0.79,500,Y,"BinanceTrading is the perfect place for crypto enthusiasts, newbies, and true crypto degens. Share advice, tips, and thoughts on market conditions and news. Learn, grow, and help others with the most relevant trading insights."
-Binance,negative,2019-05-07,BinanceSmartChain,2020-09-12,-16.3,15377,6548,0,0,0,0.58,500,N,Binance Smart Chain Reddit Community | Unofficial Community not managed by Binance.com | BNB Chain
+Binance,negative,2019-05-07,BinanceSmartChain,2020-09-12,-16.3,15377,6813,0,0,0,0.58,500,N,Binance Smart Chain Reddit Community | Unofficial Community not managed by Binance.com | BNB Chain
 Binance,negative,2019-05-07,BinanceReferralCodes_,2022-11-07,-42.1,5975,249,0,0,0,0.11,500,N,Welcome to the sub! This is a community driven sub and is an unoffical sub! (Use Binance Referral Code REDDIT20 and save 20% on fees!)
-Binance,negative,2019-05-07,BinanceMoonRocks,2021-06-06,-25.1,5582,1354,0,0,0,0.1,500,N,"a place to find daily low gem, rare tokens and shitcoins for 100X "
+Binance,negative,2019-05-07,BinanceMoonRocks,2021-06-06,-25.1,5582,1356,0,0,0,0.1,500,N,"a place to find daily low gem, rare tokens and shitcoins for 100X "
 Binance,negative,2019-05-07,BinanceChainLowTAX,2022-08-19,-39.5,5249,13,,,,,0,N,"Crypto BSC Chain Caller Telegram Channels. 
 
 Early support Best GEM pinned & notifications on for best results 📣
@@ -395,11 +395,11 @@ Binance,negative,2019-05-07,BinanceReferralCode,2021-01-23,-20.7,2,0,,,,,0,N,
 Binance,negative,2019-05-07,binancerefferal,2021-12-07,-31.1,2,0,,,,,0,N,
 Binance,negative,2019-05-07,Binance_uncensored,2021-08-31,-27.9,2,0,,,,,0,N,"New community, created for users of Binance to discuss and help each other without censorship of the official Binance community. Scammers and spammers will be banned and reported to Reddit."
 Binance,negative,2019-05-07,BinanceIssues,2018-03-07,14.0,2,0,,,,,0,N,Anyone else having issues with withdrawing there crypto from Binance?
-KuCoin,negative,2020-09-26,kucoin,2017-09-26,36.0,147131,81509,2581,26,64,0.72,500,Y,"Material on this page is directed only at persons outside of the UK, and must not be acted upon by persons in the UK.
+KuCoin,negative,2020-09-26,kucoin,2017-09-26,36.0,147131,89560,2581,26,64,0.72,500,Y,"Material on this page is directed only at persons outside of the UK, and must not be acted upon by persons in the UK.
 
 Leading crypto platform built on trust. 
 Learn more: www.kucoin.com"
-KuCoin,negative,2020-09-26,KuCoinTradingBot,2021-02-07,-4.4,7063,2063,0,0,0,0.19,500,N,"This unofficial subreddit is set to discuss the newly launched KuCoin Trading bot. Members are invited to test, discuss, and give feedback about this trading bot, welcome aboard."
+KuCoin,negative,2020-09-26,KuCoinTradingBot,2021-02-07,-4.4,7063,2299,0,0,0,0.19,500,N,"This unofficial subreddit is set to discuss the newly launched KuCoin Trading bot. Members are invited to test, discuss, and give feedback about this trading bot, welcome aboard."
 KuCoin,negative,2020-09-26,KucoinCommunity,2022-11-29,-26.2,3248,0,,,,,0,N,"Welcome to the sub! If you're looking for a KuCoin Referral Code, use REDDIT20 to get 20% OFF trading fees!"
 KuCoin,negative,2020-09-26,KuCoinMoonshots,2021-06-26,-9.0,1592,0,,,,,0,N,"Welcome to KCC (KuCoin Community Chain) Moonshots! Feel free to share your tokens. Read rules before posting.
 
@@ -470,10 +470,10 @@ Welcome to KuCoin Victims EU – the community for European users affected by:
 📢 We’re organizing a Europe-wide response:
 ✔️ Sharing cases & evide"
 KuCoin,negative,2020-09-26,KuCoin_Scam,2024-12-10,-50.6,0,0,,,,,0,N,Since the mods at KuCoin are deleting posts left and right I'm obliged to start this community in order to tell others of not only their unethical business practices but also a place where people can see what's happening for themselves and perhaps save themselves a lot of money and stress.
-Coinbase,pool,,Coinbase,2013-03-21,,466880,174894,,,,0.51,800,Y,"Building the future of finance for you and your agents.
+Coinbase,pool,,Coinbase,2013-03-21,,466880,202249,,,,0.51,800,Y,"Building the future of finance for you and your agents.
 
 Welcome to the official Coinbase subreddit: a place for investors and the crypto-curious to talk shop, explore our products, and compare notes. For support, message u/coinbasesupport."
-Coinbase,pool,,CoinbaseInvestors,2021-03-08,,7507,1742,,,,0.41,800,N,"This subreddit is dedicated to those that use the Coinbase platform - Coinbase, Coinbase Pro, and Coinbase Wallet - for investing in cryptocurrencies. If you're looking for Coinbase support, please visit the /r/Coinbase subreddit."
+Coinbase,pool,,CoinbaseInvestors,2021-03-08,,7507,2227,,,,0.41,800,Y,"This subreddit is dedicated to those that use the Coinbase platform - Coinbase, Coinbase Pro, and Coinbase Wallet - for investing in cryptocurrencies. If you're looking for Coinbase support, please visit the /r/Coinbase subreddit."
 Coinbase,pool,,Coinbase_Referrals,2019-07-24,,5393,0,,,,,0,N,"Post your cryptocurrency referrals links here! All may it be from Coinbase, Binance, kraken or crypto.com all referrals are welcome to be shared."
 Coinbase,pool,,CoinbaseEarn,2019-07-27,,5162,0,,,,,0,N,"A place for people to post their Coinbase Earn referral links and quests.
 
@@ -575,17 +575,17 @@ Coinbase,pool,,Coinbasehelpline,2021-07-18,,1,0,,,,,0,N,
 Coinbase,pool,,CoinbaseFees,2024-03-23,,1,0,,,,,0,N,
 Coinbase,pool,,coinbasedsds,2025-05-13,,1,0,,,,,0,N,https://otx.alienvault.com/pulse/6822dd19d865c032835717c8
 Coinbase,pool,,CoinbaseReferralCode,2024-01-14,,0,0,,,,,0,N,
-Kraken,pool,,Kraken,2010-05-29,,46102,12974,,,,0.43,800,N,"Kraken by Payward. Own the power of your money.
+Kraken,pool,,Kraken,2010-05-29,,46102,15533,,,,0.43,800,Y,"Kraken by Payward. Own the power of your money.
 
 The official r/Kraken community: crypto, stocks, futures, staking and more since 2011. Share strategy, ask questions, get product updates.
 
 Official support: u/krakensupport"
-Kraken,pool,,KrakenSupport,2017-03-17,,30436,15425,,,,0.5,800,N,"Kraken Exchange's official community for general questions and basic account assistance.
+Kraken,pool,,KrakenSupport,2017-03-17,,30436,22063,,,,0.5,800,Y,"Kraken Exchange's official community for general questions and basic account assistance.
 
 Not investment advice. Crypto trading involves risk of loss."
 Kraken,pool,,KrakenStockResearch,2025-01-14,,14513,0,,,,,0,N,"DDs, rumours, speculation and investigative journalism on the stock market, just remember that no publication or commentary represents an investment recommendation or financial advice: they are only OPINIONS based on RESEARCH.
 "
-Kraken,pool,,KrakenRobotics,2020-10-11,,12732,407,,,,0.59,800,Y,"Kraken Robotics Inc. is a marine technology company engaged in the design, development and marketing of advanced sensors, software and underwater robotics for Unmanned Maritime Vehicles used in military and commercial applications.
+Kraken,pool,,KrakenRobotics,2020-10-11,,12732,582,,,,0.59,800,Y,"Kraken Robotics Inc. is a marine technology company engaged in the design, development and marketing of advanced sensors, software and underwater robotics for Unmanned Maritime Vehicles used in military and commercial applications.
 https://krakenrobotics.com/"
 Kraken,pool,,KrakenRoboticsInc,2025-06-15,,487,0,,,,,0,N,"***Free speech is permitted here***
 Kraken Robotics Inc. is a Canadian marine tech company specializing in sonar, batteries, and underwater robotics for military and commercial use. Key innovations include AquaPix MINSAS sonar, SeaPower deep-sea batteries, KATFISH seabed mapper, and LARS launch syst"
@@ -687,20 +687,20 @@ Kraken,pool,,KrakenInvites,2026-08-24,,1,0,,,,,0,N,Share and find invite codes f
 Kraken,pool,,Krakens_and_sirens,2025-06-25,,0,0,,,,,0,N,Community dedicated to the Krakens and Sirens fandom/Ruby Gillman Teenage Kraken
 Kraken,pool,,Krakens_y_Sirenas_Esp,2023-08-05,,0,0,,,,,0,N,"Un reddit para la gente de habla hispana que gusta de Krakens y Sirenas: Conoce a los Gillman, o Ruby Gillman: Teenage Kraken en inglés."
 Kraken,pool,,KrakensDmsAndStuff,2021-02-02,,0,0,,,,,0,N,"im just throwing my creepy dms here, post whatever you like idgaf"
-Bitstamp,pool,,Bitstamp,2013-08-26,,5930,5916,,,,0.52,800,Y,"Bitcoin exchange Bitstamp, unlike the other exchange subs, this one is not controlled by the company"
-Bitstamp,pool,,BitstampOfficial,2017-08-16,,2304,1245,,,,0.43,800,N,Welcome to /r/BitstampOfficial - official subreddit of Bitstamp by Robinhood - the world’s longest-standing cryptocurrency exchange - original since 2011. A place for our community to connect and grow. Fostering communication between our team and customers.
+Bitstamp,pool,,Bitstamp,2013-08-26,,5930,6131,,,,0.52,800,Y,"Bitcoin exchange Bitstamp, unlike the other exchange subs, this one is not controlled by the company"
+Bitstamp,pool,,BitstampOfficial,2017-08-16,,2304,1619,,,,0.43,800,Y,Welcome to /r/BitstampOfficial - official subreddit of Bitstamp by Robinhood - the world’s longest-standing cryptocurrency exchange - original since 2011. A place for our community to connect and grow. Fostering communication between our team and customers.
 Bitstamp,pool,,BitstampScam,2025-03-14,,6,0,,,,,0,N,bitstamp scam exposed
-Gemini,pool,,GeminiAI,2023-05-11,,420065,281,,,,0.82,800,Y,"Gemini AI is a neural network that has been trained on a massive dataset of text and code. This dataset includes books, articles, code repositories, and other forms of text.
+Gemini,pool,,GeminiAI,2023-05-11,,420065,5190,,,,0.82,800,Y,"Gemini AI is a neural network that has been trained on a massive dataset of text and code. This dataset includes books, articles, code repositories, and other forms of text.
 https://www.youtube.com/watch?v=_TVnM9dmUSk"
-Gemini,pool,,Gemini,2008-08-16,,51096,14871,,,,0.58,800,Y,"Gemini is a digital asset exchange and custodian that allows customers to buy, sell, and store digital currencies. 
+Gemini,pool,,Gemini,2008-08-16,,51096,17746,,,,0.58,800,Y,"Gemini is a digital asset exchange and custodian that allows customers to buy, sell, and store digital currencies. 
 
 This is not about the horoscope!"
 Gemini,pool,,Gemini_Notebook,2026-07-19,,30490,0,,,,,0,N,"Community focused on Google Gemini and NotebookLM. Primary audience includes AI enthusiasts, students, researchers, developers, knowledge workers, and productivity users. Content should prioritize tutorials, workflows, comparisons, prompts, experiments, news, troubleshooting, case studies, education"
-Gemini,pool,,geminis,2019-12-22,,16093,2152,,,,0.66,800,Y,Mercury Peaks • Surreal Mystiques • Late-Night Geeks
+Gemini,pool,,geminis,2019-12-22,,16093,4136,,,,0.66,800,Y,Mercury Peaks • Surreal Mystiques • Late-Night Geeks
 Gemini,pool,,GeminiNotebookLM,2026-07-19,,14300,0,,,,,0,N,"The largest community dedicated to Google Gemini, NotebookLM, AI research, prompts, workflows, tutorials, news, and real-world use cases. Share discoveries, ask questions, showcase projects, and stay up to date with everything related to Gemini and NotebookLM."
 Gemini,pool,,GeminiNotebookAI,2026-07-19,,7105,0,,,,,0,N,"A community for Google Gemini Notebook (formerly NotebookLM) users. Share AI research workflows, prompting guides, study templates, and troubleshoot context limits to optimize productivity."
 Gemini,pool,,GeminiCLI,2025-06-25,,7042,0,,,,,0,N,"Discuss features, share tips, troubleshoot issues, and connect with other users leveraging the power of Gemini from their command line."
-Gemini,pool,,GeminiJets,2013-07-13,,6713,1544,,,,0.29,800,N,"hello and welcome to Gemini Jets! this is a Subreddit for all those who love collectible die cast airplanes, not limited to Gemini jets."
+Gemini,pool,,GeminiJets,2013-07-13,,6713,2342,,,,0.29,800,Y,"hello and welcome to Gemini Jets! this is a Subreddit for all those who love collectible die cast airplanes, not limited to Gemini jets."
 Gemini,pool,,GeminiFeedback,2026-02-03,,6159,0,,,,,0,N,"Share rants, quick complaints, or constructive feedback about Gemini. For curated discussion, see r/GeminiAIConstructive. For general topics you can visit r/GeminiAI."
 Gemini,pool,,GeminiJailbreak,2025-04-10,,6117,0,,,,,0,N,GeminiJailbreak
 Gemini,pool,,Geminitay,2021-01-27,,2424,0,,,,,0,N,Welcome to the unofficial subreddit for the Canadian Minecraft YouTuber geminitay
@@ -838,7 +838,7 @@ A creative space to explore and share AI image prompts for Google Gemini.
 Gemini,pool,,GeminiAIvideo,2024-07-22,,2,0,,,,,0,N,
 Gemini,pool,,GeminiBonus,2021-05-23,,2,0,,,,,0,N,Join to see bonus links for the Crypo Exchange Gemini and get free Bitcoin for joining!
 Gemini,pool,,GeminiDiffusion,2025-05-25,,2,0,,,,,0,N,"Welcome to r/GeminiDiffusion — the official unofficial community for Google’s next-gen AI model blending Gemini’s power with advanced diffusion techniques. Discuss updates, share generations, explore use cases, prompt tips, and push the limits of creative AI. Whether you're an artist, developer, or "
-Poloniex,pool,,PoloniexForum,2017-05-18,,3723,3824,,,,0.47,800,N,"An open community to discuss Poloniex trading, and anything else about cryptocurrency. Not affiliated with Poloniex, Inc this is an unofficial form to post your issues and experiences with Poloniex.
+Poloniex,pool,,PoloniexForum,2017-05-18,,3723,3887,,,,0.47,800,Y,"An open community to discuss Poloniex trading, and anything else about cryptocurrency. Not affiliated with Poloniex, Inc this is an unofficial form to post your issues and experiences with Poloniex.
 
 https://poloniex.com/signup?c=6FBXCLHJ
 
@@ -849,7 +849,7 @@ Poloniex,pool,,poloniexlendingbot,2016-09-28,,201,0,,,,,0,N,"Discussion about Po
 Poloniex,pool,,PoloniexFairFund,2023-03-02,,12,0,,,,,0,N,
 Poloniex,pool,,Poloniex_official,2022-09-15,,2,0,,,,,0,N,
 Poloniex,pool,,PoloniexReferralCodes,2022-12-01,,1,0,,,,,0,N,
-OKX,pool,,OKX,2022-01-18,,11158,5109,,,,0.81,800,Y,"At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted bra"
+OKX,pool,,OKX,2022-01-18,,11158,5726,,,,0.81,800,Y,"At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted bra"
 OKX,pool,,OKXCommunity,2022-11-29,,1931,0,,,,,0,N,Welcome to the sub! This is a community driven sub and is an unoffical sub!
 OKX,pool,,OKXReferralCode,2022-10-25,,1483,0,,,,,0,N,"Community hub for OKX referral codes, promos, and signup bonuses. Use OKX Referral Code REDDIT15 to get 15% OFF."
 OKX,pool,,OkX_WithdrawalHell,2023-05-01,,150,0,,,,,0,N,"This sub is for open discussion of the illegal withdrawal blocking actions by OkX to steal user funds, beginning in Mar-Apr 2023. If regulators will not get involved, the next step will be a class action lawsuit.
@@ -896,13 +896,13 @@ Huobi,pool,,huobiexchange,2021-05-26,,1,0,,,,,0,N,.
 Huobi,pool,,HuobiGlobalSpanish,2022-05-22,,1,0,,,,,0,N,
 Huobi,pool,,HuobiEU,2021-06-15,,1,0,,,,,0,N,"A subreddit for crypto news, token listings and experiences with the Huobi Exchange with a focus on users in the UK and the EU. https://t.me/HuobiGlobal_UK"
 Huobi,pool,,HuobiReferralCode,2023-03-05,,1,0,,,,,0,N,Huobi Referral Code
-Gate.io,pool,,GateioExchange,2018-12-05,,38065,8325,,,,0.41,800,N,"Official community for anyone using Gate — or thinking about it.
+Gate.io,pool,,GateioExchange,2018-12-05,,38065,10003,,,,0.41,800,Y,"Official community for anyone using Gate — or thinking about it.
 Markets, products, announcements, and real trading talk. Newcomers welcome."
 Gate.io,pool,,gateio,2018-01-25,,55,0,,,,,0,N,
 Gate.io,pool,,gateiopumpevents,2022-02-02,,2,0,,,,,0,N,
 Gate.io,pool,,GateioRefferal,2021-05-27,,2,0,,,,,0,N,This community will grant you the best referrals to start your crypto trading!
 Gate.io,pool,,GateioOfficial,2021-09-17,,1,0,,,,,0,N,
-Crypto.com,pool,,Crypto_com,2018-07-06,,250183,129116,,,,0.31,800,N,"Crypto.com is the best place to buy, sell, and pay with crypto. Crypto.com serves over 100 million customers today, with the world’s fastest growing crypto app, along with the Crypto.com Visa Card — the world’s most widely available crypto card, the Crypto.com Exchange and Crypto.com DeFi Wallet. FA"
+Crypto.com,pool,,Crypto_com,2018-07-06,,250183,139203,,,,0.31,800,Y,"Crypto.com is the best place to buy, sell, and pay with crypto. Crypto.com serves over 100 million customers today, with the world’s fastest growing crypto app, along with the Crypto.com Visa Card — the world’s most widely available crypto card, the Crypto.com Exchange and Crypto.com DeFi Wallet. FA"
 Crypto.com,pool,,Crypto_com_users,2020-07-27,,1059,0,,,,,0,N,"Crypto.com, the pioneering payments and cryptocurrency platform.
 
 This is an unofficial community for users and potential users to talk about cripto.com (CDC), express their concerns, disappointments, good or bad experiences without censor from the company.
@@ -998,8 +998,8 @@ Crypto.com,pool,,cryptocompetency,2025-11-02,,1,0,,,,,0,N,anyone in the Kingston
 Crypto.com,pool,,cryptocom_referral,2023-01-02,,0,0,,,,,0,N,"Welcome to my crypto.com referral page where all of the cro family can list their referral codes or anything crypto.com related 
 "
 Crypto.com,pool,,cryptocommunismnow,2021-12-26,,0,0,,,,,0,N,
-Nexo,pool,,Nexo,2014-10-02,,45998,22653,,,,0.69,800,Y,"Nexo is a premier digital assets wealth platform designed to empower clients to grow, manage, and preserve their crypto holdings. Our mission is to lead the next generation of wealth creation by focusing on customer success and delivering tailored solutions that build enduring value, supported by 24"
-Nexo,pool,,Nexomon,2015-10-06,,12781,4326,,,,0.37,800,N,Official subreddit for Nexomon One (Mobile/PC) and Nexomon Extinction.
+Nexo,pool,,Nexo,2014-10-02,,45998,25098,,,,0.69,800,Y,"Nexo is a premier digital assets wealth platform designed to empower clients to grow, manage, and preserve their crypto holdings. Our mission is to lead the next generation of wealth creation by focusing on customer success and delivering tailored solutions that build enduring value, supported by 24"
+Nexo,pool,,Nexomon,2015-10-06,,12781,4661,,,,0.37,800,Y,Official subreddit for Nexomon One (Mobile/PC) and Nexomon Extinction.
 Nexo,pool,,NexonDarknessRises,2018-04-20,,5213,5199,,,,0.03,719,N,A subreddit for Darkness Rises by Nexon.
 Nexo,pool,,NexonNFT,2021-11-26,,5147,108,,,,0.5,603,Y,"NexonNFT is a blockchain-based project. It has NFT marketplaces, a payment platform — Nexon Pay, NFT Staking & Defi/NFT Lending service, Nexon Bridge, NFT dApps games, and many more cool products."
 Nexo,pool,,NexoKnights,2015-10-08,,2108,0,,,,,0,N,"/r/NexoKnights is a community for discussing Lego's Nexo Knights theme across all media. Users are encouraged to share and discuss sets, the show, and show off their own creations and tips and tricks for building in the Nexo Knights universe."
@@ -1168,7 +1168,7 @@ Uphold,pool,,Upholdissues,2024-11-29,,1,0,,,,,0,N,"Compromised account on the cr
 
 Always respond and can even call on the phone with some of them."
 Uphold,pool,,upholdlogiin,2022-03-14,,1,0,,,,,0,N,
-Bitpanda,pool,,bitpanda,2017-12-12,,14116,4849,,,,0.56,800,Y,"Invest in Bitcoin, gold and over 1000 digital assets on your phone or desktop. Fast, secure and 24/7.
+Bitpanda,pool,,bitpanda,2017-12-12,,14116,6457,,,,0.56,800,Y,"Invest in Bitcoin, gold and over 1000 digital assets on your phone or desktop. Fast, secure and 24/7.
 
 Real people. Real support. You can get in touch with our Support Team directly via our official Support page: https://www.bitpanda.com/en/support
 
@@ -1215,10 +1215,56 @@ Luno,pool,,Lunox,2023-07-23,,1,0,,,,,0,N,
 Luno,pool,,Lunova_Insurance,2022-11-20,,0,0,,,,,0,N,
 Luno,pool,,LunoReferral,2023-05-15,,0,0,,,,,0,N,
 Luno,pool,,LunoStormBRASIL,2021-04-29,,0,0,,,,,0,N,Uma comunidade de um projeto... aberta para todos!(Menos tik tokers)
-CEX.IO,pool,,cexio,2013-11-28,,2019,3200,,,,0.45,800,N,"Dive into the CEX.IO community. Explore trading, staking, and tools to help you grow in crypto. Whether you’re new or experienced, there’s something for you. Page and promotions not for UK users. Licenses & registrations: cex.io/legal-security"
+CEX.IO,pool,,cexio,2013-11-28,,2019,3474,,,,0.45,800,Y,"Dive into the CEX.IO community. Explore trading, staking, and tools to help you grow in crypto. Whether you’re new or experienced, there’s something for you. Page and promotions not for UK users. Licenses & registrations: cex.io/legal-security"
 CEX.IO,pool,,cexiofraud,2022-07-08,,21,0,,,,,0,N,
 CEX.IO,pool,,CEXioScam,2023-01-06,,2,0,,,,,0,N,
 CEX.IO,pool,,Cexio_Scam,2025-07-25,,1,0,,,,,0,N,Comunidad creada para con la finalidad de reporta los abusos y engaño comitido por CEX.io.
 CEX.IO,pool,,CEXIOTapGameReferral,2024-10-24,,1,0,,,,,0,N,"This community is created to support CEX.IO Power Tap on Telegram players and help them reach their goals in game!
 🤩 Farm CEXP tokens and earn rewards! and grab upcoming $CEXP tokens! airdrop"
 CEX.IO,pool,,cex_io,2020-12-29,,4359,0,,,,,0,N,"Dive into the CEX.IO community. Explore trading, staking, and tools to help you grow in crypto. Whether you’re new or experienced, there’s something for you. Page and promotions not for UK users. Licenses & registrations: cex.io/legal-security"
+CoinFLEX,case,2022-06-23,CoinFLEX,2019-01-07,41.5,178,0,,,,,0,N,"CoinFLEX is the home of crypto yields, flexUSD, AMM+ & Note Tokens. Launched in 2019, CoinFLEX is dedicated to provide a trading and yield-earning avenue that is easily accessible to anyone in the world."
+Vauld,case,2022-07-04,vauld,2021-07-31,11.1,1379,0,,,,,0,N,
+Vauld,case,2022-07-04,VauldInvestors,2023-06-01,-11.0,102,0,,,,,0,N,
+Vauld,case,2022-07-04,VauldExchange,2021-05-24,13.3,3,0,,,,,0,N,This is a subreddit for discussion about Vauld Exchange
+Vauld,case,2022-07-04,VauldRecovery,2026-01-30,-43.0,1,0,,,,,0,N,"Community for Vauld users demanding transparency and recovery of withheld funds. Share experiences, updates, evidence, and coordinated actions."
+Vauld,case,2022-07-04,Vauldwillrobyou,2022-07-14,-0.4,0,0,,,,,0,N,Come cry over here and speak on how Vauld robbed so much people
+Zipmex,case,2022-07-20,Zipmex_official,2019-11-14,32.2,1491,0,,,,,0,N,Zipmex is a fully licensed Singapore-based digital asset exchange that aims to provide advanced services for digital currency traders and liquidity providers.
+Zipmex,case,2022-07-20,Zipmex,2019-05-23,37.9,16,0,,,,,0,N,"Zipmex is a digital asset exchange that is focused on providing retail and institutional investors the ability to invest securely in cryptocurrencies.
+
+""Our mission is to provide an exceptional cryptocurrency trading experience for all users."""
+Hodlnaut,case,2022-08-08,hodlnaut_1,2022-08-08,-0.0,382,0,,,,,0,N,A place for Hodlnaut members to share stuff they learned
+Hodlnaut,case,2022-08-08,hodlnautreferral,2022-01-26,6.3,13,0,,,,,0,N,
+Hodlnaut,case,2022-08-08,Hodlnaut_News,2024-04-06,-20.0,2,0,,,,,0,N,
+WazirX,case,2024-07-18,wazirx_discuss,2021-11-10,32.2,3762,0,,,,,0,N,The Official Sub-reddit for WazirX - India's biggest and the most trusted cryptocurrency exchange!
+WazirX,case,2024-07-18,wazirxuserhub,2021-04-05,39.4,1645,0,,,,,0,N,"hello, guys, you will get the latest updates on Wazirx, 
+let's make a community of Wazirx trading platform users, 
+
+here you can discuss all your doubts and information, about Wazirx and Crypto currency, 
+let's have a fun, and happy crypto. trading,"
+WazirX,case,2024-07-18,wazirXNFTofficial,2021-11-16,32.0,197,0,,,,,0,N,"Building trust in the metaverse is a process that can be achieved through communication and playing off of each other’s strengths. One method of communication is to build a community with the purpose of connecting creators, collectors, and geeks who all share something in common: NFTs. This communit"
+WazirX,case,2024-07-18,wazirx,2018-01-22,77.9,101,0,,,,,0,N, NOT affiliated with WazirX Exchange
+WazirX,case,2024-07-18,WazirXWarrior,2021-05-26,37.8,23,0,,,,,0,N,"Let me Introduce Myself. Hello, I am Nishant Sharma. Since August 2020 i am Associated with WazirX India as WazirX Warrior.
+
+https://wazirx.com/invite/bsfz5
+
+My Social Media Links are as follows:
+
+Twitter: twitter.com/BuzzXwarrior
+Linkedin: linkedin.com/in/buzzxwarrior
+Quora: quora.com/profile/BuzzX"
+WazirX,case,2024-07-18,wazirxchange,2021-04-01,39.6,22,0,,,,,0,N,"WazirX is India's leading cryptocurrency exchange site. Ask any questions or queries in the subreddit.
+
+*This subreddit is not affiliated with WazirX in any way."
+WazirX,case,2024-07-18,WazirXIndia,2020-05-23,49.9,8,0,,,,,0,N,This is the WazirX community with Indian taste :)
+WazirX,case,2024-07-18,WazirXVictims,2024-07-18,-0.0,2,0,,,,,0,N,Subreddit of WazirX hack discussions
+WazirX,case,2024-07-18,wazirxdex,2021-08-31,34.6,1,0,,,,,0,N,
+WazirX,case,2024-07-18,wazirxcryptowarriors,2021-06-14,37.1,1,0,,,,,0,N,Share your crypto knowledge here
+WazirX,case,2024-07-18,Wazirx_Tocken,2021-11-18,32.0,1,0,,,,,0,N,
+CoinDCX,pool,,CoinDCXOfficial,2018-12-03,,1293,0,,,,,0,N,"CoinDCX is India’s largest and safest cryptocurrency exchange. Our exchange is built with user experience and security in mind. The onboarding process is instantaneous as KYC and Bank Account verification are done within a few minutes. 
+
+We provide users single-point access to a diverse suite of cry"
+CoinDCX,pool,,CoinDCX,2018-03-07,,140,0,,,,,0,N,India’s largest & safest cryptocurrency exchange backed by security and insurance.
+ZebPay,pool,,ZebPayHub,2026-09-04,,29,0,,,,,0,N,"Welcome to the official subreddit community of ZebPay - India’s oldest crypto trading platform (Since 2014). Connect with fellow crypto enthusiasts, explore educational content, discover product updates, and join conversations on navigating the crypto ecosystem in India. Keep discussions respectful,"
+ZebPay,pool,,ZebPayCryptoExchange,2021-06-15,,4,0,,,,,0,N,"ZebPay is a cryptocurrency exchange in India operated by Awlencan Innovations India Limited. Founded in 2014, ZebPay is the first cryptocurrency exchange to offer to buy bitcoin in India using Indian rupees. The exchange provides cryptocurrency-to-Indian rupees(INR) trading for more than 25 crypto-I"
+ZebPay,pool,,zebpayexvip,2021-12-21,,2,0,,,,,0,N,
+CoinSwitch,pool,,coinswitch,2017-08-28,,504,0,,,,,0,N,"CoinSwitch.co is the world’s largest cryptocurrency exchange aggregator. It provides an exchange service of 400+ coins and over 45,000 pairs from leading exchanges like KuCoin, Binance, Changelly, Changer, HitBTC, ChangeNow, and IDEX. It provides an easy way for users to trade coins across multiple "
