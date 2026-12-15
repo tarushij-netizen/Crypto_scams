@@ -1,0 +1,8 @@
+exchange,t0_in_exchanges_csv,date_in_news,criterion,what_the_headline_says,source,status
+Celsius,2022-06-12,2022-06-12,F1,Celsius pauses withdrawals and transfers citing extreme market conditions,https://techcrunch.com/2022/06/12/crypto-lender-celsius-pauses-withdrawals-transfers-citing-extreme-market-conditions/,matches; page not opened
+Voyager,2022-07-01,2022-07-01,F1,Voyager Digital suspends all trading deposits and withdrawals,https://www.cnbc.com/2022/07/01/voyager-digital-suspends-all-trading-deposits-and-withdrawals-.html,matches; page not opened
+BlockFi,2022-11-10,2022-11-10,F1,BlockFi halts withdrawals in fresh contagion from FTX collapse,https://www.bnnbloomberg.ca/blockfi-halts-withdrawals-in-fresh-contagion-from-ftx-collapse-1.1844856,matches; page not opened
+QuadrigaCX,2019-01-28,2019-01-28,F1,QuadrigaCX goes offline claiming maintenance issues,https://cointelegraph.com/news/crypto-exchange-qaudrigacx-goes-offline-claims-maintenance-issues,matches; page not opened
+QuadrigaCX,,2019-01-31,F2,QuadrigaCX files for creditor protection,https://www.theblock.co/post/9901/crypto-exchange-quadrigacx-files-for-creditor-protection,later than F1 so F1 stands
+QuadrigaCX,,2019-01-14,none,founder's death announced (not a failure criterion but it falls inside the 26-week window),https://en.wikipedia.org/wiki/QuadrigaCX,run a sensitivity with t0 = 2019-01-14
+FTX,2022-11-08,,F1,,,not checked yet
