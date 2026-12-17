@@ -1,8 +1,26 @@
 exchange,subreddit,note
-QuadrigaCX,QuadrigaCX,VERIFY against coding sheet
-Celsius,CelsiusNetwork,VERIFY against coding sheet
-Voyager,VoyagerExchange,VERIFY (not r/voyager)
-BlockFi,blockfi,VERIFY against coding sheet
-FTX,FTX_Official,VERIFY against coding sheet
-Binance,binance,VERIFY against coding sheet
-KuCoin,kucoin,VERIFY against coding sheet
+QuadrigaCX,QuadrigaCX,VERIFY
+Celsius,CelsiusNetwork,VERIFY
+Voyager,VoyagerExchange,VERIFY
+BlockFi,blockfi,VERIFY
+FTX,FTX_Official,VERIFY
+Cryptopia,Cryptopia,VERIFY
+Bittrex,Bittrex,VERIFY
+Binance,binance,VERIFY
+KuCoin,kucoin,VERIFY
+Coinbase,Coinbase,VERIFY
+Kraken,Kraken,VERIFY
+Kraken,KrakenSupport,VERIFY
+Bitstamp,Bitstamp,VERIFY
+Bitstamp,BitstampOfficial,VERIFY
+Gemini,Gemini,VERIFY
+Poloniex,PoloniexForum,VERIFY
+OKX,OKX,VERIFY
+OKX,OKEx,VERIFY
+Huobi,HuobiGlobal,VERIFY
+Gate.io,GateioExchange,VERIFY
+Crypto.com,Crypto_com,VERIFY
+Nexo,Nexo,VERIFY
+Uphold,UpholdOfficial,VERIFY
+Bitpanda,bitpanda,VERIFY
+CEX.IO,cexio,VERIFY
