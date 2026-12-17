@@ -1,0 +1,16 @@
+set_id,case,role,t0,case_median,control,rank,control_median,control_min,log_distance,eligible_controls
+Mt. Gox,Mt. Gox,case,2014-02-07,397,Bitstamp,1,262,62,0.416,2
+Mt. Gox,Mt. Gox,case,2014-02-07,397,Coinbase,2,772,159,0.665,2
+Mt. Gox,Mt. Gox,case,2014-02-07,397,ONLY 2 ELIGIBLE,,,,,2
+Celsius,Celsius,case,2022-06-12,224,Gemini,1,221,140,0.013,5
+Celsius,Celsius,case,2022-06-12,224,Nexo,2,158,38,0.349,5
+Celsius,Celsius,case,2022-06-12,224,Crypto.com,3,606,152,0.995,5
+FTX,FTX,case,2022-11-08,293,Kraken,1,382,241,0.265,5
+FTX,FTX,case,2022-11-08,293,Crypto.com,2,167,63,0.562,5
+FTX,FTX,case,2022-11-08,293,Gemini,3,108,43,0.998,5
+Bitfinex,Bitfinex,negative,2016-08-02,111,Kraken,1,126,41,0.127,3
+Bitfinex,Bitfinex,negative,2016-08-02,111,Poloniex,2,67,38,0.505,3
+Bitfinex,Bitfinex,negative,2016-08-02,111,Coinbase,3,510,218,1.525,3
+Binance,Binance,negative,2019-05-07,489,Coinbase,1,760,424,0.441,4
+Binance,Binance,negative,2019-05-07,489,Kraken,2,153,78,1.162,4
+Binance,Binance,negative,2019-05-07,489,Gemini,3,69,39,1.958,4

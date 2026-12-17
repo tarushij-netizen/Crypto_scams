@@ -4,3 +4,10 @@ venv/
 **/__pycache__/
 .DS_Store
 .hypothesis/
+
+**/mentions_*.csv.gz
+*.zst
+*.zst.!qB
+**/salt.txt
+.venv/
+~$*
