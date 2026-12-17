@@ -14,6 +14,11 @@ Matching: for each eligible case, the controls are pool exchanges (role = pool) 
   (b) are closest in median weekly volume (absolute difference of log medians).
 K = 3 controls per case; a control may serve more than one case (matching with replacement).
 
+Control rules (17 Dec 2026, fixed before any dissent signal was computed):
+  (c) control health: an exchange is not a control for a case if it froze customer withdrawals for
+      MIN_HALT_DAYS or longer at any time from t0 to 12 months after t0 (list: control_halts.csv);
+  (d) volume caliper: the control's median weekly volume is within MAX_RATIO times the case's.
+
 Usage (Windows, from Reddit Data\\panel):  python match_controls.py
 Outputs in panel_data\\:  combined_sufficiency.csv, matched_sets.csv
 Standard library only.
@@ -26,6 +31,28 @@ EXCHANGES_CSV = os.path.join("..", "discovery", "exchanges.csv")
 DATA = "panel_data"
 OWN = os.path.join(DATA, "own_weekly_counts.csv")
 MIN_PER_WEEK, WEEKS, K = 30, 26, 3
+MIN_HALT_DAYS = 7        # 0 = any halt counts, however short
+MAX_RATIO = 3.0
+HALTS = "control_halts.csv"
+
+
+def load_halts():
+    if not os.path.exists(HALTS):
+        sys.exit(f"{HALTS} not found. Copy it into this folder first.")
+    out = {}
+    for r in csv.DictReader(open(HALTS, encoding="utf-8")):
+        a, b = datetime.fromisoformat(r["start"]), datetime.fromisoformat(r["end"])
+        out.setdefault(r["exchange"], []).append((a, b))
+    return out
+
+
+def halted(name, t0, halts):
+    """The first disqualifying halt of this exchange in [t0, t0 + 12 months], or None."""
+    a0 = datetime.fromisoformat(t0); a1 = a0.replace(year=a0.year + 1)
+    for a, b in halts.get(name, []):
+        if (b - a).days >= MIN_HALT_DAYS and a <= a1 and b >= a0:
+            return a.strftime("%Y-%m-%d")
+    return None
 
 
 def weeks_before(t0):
@@ -85,7 +112,10 @@ def main():
 
     # 2. matched controls for passing cases and negatives
     pool = [r["exchange"] for r in ex if r["role"] == "pool"]
-    sets = []
+    sets, dropped, halts = [], [], load_halts()
+    unknown = set(halts) - set(pool)
+    if unknown:
+        sys.exit(f"{HALTS}: names not in the control pool: {sorted(unknown)}")
     for c in rows:
         if c["passes_activity_rule"] != "Y" or c["role"] not in ("case", "negative"):
             continue
@@ -94,6 +124,12 @@ def main():
         for name in pool:
             s = summary([a + b for a, b in zip(series(name, wk, panel), series(name, wk, own))])
             if s["ok"] == WEEKS:
+                h = halted(name, c["t0"], halts)
+                ratio = max(s["med"], c["combined_median"]) / min(s["med"], c["combined_median"])
+                if h:
+                    dropped.append((c["exchange"], name, f"withdrawals frozen from {h}")); continue
+                if ratio > MAX_RATIO:
+                    dropped.append((c["exchange"], name, f"volume differs {ratio:.1f}x")); continue
                 cand.append((abs(math.log(s["med"]) - math.log(c["combined_median"])), name, s))
         cand.sort()
         for rank, (dist, name, s) in enumerate(cand[:K], 1):
@@ -115,6 +151,9 @@ def main():
         ctl = [f"{s['control']} ({s['control_median']})" for s in sets if s["case"] == c]
         med = next(s["case_median"] for s in sets if s["case"] == c)
         print(f"{c:12s} {med:6d}  " + ", ".join(ctl))
+    print("\nactive pool exchanges left out by the control rules:")
+    for c, name, why in dropped:
+        print(f"   {c:12s} {name:12s} {why}")
     print(f"\n-> {os.path.join(DATA, 'combined_sufficiency.csv')}\n-> {os.path.join(DATA, 'matched_sets.csv')}")
 
 

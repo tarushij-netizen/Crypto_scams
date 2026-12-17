@@ -2,27 +2,27 @@ set_id,case,role,t0,case_median,control,rank,control_median,control_min,log_dist
 Mt. Gox,Mt. Gox,case,2014-02-07,397,Bitstamp,1,262,62,0.416,2
 Mt. Gox,Mt. Gox,case,2014-02-07,397,Coinbase,2,948,159,0.87,2
 Mt. Gox,Mt. Gox,case,2014-02-07,397,ONLY 2 ELIGIBLE,,,,,2
-QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Kraken,1,151,65,0.425,4
-QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Bitstamp,2,132,69,0.56,4
-QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Gemini,3,94,55,0.899,4
-Celsius,Celsius,case,2022-06-12,2016,Nexo,1,1801,906,0.113,9
-Celsius,Celsius,case,2022-06-12,2016,Gate.io,2,1092,503,0.613,9
-Celsius,Celsius,case,2022-06-12,2016,Gemini,3,1069,734,0.634,9
-Voyager,Voyager,case,2022-07-01,185,Bitpanda,1,148,75,0.223,9
-Voyager,Voyager,case,2022-07-01,185,OKX,2,147,45,0.23,9
-Voyager,Voyager,case,2022-07-01,185,Uphold,3,108,46,0.538,9
-FTX,FTX,case,2022-11-08,354,Kraken,1,637,366,0.587,8
-FTX,FTX,case,2022-11-08,354,Gemini,2,764,287,0.769,8
-FTX,FTX,case,2022-11-08,354,Nexo,3,921,411,0.956,8
-BlockFi,BlockFi,case,2022-11-10,248,OKX,1,116,33,0.76,8
-BlockFi,BlockFi,case,2022-11-10,248,Kraken,2,637,366,0.943,8
-BlockFi,BlockFi,case,2022-11-10,248,Bitpanda,3,84,37,1.083,8
-Bitfinex,Bitfinex,negative,2016-08-02,111,Kraken,1,153,50,0.321,3
-Bitfinex,Bitfinex,negative,2016-08-02,111,Poloniex,2,67,38,0.505,3
-Bitfinex,Bitfinex,negative,2016-08-02,111,Coinbase,3,520,219,1.544,3
-Binance,Binance,negative,2019-05-07,979,Coinbase,1,1261,782,0.253,5
-Binance,Binance,negative,2019-05-07,979,Crypto.com,2,362,166,0.995,5
-Binance,Binance,negative,2019-05-07,979,Kraken,3,182,97,1.683,5
-KuCoin,KuCoin,negative,2020-09-26,189,Kraken,1,210,110,0.105,5
-KuCoin,KuCoin,negative,2020-09-26,189,Nexo,2,269,97,0.353,5
-KuCoin,KuCoin,negative,2020-09-26,189,Gemini,3,118,35,0.471,5
+QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Kraken,1,151,65,0.425,3
+QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Bitstamp,2,132,69,0.56,3
+QuadrigaCX,QuadrigaCX,case,2019-01-28,231,Gemini,3,94,55,0.899,3
+Celsius,Celsius,case,2022-06-12,2016,Nexo,1,1801,906,0.113,3
+Celsius,Celsius,case,2022-06-12,2016,Gate.io,2,1092,503,0.613,3
+Celsius,Celsius,case,2022-06-12,2016,Kraken,3,998,540,0.703,3
+Voyager,Voyager,case,2022-07-01,185,Bitpanda,1,148,75,0.223,3
+Voyager,Voyager,case,2022-07-01,185,OKX,2,147,45,0.23,3
+Voyager,Voyager,case,2022-07-01,185,Uphold,3,108,46,0.538,3
+FTX,FTX,case,2022-11-08,354,Kraken,1,637,366,0.587,2
+FTX,FTX,case,2022-11-08,354,Nexo,2,921,411,0.956,2
+FTX,FTX,case,2022-11-08,354,ONLY 2 ELIGIBLE,,,,,2
+BlockFi,BlockFi,case,2022-11-10,248,OKX,1,116,33,0.76,3
+BlockFi,BlockFi,case,2022-11-10,248,Kraken,2,637,366,0.943,3
+BlockFi,BlockFi,case,2022-11-10,248,Bitpanda,3,84,37,1.083,3
+Bitfinex,Bitfinex,negative,2016-08-02,111,Kraken,1,153,50,0.321,2
+Bitfinex,Bitfinex,negative,2016-08-02,111,Poloniex,2,67,38,0.505,2
+Bitfinex,Bitfinex,negative,2016-08-02,111,ONLY 2 ELIGIBLE,,,,,2
+Binance,Binance,negative,2019-05-07,979,Coinbase,1,1261,782,0.253,2
+Binance,Binance,negative,2019-05-07,979,Crypto.com,2,362,166,0.995,2
+Binance,Binance,negative,2019-05-07,979,ONLY 2 ELIGIBLE,,,,,2
+KuCoin,KuCoin,negative,2020-09-26,189,Kraken,1,210,110,0.105,3
+KuCoin,KuCoin,negative,2020-09-26,189,Nexo,2,269,97,0.353,3
+KuCoin,KuCoin,negative,2020-09-26,189,Gemini,3,118,35,0.471,3
