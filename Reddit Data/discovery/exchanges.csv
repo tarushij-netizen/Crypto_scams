@@ -1,21 +1,21 @@
 exchange,role,stratum,t0,criterion,citation,founded,language,variants
-Mt. Gox,case,A,2014-02-07,F1,VERIFY,2010,EN,mtgox;mt_gox;mtgox_
+Mt. Gox,case,A,2014-02-07,F1,https://www.eweek.com/security/bitcoin-hit-by-ddos-transaction-malleability/,2010,EN,mtgox;mt_gox;mtgox_
 BitGrail,case,A,2018-02-08,F1,VERIFY,2017,EN/IT,bitgrail
 Cryptopia,case,A,2019-01-15,F1,VERIFY,2014,EN,cryptopia
-QuadrigaCX,case,A,2019-01-28,F1,VERIFY (fraud predates t0; sensitivity analysis),2013,EN,quadriga;quadrigacx
+QuadrigaCX,case,A,2019-01-28,F1,"https://globalnews.ca/news/5411203/quadrigacx-timeline-and-the-many-questions-still-to-be-answered (sensitivity: t0 = 2019-01-14, CEO's death announced)",2013,EN,quadriga;quadrigacx
 FCoin,case,A,2020-02-17,F1,VERIFY,2018,ZH,fcoin
 Thodex,case,A,2021-04-21,F1,VERIFY,2017,TR,thodex
-Celsius,case,A,2022-06-12,F1,VERIFY,2017,EN,celsius;celsiusnetwork
-Voyager,case,A,2022-07-01,F1,VERIFY,2018,EN,voyager;voyagerexchange;investvoyager
-FTX,case,A,2022-11-08,F1,VERIFY,2019,EN,ftx;ftx_official;ftxofficial
-BlockFi,case,A,2022-11-10,F1,VERIFY,2017,EN,blockfi
+Celsius,case,A,2022-06-12,F1,https://blockworks.com/celsius-lending-platform-suspends-withdrawals-and-transfers/ (22:10 ET on 12 Jun = 13 Jun in UTC),2017,EN,celsius;celsiusnetwork
+Voyager,case,A,2022-07-01,F1,https://www.theblock.co/post/155528/voyager-digital-suspends-withdrawals-deposits-and-trading,2018,EN,voyager;voyagerexchange;investvoyager
+FTX,case,A,2022-11-08,F1,https://www.theblock.co/news/markets/2022-11-08-ftx-appears-to-have-stopped-processing-withdrawals-on-chain-data-show-184176,2019,EN,ftx;ftx_official;ftxofficial
+BlockFi,case,A,2022-11-10,F1,https://www.bnnbloomberg.ca/blockfi-halts-withdrawals-in-fresh-contagion-from-ftx-collapse-1.1844856,2017,EN,blockfi
 Bittrex,case,A,2023-05-08,F2,VERIFY (wind-down announced 2023-03-31),2014,EN,bittrex
 OneCoin,lexicon,B,2017-04-01,F3,VERIFY,2014,EN,onecoin
 CentraTech,lexicon,B,2018-04-02,F3,VERIFY,2016,EN,centra;centratech
-Bitfinex,negative,N,2016-08-02,incident,VERIFY,2012,EN,bitfinex;=bitfinex
+Bitfinex,negative,N,2016-08-02,incident,https://goodwinlaw.com/publications/2016/08/recalling-mt-gox-bitfinex-exchange-is-latest-targe,2012,EN,bitfinex;=bitfinex
 Coincheck,negative,N,2018-01-26,incident,VERIFY,2012,EN/JA,coincheck
-Binance,negative,N,2019-05-07,incident,VERIFY,2017,EN,binance;=binance
-KuCoin,negative,N,2020-09-26,incident,VERIFY,2017,EN,kucoin
+Binance,negative,N,2019-05-07,incident,https://www.binance.com/en/support/articles/360028031711,2017,EN,binance;=binance
+KuCoin,negative,N,2020-09-26,incident,https://www.kucoin.com/blog/kucoin-security-incident-update,2017,EN,kucoin
 Coinbase,pool,P,,,,2012,EN,coinbase
 Kraken,pool,P,,,,2011,EN,kraken;krakensupport
 Bitstamp,pool,P,,,,2011,EN,bitstamp
