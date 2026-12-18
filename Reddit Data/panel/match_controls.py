@@ -78,6 +78,10 @@ def main():
             for row in csv.DictReader(g):
                 for e in row["exchanges"].split(";"):
                     k = (e, row["week"]); panel[k] = panel.get(k, 0) + 1
+    with open(os.path.join(DATA, "panel_weekly_counts.csv"), "w", newline="", encoding="utf-8") as h:
+        pw = csv.writer(h); pw.writerow(["exchange", "week", "n"])   # counts only: no text, no authors
+        for (e, wk) in sorted(panel): pw.writerow([e, wk, panel[(e, wk)]])
+    print("-> panel_data/panel_weekly_counts.csv")
     if os.path.exists(OWN):
         for row in csv.DictReader(open(OWN, encoding="utf-8")):
             k = (row["exchange"], row["week"]); own[k] = own.get(k, 0) + int(row["n"])
