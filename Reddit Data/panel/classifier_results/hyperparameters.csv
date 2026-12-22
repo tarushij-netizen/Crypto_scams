@@ -1,0 +1,4 @@
+model,setting
+TF-IDF + LR,"word 1-2 grams, min_df 2, sublinear tf, 50k features; C = 1, class_weight balanced"
+BERT,"bert-base-uncased; max length 128; 3 epochs; lr 2e-05; batch 16; warmup 10%; weight decay 0.01; AdamW, linear schedule; class-weighted cross-entropy; seeds [13, 42, 77]"
+RoBERTa,"roberta-base; max length 128; 3 epochs; lr 2e-05; batch 16; warmup 10%; weight decay 0.01; AdamW, linear schedule; class-weighted cross-entropy; seeds [13, 42, 77]"

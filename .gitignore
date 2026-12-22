@@ -11,3 +11,10 @@ venv/
 **/salt.txt
 .venv/
 ~$*
+
+**/dissent_sample.csv
+
+**/final_model/
+**/checkpoint-*/
+*.safetensors
+*.pt

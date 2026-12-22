@@ -1,0 +1,1001 @@
+Item,Post ID,Project,Type,rel,label,conf,why,quote,status,period,kw_hit,weight,double
+1,j1wvwon,FTX,comment,N,NEUTRAL,3,"About BTC and blockchain tracing, not FTX","Firstly, BTC is a scam, a ponzi",read,post,1,110.25396825396824,0
+2,if1o0k9,FTX,comment,N,NEUTRAL,2,"Generic lenders talk, FTX not mentioned",if this lenders that fell manage to survive,read,pre,0,249.56451612903223,0
+3,hyg8tp0,FTX,comment,N,NEUTRAL,2,Nothing ties it to FTX,take the free 25 dollars back,read,pre,0,249.56451612903223,0
+4,id1hshq,FTX,comment,N,NEUTRAL,2,No tie to FTX,,read,pre,1,19.65079365079365,0
+5,7lnb98,Centra,post,Y,NEUTRAL,2,Mentions Centra announcements in a neutral question,huge announcements lately like Centra and Edgeless,read,pre,0,4.255555555555556,0
+6,hkuk6mp,FTX,comment,N,NEUTRAL,3,DOT price talk,"Wait, DOT is $41?",read,pre,1,19.65079365079365,0
+7,hclezgb,FTX,comment,N,NEUTRAL,3,Tax wash rule discussion,they can’t use the Wash rule,read,pre,1,19.65079365079365,0
+8,ivx0y6i,FTX,comment,N,NEUTRAL,2,"About a podcast, no FTX tie",His podcast feels so fake nowadays,read,post,1,110.25396825396824,1
+9,h63crdd,OneCoin,comment,N,NEUTRAL,2,Generic early adoption chat,These times are still early adoption,read,post,0,54.46774193548387,0
+10,dpf4l8f,Celsius,comment,N,NEUTRAL,2,No tie to Celsius,A 14 yr old does not write like that,read,pre,1,18.857142857142858,0
+11,f366r72,OneCoin,comment,N,NEUTRAL,2,Generic Ponzi and cloud mining explanation,Let's first define what is Ponzi,read,post,1,17.666666666666668,0
+12,js7m3y8,Celsius,comment,N,NEUTRAL,2,"About FTX and SBF, not Celsius",everyone that lost  $ to FTX,read,post,0,494.0161290322581,0
+13,iavt6uw,FTX,comment,N,NEUTRAL,2,"Begging post scams, FTX not mentioned",Scammers often target the sympathetic tendencies,read,pre,1,19.65079365079365,0
+14,dsuvdwm,OneCoin,comment,N,NEUTRAL,2,Generic list comment,,read,pre,0,18.41935483870968,0
+15,dsyi9ya,OneCoin,comment,N,NEUTRAL,2,No tie to OneCoin,,read,pre,0,18.41935483870968,0
+16,dswedum,OneCoin,comment,N,NEUTRAL,2,About Tron and a scam list,I'm surprised Tron isn't on the list,read,pre,1,6.206349206349207,0
+17,lpggz34,Centra,comment,N,NEUTRAL,1,"Generic celebrity shilling, Centra not named",just because its endorsed by a celebrity,read,post,1,3.523809523809524,0
+18,dgwc38v,OneCoin,comment,N,NEUTRAL,2,"Begging scam, not OneCoin",Begging scam,read,pre,1,6.206349206349207,0
+19,jysts4j,OneCoin,comment,N,NEUTRAL,1,"Generic ponzi talk, OneCoin not named",people fall for ponzi or pyramid or mlm schemes,read,post,1,17.666666666666668,1
+20,k07m835,Centra,comment,N,NEUTRAL,3,"Bot nitter link, Soulja Boy",,read,post,0,28.64516129032258,0
+21,ixqqqpj,FTX,comment,Y,WARNING,2,Accuses FTX people of scamming,hypocritical bullshit all the while scamming people,read,post,1,110.25396825396824,0
+22,hcsyz3j,Celsius,comment,N,NEUTRAL,3,Moons and shitposting joke,,read,pre,1,18.857142857142858,0
+23,dybq54r,Centra,comment,N,NEUTRAL,2,Identity login question,,read,post,0,28.64516129032258,0
+24,k37g2k2,FTX,comment,Y,AFTERMATH,1,Discusses repaying victims and criminal penalties after scam,They need to repay the victims,read,post,1,110.25396825396824,1
+25,h6q5jz2,Celsius,comment,N,NEUTRAL,3,Decentralisation chat,,read,pre,0,233.70967741935485,0
+26,i8skqlu,Celsius,comment,N,NEUTRAL,1,Vague exchange comment,,read,pre,0,233.70967741935485,0
+27,k1anj9k,Celsius,comment,N,NEUTRAL,2,About paid shills and CZ,maybe that's CZ's alt account,read,post,0,494.0161290322581,0
+28,djngu2b,OneCoin,comment,N,NEUTRAL,3,Parody joke,,read,pre,0,18.41935483870968,0
+29,ddyilmr,OneCoin,comment,N,NEUTRAL,1,"Generic scam recruitment, OneCoin not named",recruit enough people and perpetuate the scam,read,pre,1,6.206349206349207,0
+30,djnl9x2,OneCoin,comment,N,NEUTRAL,3,Hamster joke,,read,pre,0,18.41935483870968,1
+31,rznquq,Centra,post,N,NEUTRAL,3,Centra is a game faction,"the Talus, Centra, Endari or The Scourge",read,post,0,28.64516129032258,0
+32,i8acjd2,Celsius,comment,N,NEUTRAL,1,"Accuses account of FUD, Celsius not named",This account started 4 warning posts,read,pre,1,18.857142857142858,1
+33,j0ed673,FTX,comment,Y,WARNING,1,Implies exchange lacks funds in bank run,if the bank actually has the funds,read,post,0,1168.3387096774193,1
+34,dsx316l,Centra,comment,N,NEUTRAL,3,About Purse.io,,read,pre,0,4.255555555555556,0
+35,idsl22w,Centra,comment,N,NEUTRAL,3,About Algorand,algorand is decentralized,read,post,0,28.64516129032258,1
+36,duzbay4,Celsius,comment,N,NEUTRAL,3,About T-Mobile,,read,pre,0,233.70967741935485,0
+37,ivcpf7y,FTX,comment,Y,WARNING,3,Advises not taking chances with FTX,People shouldn't be taking chances here,read,pre,1,19.65079365079365,0
+38,k87tvck,FTX,comment,N,NEUTRAL,3,L2 transfer advice,,read,post,0,1168.3387096774193,0
+39,67uf0l,OneCoin,post,Y,AFTERMATH,3,Reports arrests and seizures in OneCoin raids,"18 Seminar Organizers Arrested, $3 Mln Seized",read,pre,1,6.206349206349207,1
+40,vz4kr2,Celsius,post,Y,AFTERMATH,3,Discusses Celsius bankruptcy filing,the firm has filed for bankruptcy,read,post,1,65.60317460317461,0
+41,k083wp2,Centra,comment,N,NEUTRAL,1,"Kardashian SEC charge, Centra not named",she actually got charged by the SEC,read,post,0,28.64516129032258,0
+42,juqrcl3,Celsius,comment,N,NEUTRAL,3,Generic comment,,read,post,0,494.0161290322581,1
+43,8qj3or,Centra,post,N,NEUTRAL,2,"Platform comparison, Centra not mentioned in text",,read,post,1,3.523809523809524,0
+44,eaqfhia,OneCoin,comment,N,NEUTRAL,2,No tie to OneCoin,,read,pre,0,18.41935483870968,0
+45,dwu6a2h,Centra,comment,N,NEUTRAL,2,Generic call for regulation,This is why we need regulations,read,post,1,3.523809523809524,1
+46,mjw4mi,Centra,post,N,NEUTRAL,3,About central bank digital currencies,Centra Bank Digital Currency(CBDC),read,post,1,3.523809523809524,1
+47,dnolkzy,OneCoin,comment,N,NEUTRAL,1,Says stay away but no OneCoin tie,Good to stay away,read,pre,1,6.206349206349207,0
+48,ivnww90,FTX,comment,N,NEUTRAL,3,Incoherent supply chain rant,,read,post,0,1168.3387096774193,0
+49,doep0xk,Centra,comment,N,NEUTRAL,3,"About Lisk, Pivx, Omise",,read,pre,0,4.255555555555556,0
+50,jxrj7jg,OneCoin,comment,Y,WARNING,1,Suggests One-named coins are doomed,coins with One in their name are destined to doom,read,post,0,54.46774193548387,0
+51,iww3qka,FTX,comment,N,NEUTRAL,3,Climate change argument,,read,post,0,1168.3387096774193,0
+52,dpuzlfj,OneCoin,comment,Y,WARNING,2,Calls OneCoin a scamcoin,crypto scamcoins like onecoin and the like,read,pre,1,6.206349206349207,0
+53,a1xv6k,Centra,post,Y,AFTERMATH,3,SEC fines and fraud charges already happened,has since been charged with **FRAUD.**,read,post,1,3.523809523809524,0
+54,j9aukrr,FTX,comment,N,NEUTRAL,3,Generic investing chat,,read,post,0,1168.3387096774193,1
+55,ih14bp6,Celsius,comment,N,NEUTRAL,1,"Vague, Celsius not named",,read,post,1,65.60317460317461,1
+56,ikdzxxp,Celsius,comment,Y,AFTERMATH,2,Jokes about bankruptcy filing already made,Imagine filing for bankruptcy and then,read,post,1,65.60317460317461,0
+57,jga7huz,FTX,comment,Y,WARNING,1,Negative wish that FTX disappear,FTX should consider disappearing  forever,read,post,0,1168.3387096774193,1
+58,ic93bsk,Celsius,comment,Y,WARNING,3,Reports paused Celsius withdrawals,letting Celsius use those rewards to let us withdraw,read,post,1,65.60317460317461,0
+59,gruantu,Celsius,comment,Y,NEUTRAL,1,Explains banking license insurance neutrally,Your crypto wouldn't be insured by their banking license,read,pre,0,233.70967741935485,0
+60,gu3wded,OneCoin,comment,N,NEUTRAL,3,USD reserve talk,,read,post,0,54.46774193548387,1
+61,jz2eky2,Centra,comment,N,NEUTRAL,3,Generic scam bot message,,read,post,1,3.523809523809524,0
+62,ic7f1rv,Celsius,comment,Y,WARNING,2,Reports Celsius freezing withdrawals,Why would Celsius freezing withdraws effect bitcoin,read,post,1,65.60317460317461,0
+63,iy6anmb,FTX,comment,Y,WARNING,2,Calls FTX-style exchanges scammers,if they're all run like FTX,read,post,1,110.25396825396824,0
+64,hm6ubxi,Celsius,comment,Y,NEUTRAL,3,Bot link to Celsius tweet,,read,pre,0,233.70967741935485,1
+65,iw1k92x,FTX,comment,Y,WARNING,2,Says FTX can't hide losing money,FTX can't hide they're losing money,read,post,0,1168.3387096774193,1
+66,gowvk6y,FTX,comment,N,NEUTRAL,3,No content,,read,pre,0,249.56451612903223,1
+67,icxjr26,FTX,comment,N,NEUTRAL,3,About Bitcoin utility,,read,pre,1,19.65079365079365,0
+68,gyme65w,OneCoin,comment,N,NEUTRAL,2,Media propaganda comment,,read,post,0,54.46774193548387,1
+69,js6gzm5,Celsius,comment,N,NEUTRAL,3,About a person from Vine,,read,post,0,494.0161290322581,1
+70,msks1y1,FTX,comment,Y,AFTERMATH,3,FTX bankruptcy creditor repayments,FTX creditors will receive over $5 billion,read,post,1,110.25396825396824,0
+71,iip2muz,Celsius,comment,Y,AFTERMATH,2,Reports losing everything for yield,Can't believe I lost it all,read,post,0,494.0161290322581,0
+72,dqd8o0g,Centra,comment,N,NEUTRAL,3,About MOD,,read,pre,0,4.255555555555556,0
+73,ixtnv32,FTX,comment,N,NEUTRAL,2,"Sponsorship joke, no stance",,read,post,0,1168.3387096774193,0
+74,hgcxg1s,FTX,comment,Y,PROMOTION,2,Praises FTX inclusivity and opportunity,great news that exchanges like FTX become,read,pre,0,249.56451612903223,0
+75,1eyklx4,Centra,post,N,NEUTRAL,3,About a guitar shop website,CentraMusic.com scam or not?,read,post,1,3.523809523809524,1
+76,dwphqad,Centra,comment,N,NEUTRAL,2,Generic question,,read,post,1,3.523809523809524,1
+77,iayd8qg,FTX,comment,N,NEUTRAL,2,Generic crypto distrust,,read,pre,1,19.65079365079365,1
+78,igt3uj5,Celsius,comment,Y,AFTERMATH,2,Bitcoin frozen during court battle,keeping your Bitcoin frozen during court battle,read,post,1,65.60317460317461,1
+79,nhqm9rt,FTX,comment,N,NEUTRAL,3,Market cycles chat,,read,post,0,1168.3387096774193,1
+80,dybzu27,Centra,comment,N,NEUTRAL,2,Gaming blockchain description,,read,post,1,3.523809523809524,0
+81,if1xirw,FTX,comment,N,NEUTRAL,2,"About Celsius, not FTX",Even if Celsius lets everyone withdraw,read,pre,1,19.65079365079365,0
+82,k70vr3k,Celsius,comment,N,NEUTRAL,3,Price talk,,read,post,0,494.0161290322581,1
+83,dwu3w1m,Centra,comment,N,NEUTRAL,1,"Unnamed coin, no tie to Centra",it’s been proven to be a scam,read,post,1,3.523809523809524,1
+84,jmzplv3,Celsius,comment,N,NEUTRAL,3,Personal investing story,,read,post,0,494.0161290322581,0
+85,k07yeam,Centra,comment,N,NEUTRAL,2,Vague,,read,post,0,28.64516129032258,1
+86,l0sj37y,FTX,comment,N,NEUTRAL,1,"Defines false advertising, FTX not named",,read,post,1,110.25396825396824,0
+87,djnmqn5,OneCoin,comment,N,NEUTRAL,3,Hamster joke,,read,pre,0,18.41935483870968,0
+88,h6rcieu,FTX,comment,N,NEUTRAL,3,Sarcastic non-answer,,read,pre,0,249.56451612903223,0
+89,hh1xksa,OneCoin,comment,Y,WARNING,2,"Names OneCoin as notorious scam, run-for-hills red flag",those two projects were notorious scams,read,post,1,17.666666666666668,1
+90,8995zg,Centra,post,Y,AFTERMATH,3,Founders arrested,Centra Founders Arrested on Criminal Charges,read,post,0,28.64516129032258,0
+91,70b8u5,Centra,post,Y,WARNING,3,"Asks if scam, lists red flags","the whitepaper has inconsistencies, a lot of artificial hype",read,pre,1,1.0,0
+92,ds2rgok,Centra,comment,N,NEUTRAL,3,About tax,,read,pre,0,4.255555555555556,0
+93,nwi05mu,FTX,comment,Y,AFTERMATH,2,Discusses prison sentence for FTX fraudster,she gets to leave prison after 1-2 years,read,post,1,110.25396825396824,0
+94,gb954op,Celsius,comment,N,NEUTRAL,3,Wallet recommendations,,read,pre,0,233.70967741935485,0
+95,h7s23hl,OneCoin,comment,N,NEUTRAL,2,Generic scam remark,,read,post,1,17.666666666666668,1
+96,dn6iwdf,Centra,comment,N,NEUTRAL,3,Litecoin joke,,read,pre,0,4.255555555555556,0
+97,i5kgnuc,OneCoin,comment,N,NEUTRAL,3,Liquidity pool explanation,,read,post,1,17.666666666666668,0
+98,j1urdf1,Celsius,comment,N,NEUTRAL,2,"About unnamed token, not Celsius",,read,post,0,494.0161290322581,0
+99,ihm6r4i,Celsius,comment,N,NEUTRAL,1,"Do Kwon failure, not Celsius",Do Known should not stay unpunished,read,post,0,494.0161290322581,0
+100,hhgjdei,OneCoin,comment,N,NEUTRAL,2,Vague,,read,post,0,54.46774193548387,0
+101,if60p7c,FTX,comment,N,NEUTRAL,2,Vague,,read,pre,0,249.56451612903223,1
+102,krfrgi3,Centra,comment,N,NEUTRAL,3,Vague,,read,post,0,28.64516129032258,1
+103,ddylpa1,OneCoin,comment,Y,WARNING,3,"Says OneCoin panned as fake, untrustworthy",it is pretty universally panned as fake,read,pre,1,6.206349206349207,0
+104,k07np0r,Centra,comment,N,NEUTRAL,2,Generic celebrity endorsement essay,,read,post,1,3.523809523809524,1
+105,hcrpjqc,FTX,comment,Y,WARNING,1,Questions new withdrawal limits,only accept withdrawal every 15 minutes,read,pre,1,19.65079365079365,0
+106,if1vach,FTX,comment,N,NEUTRAL,1,"Liquidation talk, FTX not named",,read,pre,1,19.65079365079365,0
+107,j1of79a,FTX,comment,Y,AFTERMATH,2,Discusses SBF criminal intent evidence,simple to demonstrate SBF's criminal intent,read,post,1,110.25396825396824,1
+108,dgby0m0,OneCoin,comment,N,NEUTRAL,3,BU node joke,,read,pre,0,18.41935483870968,0
+109,gse2zuj,Celsius,comment,N,NEUTRAL,2,Generic scammer caution,,read,pre,1,18.857142857142858,1
+110,dswh6sk,OneCoin,comment,N,NEUTRAL,2,About BCH,,read,pre,1,6.206349206349207,1
+111,iwq5hcg,FTX,comment,Y,AFTERMATH,2,Discusses Sam's Ponzi losses and jail,putting their money on this stupid coin,read,post,1,110.25396825396824,0
+112,i5izipb,OneCoin,comment,N,NEUTRAL,1,"Cult remark, no tie",,read,post,0,54.46774193548387,1
+113,eaq6bqv,OneCoin,comment,N,NEUTRAL,2,Exchange integration chat,,read,pre,0,18.41935483870968,0
+114,mskxjof,OneCoin,comment,N,NEUTRAL,3,Trump joke,,read,post,0,54.46774193548387,0
+115,kvxj624,Celsius,comment,N,NEUTRAL,1,"Madoff clawback, Celsius not named",,read,post,0,494.0161290322581,1
+116,ds2gvdf,Centra,comment,N,NEUTRAL,2,Bitcoin payment question,,read,pre,0,4.255555555555556,0
+117,hpkfss7,Celsius,comment,N,NEUTRAL,1,Vague,,read,pre,1,18.857142857142858,0
+118,dduexg5,OneCoin,comment,N,NEUTRAL,1,"Shorting question, no tie",,read,pre,0,18.41935483870968,0
+119,ivsdt0l,FTX,comment,N,NEUTRAL,2,Generic withdraw advice,,read,post,1,110.25396825396824,0
+120,k08k75v,Centra,comment,N,NEUTRAL,1,Unnamed famous scam,,read,post,1,3.523809523809524,0
+121,dsv6qor,OneCoin,comment,N,NEUTRAL,3,About Hashflare,,read,pre,1,6.206349206349207,0
+122,ds1t78s,Centra,comment,N,NEUTRAL,3,Tracing discussion,,read,pre,0,4.255555555555556,0
+123,hwuo4vm,FTX,comment,N,NEUTRAL,2,Vague,,read,pre,0,249.56451612903223,0
+124,k07vz2j,Centra,comment,Y,AFTERMATH,1,"Quotes project turned out fraudulent, endorsers backlash",faced backlash when the project turned out to be fraudulent,read,post,1,3.523809523809524,0
+125,gulr2ys,Celsius,comment,N,NEUTRAL,3,Sim swaps,,read,pre,0,233.70967741935485,0
+126,j01bvgf,FTX,comment,N,NEUTRAL,2,About Binance stablecoins,,read,post,1,110.25396825396824,0
+127,iw1br9b,FTX,comment,N,NEUTRAL,1,Vague blockchain remark,,read,post,0,1168.3387096774193,1
+128,dn7n1zv,Centra,comment,N,NEUTRAL,2,Vague,,read,pre,0,4.255555555555556,1
+129,if6mzub,OneCoin,comment,N,NEUTRAL,1,"Joke, no clear tie",,read,post,0,54.46774193548387,1
+130,j2suqkr,OneCoin,comment,N,NEUTRAL,2,Generic Ponzi remark,,read,post,1,17.666666666666668,0
+131,iyj9bwi,FTX,comment,N,NEUTRAL,1,Generic failed exchanges,,read,post,0,1168.3387096774193,0
+132,jd7hr8g,OneCoin,comment,N,NEUTRAL,3,Thanks,,read,post,0,54.46774193548387,0
+133,idquz0y,Centra,comment,N,NEUTRAL,3,About XMR,,read,post,1,3.523809523809524,0
+134,65r3j3,OneCoin,post,N,NEUTRAL,3,Subreddit joke,,read,pre,0,18.41935483870968,1
+135,j0b5flc,FTX,comment,Y,AFTERMATH,3,"FTX put out of business, fraud exposed",Binance did put FTX out of business,read,post,1,110.25396825396824,0
+136,vz1ief,Celsius,post,Y,AFTERMATH,3,Bankruptcy filing,Celsius Files for Bankruptcy as Users Worry,read,post,1,65.60317460317461,0
+137,igxg5sb,Celsius,comment,N,NEUTRAL,3,Politics,,read,post,0,494.0161290322581,0
+138,hby7kyw,Celsius,comment,N,NEUTRAL,3,SOL FTM price,,read,pre,0,233.70967741935485,1
+139,ixy8kkk,Celsius,comment,N,NEUTRAL,2,Generic investing advice,,read,post,1,65.60317460317461,0
+140,kandmrc,Celsius,comment,N,NEUTRAL,3,National debt,,read,post,0,494.0161290322581,0
+141,ic2odh8,Celsius,comment,Y,WARNING,1,Asks about withdrawal problems,people will have problems withdrawing their coins,read,post,1,65.60317460317461,1
+142,qaqy92,Celsius,post,Y,WARNING,2,Cease and desist on lenders including Celsius,Cease and Desist orders have been served,read,pre,0,233.70967741935485,0
+143,if8532x,FTX,comment,N,NEUTRAL,3,Market correlation,,read,pre,0,249.56451612903223,0
+144,jiakhag,Centra,comment,N,NEUTRAL,3,About SafeMoon,,read,post,1,3.523809523809524,0
+145,714s35,OneCoin,post,Y,WARNING,3,"Calls OneCoin scam, advised taking money out",We told them to take it out,read,pre,1,6.206349206349207,0
+146,djnvzq5,OneCoin,comment,N,NEUTRAL,3,Sailing joke,,read,pre,1,6.206349206349207,0
+147,jxu7srn,OneCoin,comment,N,NEUTRAL,2,Generic advice,,read,post,1,17.666666666666668,0
+148,hbztlma,Celsius,comment,N,NEUTRAL,2,Bear market losses generally,,read,pre,0,233.70967741935485,0
+149,gn4riqt,OneCoin,comment,N,NEUTRAL,3,No content,,read,post,0,54.46774193548387,0
+150,dybq448,Centra,comment,Y,PROMOTION,1,Urges people to look at the project's use case,look at the actual problem this project is solving,read,post,0,28.64516129032258,1
+151,iavxpt9,FTX,comment,N,NEUTRAL,2,About Kucoin,,read,pre,1,19.65079365079365,0
+152,h7oqfvx,Celsius,comment,N,NEUTRAL,3,BTC price,,read,pre,1,18.857142857142858,0
+153,djnv0m3,OneCoin,comment,N,NEUTRAL,3,Interpersonal,,read,pre,0,18.41935483870968,1
+154,71k6gd,Centra,post,Y,NEUTRAL,1,"Unboxing video title, no stance",First Unboxing Video from Early Investors,read,pre,0,4.255555555555556,0
+155,djnv2s4,OneCoin,comment,N,NEUTRAL,3,Insult,,read,pre,0,18.41935483870968,0
+156,6val89,Centra,post,Y,NEUTRAL,2,"Descriptive title, no judgment",Centra Tech: Making Blockchain Assets Spendable,read,pre,0,4.255555555555556,0
+157,jicnbnv,Centra,comment,N,NEUTRAL,3,About SafeMoon,,read,post,1,3.523809523809524,0
+158,hx58t91,FTX,comment,N,NEUTRAL,3,BTC price,,read,pre,0,249.56451612903223,0
+159,ic8no8k,Celsius,comment,N,NEUTRAL,1,"Ponzi remark, Celsius not named",Felt like a Ponzi scheme,read,post,1,65.60317460317461,0
+160,dmusvl8,OneCoin,comment,Y,AFTERMATH,3,"Europol hunt, victims scammed out of millions",Europol is looking for these guys,read,pre,1,6.206349206349207,0
+161,j3jppik,FTX,comment,N,NEUTRAL,3,Charity costs,,read,post,0,1168.3387096774193,0
+162,gyk7u6i,OneCoin,comment,N,NEUTRAL,2,Generic crypto adoption,,read,post,1,17.666666666666668,0
+163,ivcu3b7,FTX,comment,Y,AFTERMATH,2,"Sarcastic, FTX already gone",FTX won't go bankrupt,read,pre,1,19.65079365079365,1
+164,hcso9w9,FTX,comment,Y,WARNING,1,Suspicious wallet withdrawal pattern,why would they only serve 1 customer per block,read,pre,1,19.65079365079365,0
+165,k0yj7e2,OneCoin,comment,N,NEUTRAL,3,Generic,,read,post,0,54.46774193548387,0
+166,i9os4i1,FTX,comment,N,NEUTRAL,1,"Ponzi remark, FTX not named",,read,pre,1,19.65079365079365,0
+167,k0879c5,Centra,comment,N,NEUTRAL,1,"Generic rug pull, influencers",,read,post,1,3.523809523809524,0
+168,i1h4nrb,FTX,comment,N,NEUTRAL,3,About LRC,,read,pre,0,249.56451612903223,0
+169,k07x0kc,Centra,comment,N,NEUTRAL,2,Tom Hanks endorsement,,read,post,0,28.64516129032258,1
+170,jibe4jw,Centra,comment,N,NEUTRAL,1,Unnamed scam,,read,post,1,3.523809523809524,0
+171,dwuec6e,Centra,comment,Y,WARNING,2,Advises CTR holders time to sell,innocent parties with CTR have time to sell,read,post,0,28.64516129032258,0
+172,ds2ee96,Centra,comment,Y,PROMOTION,1,Enthusiastic about spending crypto,I can just go to Walmart,read,pre,0,4.255555555555556,0
+173,jct9nye,Celsius,comment,N,NEUTRAL,3,Joke,,read,post,0,494.0161290322581,1
+174,6a7mro,OneCoin,post,Y,WARNING,2,Central bank task force against OneCoin,Central Bank Organizes Task Force Against OneCoin,read,pre,0,18.41935483870968,0
+175,ds2kg5v,Centra,comment,N,NEUTRAL,3,Laszlo pizza joke,,read,pre,0,4.255555555555556,0
+176,jiaxo7n,Centra,comment,N,NEUTRAL,3,Joke,,read,post,0,28.64516129032258,0
+177,jz2f2k4,Centra,comment,N,NEUTRAL,1,"Rug pull revenge joke, no tie",,read,post,1,3.523809523809524,0
+178,dwut6if,Centra,comment,N,NEUTRAL,1,Delisting of unnamed coin,,read,post,1,3.523809523809524,1
+179,jumotc4,OneCoin,comment,N,NEUTRAL,1,Generic MLM warning,,read,post,1,17.666666666666668,0
+180,iftgou5,FTX,comment,N,NEUTRAL,1,Unnamed platform withdrawals,,read,pre,1,19.65079365079365,0
+181,7rsp5l,Centra,post,Y,NEUTRAL,1,"Mayweather card photo, no stance",Floyd mayweather using his centra card,read,pre,0,4.255555555555556,0
+182,if86gng,FTX,comment,N,NEUTRAL,2,PayPal suggestion,,read,pre,1,19.65079365079365,0
+183,dnxxoav,Centra,comment,Y,WARNING,3,Recalls evidence Centra is a scam,lengthy post about it being a scam,read,pre,1,1.0,0
+184,l115n6f,FTX,comment,N,NEUTRAL,3,Bot scam explanation,,read,post,1,110.25396825396824,0
+185,jyts4ys,OneCoin,comment,N,NEUTRAL,2,Vague,,read,post,0,54.46774193548387,1
+186,hh8akn1,Celsius,comment,N,NEUTRAL,2,About Nexo,,read,pre,1,18.857142857142858,0
+187,jiba09y,Centra,comment,N,NEUTRAL,3,About Safemoon,,read,post,0,28.64516129032258,0
+188,krec5hj,Centra,comment,N,NEUTRAL,2,Vague,,read,post,0,28.64516129032258,0
+189,dlmf93d,OneCoin,comment,Y,WARNING,3,Calls OneCoin victims gullible,"gullible enough to fall for ""OneCoin""",read,pre,0,18.41935483870968,0
+190,ivdgn5w,FTX,comment,N,NEUTRAL,2,Vague,,read,pre,0,249.56451612903223,0
+191,eap5q38,OneCoin,comment,N,NEUTRAL,1,"Dad invested, no OneCoin tie",,read,pre,0,18.41935483870968,0
+192,hm9vbuu,OneCoin,comment,N,NEUTRAL,3,GBP joke,,read,post,0,54.46774193548387,0
+193,ive93vz,FTX,comment,Y,WARNING,1,"Calls flywheel scheme a massive fraud, Ponzi-like","This whole ""flywheel"" scheme just looks like a massive fraud",read,pre,1,19.65079365079365,0
+194,hevvwux,Celsius,comment,N,NEUTRAL,3,Price winners,,read,pre,0,233.70967741935485,0
+195,gtbwsoq,Celsius,comment,N,NEUTRAL,3,About Brave browser,,read,pre,0,233.70967741935485,0
+196,dn6uq1p,Centra,comment,Y,PROMOTION,2,Defends Centra as not a scam,"Centra isn't a scam, gotta understand",read,pre,1,1.0,0
+197,jz2ia45,Centra,comment,N,NEUTRAL,2,Song lyric,,read,post,0,28.64516129032258,0
+198,hvcukt3,Celsius,comment,N,NEUTRAL,3,Agreement only,,read,pre,0,233.70967741935485,0
+199,ixqbz14,FTX,comment,N,NEUTRAL,1,Vague,,read,post,0,1168.3387096774193,0
+200,igy3bad,Celsius,comment,N,NEUTRAL,3,Joke,,read,post,0,494.0161290322581,0
+201,jevzg97,Celsius,comment,Y,AFTERMATH,3,Lists red flags looking back after collapse,covering this for months on Twitter prior to the collapse,read,post,1,65.60317460317461,0
+202,iwb27b2,FTX,comment,Y,AFTERMATH,1,Joke about bankruptcy,Dos Kwons 2: Bankruptcy No Jutsu,read,post,1,110.25396825396824,1
+203,gy7piiq,FTX,comment,N,NEUTRAL,3,Health care,,read,pre,0,249.56451612903223,0
+204,j0b0wtv,FTX,comment,Y,AFTERMATH,3,Cites SEC charges against SBF,SEC Charges Samuel Bankman-Fried with Defrauding Investors,read,post,1,110.25396825396824,0
+205,jyrvph8,OneCoin,comment,N,NEUTRAL,3,Thanos quote,,read,post,0,54.46774193548387,0
+206,nwbu1vx,FTX,comment,Y,NEUTRAL,2,"Media photo joke, no stance",picture of SBF with Gisele Bundchen,read,post,0,1168.3387096774193,0
+207,gw961ff,Celsius,comment,N,NEUTRAL,3,BTC loans,,read,pre,1,18.857142857142858,1
+208,dgcwh9s,OneCoin,comment,N,NEUTRAL,3,Generic,,read,pre,1,6.206349206349207,0
+209,87sf1q,Centra,post,Y,NEUTRAL,2,Events list mentions Centra event,Centra added ICON,read,pre,0,4.255555555555556,0
+210,j5h1mqh,OneCoin,comment,N,NEUTRAL,3,Cardano links,,read,post,0,54.46774193548387,0
+211,iuta63y,Celsius,comment,N,NEUTRAL,2,Generic,,read,post,0,494.0161290322581,0
+212,h63inf1,Celsius,comment,N,NEUTRAL,3,"Promotes OUSD, not Celsius",,read,pre,1,18.857142857142858,0
+213,dmv5yzr,OneCoin,comment,Y,WARNING,3,Calls OneCoin MLM ponzi,It is MLM pozi scheme,read,pre,1,6.206349206349207,0
+214,juj9f1q,OneCoin,comment,N,NEUTRAL,3,BTC memory,,read,post,0,54.46774193548387,0
+215,if931n6,FTX,comment,N,NEUTRAL,2,Self custody debate,,read,pre,1,19.65079365079365,0
+216,gpnaobo,Centra,comment,N,NEUTRAL,3,Einsteinium,,read,post,0,28.64516129032258,0
+217,gqpanra,FTX,comment,N,NEUTRAL,3,Investing advice,,read,pre,1,19.65079365079365,1
+218,i3jxvu9,Celsius,comment,N,NEUTRAL,2,Vague question,,read,pre,0,233.70967741935485,0
+219,dgx41bc,OneCoin,comment,Y,WARNING,3,"Calls OneCoin a scam, legal threats",OneCoin/OneLife being a SCAM,read,pre,1,6.206349206349207,0
+220,i1jdb5e,FTX,comment,N,NEUTRAL,3,GME marketplace,,read,pre,0,249.56451612903223,0
+221,kre4iy2,Centra,comment,N,NEUTRAL,2,Vague,,read,post,1,3.523809523809524,0
+222,hct1d9q,FTX,comment,N,NEUTRAL,3,Moons thanks,,read,pre,0,249.56451612903223,0
+223,dgwhqqa,OneCoin,comment,Y,WARNING,1,Journalist resisting OneCoin lawyers' pressure,dem ganzen Treiben von Onecoin und deren Anwälten,read,pre,0,18.41935483870968,1
+224,id9k7v8,Celsius,comment,N,NEUTRAL,1,"Doubts fraud, Celsius not named",,read,post,1,65.60317460317461,0
+225,ddtl7e0,OneCoin,comment,Y,WARNING,3,Calls OneCoin a scam needing shutdown,arrest the heads of this scam,read,pre,1,6.206349206349207,0
+226,jew8384,Celsius,comment,Y,AFTERMATH,3,Celsius went insolvent,Celcius using shady practices and going insolvent,read,post,1,65.60317460317461,0
+227,ivwxtys,FTX,comment,N,NEUTRAL,1,Unnamed target,,read,post,1,110.25396825396824,0
+228,gpp60w9,Centra,comment,N,NEUTRAL,3,About REQ,,read,post,0,28.64516129032258,1
+229,djbb1o8,OneCoin,comment,Y,WARNING,1,Says they push ponzi in third world,hopimg the uneducated will fall for their ponzi,read,pre,1,6.206349206349207,0
+230,j2vi48v,FTX,comment,Y,AFTERMATH,1,Pre-trial detention for fraud,Pre-trial detention without bond,read,post,1,110.25396825396824,0
+231,eatrezg,Centra,comment,N,NEUTRAL,2,Vague,,read,post,0,28.64516129032258,0
+232,djj4bqw,OneCoin,comment,N,NEUTRAL,2,Vague,,read,pre,0,18.41935483870968,0
+233,dn61poh,Centra,comment,N,NEUTRAL,3,Transaction times,,read,pre,0,4.255555555555556,0
+234,j0eqj9s,FTX,comment,N,NEUTRAL,3,Moons joke,,read,post,0,1168.3387096774193,0
+235,igjo67a,Celsius,comment,Y,AFTERMATH,2,"Celsius already went bankrupt, cited as lesson",everyone called it Fud and then they went bankrupt,read,post,1,65.60317460317461,0
+236,ic7n2d2,Celsius,comment,N,NEUTRAL,3,About Tether,,read,post,1,65.60317460317461,0
+237,h64abx6,Celsius,comment,N,NEUTRAL,3,Canadian exchanges,,read,pre,0,233.70967741935485,0
+238,dsvz6qd,OneCoin,comment,N,NEUTRAL,2,Vague praise,,read,pre,0,18.41935483870968,0
+239,gx1za25,Celsius,comment,N,NEUTRAL,3,Mining hardware,,read,pre,0,233.70967741935485,0
+240,jiccxd8,Centra,comment,N,NEUTRAL,3,About Safemoon,,read,post,0,28.64516129032258,0
+241,izxit9d,Celsius,comment,Y,AFTERMATH,1,Bankruptcy proceedings disclosure,"documents, names, and addresses for bankruptcy proceedings",read,post,1,65.60317460317461,1
+242,h0h0zvs,Celsius,comment,N,NEUTRAL,3,DeFi options,,read,pre,0,233.70967741935485,0
+243,ivp2qmx,FTX,comment,N,NEUTRAL,1,Generic,,read,post,1,110.25396825396824,1
+244,gpnslam,OneCoin,comment,N,NEUTRAL,1,Generic scams,,read,post,1,17.666666666666668,1
+245,krekcpc,Centra,comment,N,NEUTRAL,2,Vague,,read,post,1,3.523809523809524,0
+246,igs6kiw,Celsius,comment,N,NEUTRAL,2,Joke,,read,post,0,494.0161290322581,0
+247,ds2qsr2,Centra,comment,Y,NEUTRAL,2,Asks about Centra ATMs,wondered what a 'Centra CCE ATM' is,read,pre,0,4.255555555555556,1
+248,jwhfinu,Celsius,comment,N,NEUTRAL,3,Joke,,read,post,0,494.0161290322581,0
+249,idi7o8q,Celsius,comment,Y,WARNING,2,Asks about insolvency risk,What’s the biggest insolvency risk/blind spot?,read,post,0,494.0161290322581,0
+250,dwrpe1i,Centra,comment,N,NEUTRAL,3,About Coralex,,read,post,1,3.523809523809524,0
+251,igktfla,Celsius,comment,N,NEUTRAL,2,About Voyager,,read,post,0,494.0161290322581,1
+252,dsuvqw9,OneCoin,comment,N,NEUTRAL,3,FAQ,,read,pre,0,18.41935483870968,0
+253,jujbl7q,OneCoin,comment,N,NEUTRAL,2,Generic,,read,post,1,17.666666666666668,0
+254,dgx9o9h,OneCoin,comment,Y,WARNING,2,"Quotes OneCoin as cancer, discusses fighting them",OneCoin is like a cancer to the cryptocurrency,read,pre,1,6.206349206349207,0
+255,dq00slf,Centra,comment,Y,NEUTRAL,2,Describes Centra card neutrally,Namely TenX and Centra (and some others),read,pre,1,1.0,0
+256,krgrku3,Centra,comment,N,NEUTRAL,3,Vague,,read,post,0,28.64516129032258,0
+257,z9gl1w,FTX,post,Y,AFTERMATH,3,Lessons from FTX collapse,The primary [reason behind the FTX collapse],read,post,1,110.25396825396824,1
+258,dnlu7q2,OneCoin,comment,Y,WARNING,1,"Has scam feeling, wants proof",i defiantly have a scam feeling about it,read,pre,1,6.206349206349207,0
+259,djj1gsc,OneCoin,comment,N,NEUTRAL,1,Generic scam remark,,read,pre,1,6.206349206349207,0
+260,io72fwe,Celsius,comment,N,NEUTRAL,1,Generic crypto ponzi,,read,post,1,65.60317460317461,0
+261,gmqzeyc,FTX,comment,N,NEUTRAL,2,Unnamed coin,,read,pre,0,249.56451612903223,1
+262,7d6umn,Centra,post,Y,NEUTRAL,2,Plain news headline,Centra becomes executive member of leading blockchain trade association,read,pre,0,4.255555555555556,0
+263,ic7g3kg,Celsius,comment,N,NEUTRAL,3,Vague,,read,post,0,494.0161290322581,0
+264,k08foy5,Centra,comment,N,NEUTRAL,3,Generic advice,,read,post,1,3.523809523809524,0
+265,krivqn4,Centra,comment,N,NEUTRAL,2,Vague,,read,post,0,28.64516129032258,1
+266,jxrqpjg,OneCoin,comment,N,NEUTRAL,1,Returns joke,,read,post,0,54.46774193548387,1
+267,jyqznwp,OneCoin,comment,Y,AFTERMATH,1,Speculates where Ruja disappeared to,she could have disappeared way inside a crowded city,read,post,1,17.666666666666668,1
+268,6sclza,Centra,post,Y,WARNING,3,Claims Centra is a scam,Why I think Centra.Tech is a scam,read,pre,1,1.0,1
+269,ifsu95f,FTX,comment,Y,WARNING,2,"Can't pay withdrawals, bank run",another debt they can't pay,read,pre,1,19.65079365079365,1
+270,drwhsfd,Centra,comment,N,NEUTRAL,2,Unnamed platform,,read,pre,1,1.0,1
+271,ds2whm4,Centra,comment,N,NEUTRAL,3,Agreement,,read,pre,0,4.255555555555556,1
+272,jb69tp8,Celsius,comment,N,NEUTRAL,1,Vague,,read,post,0,494.0161290322581,0
+273,dt2g38j,OneCoin,comment,Y,WARNING,2,Calls it ponzi near collapse,a ponzi-scheme on the verge of collapse,read,pre,1,6.206349206349207,1
+274,jz2np0p,Centra,comment,N,NEUTRAL,2,Boxers and future scams,,read,post,1,3.523809523809524,0
+275,j5xinpt,FTX,comment,N,NEUTRAL,2,Vague,,read,post,1,110.25396825396824,0
+276,jct6p1k,Celsius,comment,Y,AFTERMATH,3,Lost coins through Celsius,"lost coins through ftx, Celsius",read,post,1,65.60317460317461,0
+277,hjvctkg,Celsius,comment,N,NEUTRAL,2,Question,,read,pre,0,233.70967741935485,0
+278,j3lch01,FTX,comment,N,NEUTRAL,2,Insult,,read,post,0,1168.3387096774193,0
+279,jogajpc,Celsius,comment,N,NEUTRAL,3,Generic,,read,post,0,494.0161290322581,1
+280,jvaj0pz,OneCoin,comment,N,NEUTRAL,2,Generic,,read,post,1,17.666666666666668,1
+281,j4oewav,FTX,comment,N,NEUTRAL,2,About Gemini Earn,,read,post,0,1168.3387096774193,0
+282,j6phpl,OneCoin,post,Y,WARNING,1,Regulator had warning against OneCoin,removed its warning against OneCoin,read,post,1,17.666666666666668,0
+283,hjoka0i,Celsius,comment,N,NEUTRAL,3,Aave rate,,read,pre,0,233.70967741935485,1
+284,dwtxlu6,Centra,comment,N,NEUTRAL,1,Unnamed delisted coin,,read,post,1,3.523809523809524,0
+285,h4u736r,Celsius,comment,N,NEUTRAL,3,ADA,,read,pre,0,233.70967741935485,1
+286,hwun36f,FTX,comment,N,NEUTRAL,3,QR code,,read,pre,0,249.56451612903223,1
+287,gpmw86i,Centra,comment,N,NEUTRAL,3,About Request,,read,post,0,28.64516129032258,0
+288,74g006,Centra,post,Y,NEUTRAL,2,Plain listing news,Binance to Add Centra Tech CTR Token,read,pre,0,4.255555555555556,1
+289,hc3apbq,Celsius,comment,N,NEUTRAL,3,Vague,,read,pre,0,233.70967741935485,1
+290,ddy0f12,OneCoin,comment,N,NEUTRAL,1,Dealshaker joke,,read,pre,0,18.41935483870968,0
+291,djon309,OneCoin,comment,N,NEUTRAL,3,Dog joke,,read,pre,0,18.41935483870968,0
+292,j5ggk39,OneCoin,comment,N,NEUTRAL,3,About CZ,,read,post,1,17.666666666666668,1
+293,iw9xdpt,FTX,comment,N,NEUTRAL,1,"Generic exchange fraud lesson, FTX not named",,read,post,1,110.25396825396824,0
+294,dn5qruy,Centra,comment,N,NEUTRAL,2,BTC purchase,,read,pre,0,4.255555555555556,0
+295,dwu6d1r,Centra,comment,Y,WARNING,1,"Exchange investigating, may delist","If they delist it, they will give 3 days",read,post,0,28.64516129032258,1
+296,ds2hoyj,Centra,comment,N,NEUTRAL,2,Crypto cards generally,,read,pre,0,4.255555555555556,0
+297,djogb3a,OneCoin,comment,N,NEUTRAL,2,Bitcoin scammers,,read,pre,1,6.206349206349207,0
+298,799yj5,Centra,post,N,NEUTRAL,3,News sites question,,read,pre,0,4.255555555555556,0
+299,ic66ugq,Celsius,comment,Y,WARNING,2,Accuses blocking withdrawals,Preventing the plebs from withdrawing,read,post,1,65.60317460317461,0
+300,h6tlzuf,Celsius,comment,N,NEUTRAL,3,About Kraken,,read,pre,1,18.857142857142858,0
+301,k0h0fr2,FTX,comment,Y,WARNING,1,Calls it glorified Ponzi with user money,just a glorified Ponzi,read,post,1,110.25396825396824,1
+302,ds2mt88,Centra,comment,N,NEUTRAL,3,Taxes,,read,pre,0,4.255555555555556,0
+303,ds35t93,Centra,comment,N,NEUTRAL,3,Video link,,read,pre,0,4.255555555555556,0
+304,ds1206b,Centra,comment,N,NEUTRAL,3,XRP,,read,pre,0,4.255555555555556,0
+305,juj4ymm,OneCoin,comment,N,NEUTRAL,2,Generic altcoin scam claim,,read,post,1,17.666666666666668,1
+306,ddsla0g,OneCoin,comment,Y,NEUTRAL,2,"Links research paper on OneCoin, no stance",is-onecoin-permissible,read,pre,0,18.41935483870968,0
+307,jiboje0,Centra,comment,N,NEUTRAL,2,About Solana,,read,post,0,28.64516129032258,0
+308,izhetqi,FTX,comment,N,NEUTRAL,2,Vague,,read,post,0,1168.3387096774193,0
+309,dswsu81,OneCoin,comment,N,NEUTRAL,2,About Steneum,,read,pre,1,6.206349206349207,0
+310,ivztf6m,FTX,comment,N,NEUTRAL,3,Politics,,read,post,0,1168.3387096774193,0
+311,jstcfjc,FTX,comment,N,NEUTRAL,2,Vague,,read,post,0,1168.3387096774193,0
+312,j0a1twi,FTX,comment,N,NEUTRAL,2,About Binance,,read,post,1,110.25396825396824,0
+313,j8rjuku,FTX,comment,N,NEUTRAL,3,Vague,,read,post,0,1168.3387096774193,0
+314,ive058s,FTX,comment,N,NEUTRAL,3,Vague,,read,pre,0,249.56451612903223,0
+315,dldvbnl,Centra,comment,N,NEUTRAL,3,Log file,,read,pre,0,4.255555555555556,0
+316,ds13lmk,Centra,comment,N,NEUTRAL,2,About Monaco cards,,read,pre,0,4.255555555555556,0
+317,hvft96k,Celsius,comment,Y,WARNING,1,Predicts Celsius disaster,Celsius is going to be an epic hack,read,pre,0,233.70967741935485,0
+318,idr88uj,Centra,comment,N,NEUTRAL,3,Banking vs Bitcoin,,read,post,0,28.64516129032258,1
+319,hp59gza,FTX,comment,N,NEUTRAL,3,About Bitpanda,,read,pre,0,249.56451612903223,0
+320,hb2apgn,Celsius,comment,N,NEUTRAL,3,Vague,,read,pre,0,233.70967741935485,1
+321,ic7jpl7,Celsius,comment,N,NEUTRAL,3,ETH merge,,read,post,0,494.0161290322581,0
+322,h8mm870,Celsius,comment,N,NEUTRAL,3,Taxes,,read,pre,1,18.857142857142858,1
+323,8e0p39,Centra,post,Y,AFTERMATH,3,Co-founder charged with fraud,Third Co-Founder Of Centra Tech Charged,read,post,1,3.523809523809524,0
+324,ieg8f3a,FTX,comment,N,NEUTRAL,2,Generic cold storage advice,,read,pre,1,19.65079365079365,0
+325,hm1kfch,OneCoin,comment,N,NEUTRAL,3,Other coins,,read,post,1,17.666666666666668,0
+326,kx9udxu,FTX,comment,Y,AFTERMATH,3,FTX bankruptcy estate selling SOL,The FTX bankruptcy estate is selling 41 million,read,post,1,110.25396825396824,1
+327,dwurw07,Centra,comment,N,NEUTRAL,2,Generic drama,,read,post,0,28.64516129032258,0
+328,du0zp72,Centra,comment,N,NEUTRAL,3,Bot,,read,pre,0,4.255555555555556,0
+329,htphrz3,FTX,comment,N,NEUTRAL,3,About PSY,,read,pre,0,249.56451612903223,0
+330,h0i49se,Celsius,comment,N,NEUTRAL,3,"Promotes Anchor, not Celsius",,read,pre,1,18.857142857142858,0
+331,hciydzt,FTX,comment,N,NEUTRAL,2,Vague,,read,pre,0,249.56451612903223,0
+332,9qpocg,Centra,post,Y,AFTERMATH,2,"Promoters sued, Centra turned out a scam",Floyd Mayweather and DJ Khaled sued for promoting Centra,read,post,1,3.523809523809524,0
+333,hi76tyz,FTX,comment,N,NEUTRAL,2,Vague,,read,pre,0,249.56451612903223,0
+334,ht2enli,FTX,comment,N,NEUTRAL,3,About Gemini,,read,pre,1,19.65079365079365,0
+335,ifjbrh8,Celsius,comment,N,NEUTRAL,2,Generic ponzi definition,,read,post,1,65.60317460317461,0
+336,8azpny,Centra,post,Y,AFTERMATH,2,Mentions Centra founders arrested,the founders of Centra token have been arrested,read,post,0,28.64516129032258,0
+337,if428yx,FTX,comment,N,NEUTRAL,3,Vague,,read,pre,0,249.56451612903223,0
+338,j0aorsl,FTX,comment,N,NEUTRAL,3,Joke,,read,post,1,110.25396825396824,0
+339,gyl5qkd,OneCoin,comment,N,NEUTRAL,2,Netflix remark,,read,post,0,54.46774193548387,0
+340,mdgcqsm,FTX,comment,N,NEUTRAL,2,Pump.fun scams,,read,post,1,110.25396825396824,0
+341,dn5tfiy,Centra,comment,N,NEUTRAL,3,Bitcoin acceptance,,read,pre,0,4.255555555555556,0
+342,ds1f283,Centra,comment,Y,WARNING,3,Calls Centra top scam,Centra is at the top of the list,read,pre,1,1.0,0
+343,gthj0g9,Celsius,comment,N,NEUTRAL,2,Unnamed token,,read,pre,1,18.857142857142858,0
+344,h0bnx9q,Celsius,comment,N,NEUTRAL,3,Ledger scam,,read,pre,1,18.857142857142858,0
+345,ds2zhqs,Centra,comment,Y,WARNING,1,Calls company a fraud,This company is a fraud,read,pre,1,1.0,0
+346,ds3khbf,Centra,comment,Y,WARNING,1,Doubts Centra product is real,Centra seems to be only available to Reddit users,read,pre,0,4.255555555555556,0
+347,ixboxqx,FTX,comment,N,NEUTRAL,2,Satire link,,read,post,1,110.25396825396824,0
+348,dgwbxjf,OneCoin,comment,Y,WARNING,3,Calls OneCoin known scammers,side with known scammers,read,pre,1,6.206349206349207,0
+349,ic6f99x,Celsius,comment,Y,AFTERMATH,2,Implosion already happened,Trader University actually called the implosion,read,post,0,494.0161290322581,0
+350,9popk5,OneCoin,post,Y,WARNING,1,Sarcastic use of OneCoin as scam benchmark,Ruja Ignatova personally oversaw the entire process,read,pre,0,18.41935483870968,0
+351,gjzrcl3,Celsius,comment,N,NEUTRAL,3,About Nexo,,read,pre,1,18.857142857142858,0
+352,k07t4qo,Centra,comment,N,NEUTRAL,2,Influencer joke,,read,post,1,3.523809523809524,0
+353,7r6chx,OneCoin,post,Y,WARNING,3,Lists Onecoin among active ponzi schemes,The ponzi and pyramid schemes currently around,read,pre,1,6.206349206349207,0
+354,k1dumf5,Celsius,comment,Y,AFTERMATH,3,Remember when people trusted Mashinsky,Do you remember when a subset of CC thought Alex Mashinsky,read,post,0,494.0161290322581,0
+355,k07x0sx,Centra,comment,N,NEUTRAL,1,Unnamed scammer,,read,post,1,3.523809523809524,0
+356,hvxawr3,Celsius,comment,N,NEUTRAL,2,DeFi and Unido,,read,pre,1,18.857142857142858,0
+357,k08g68y,Centra,comment,N,NEUTRAL,2,The Rock,,read,post,1,3.523809523809524,1
+358,ds2jx6i,Centra,comment,N,NEUTRAL,3,Laws,,read,pre,0,4.255555555555556,1
+359,gwy74um,Centra,comment,N,NEUTRAL,3,Argument,,read,post,0,28.64516129032258,0
+360,hvcyu9s,Celsius,comment,Y,WARNING,2,"Warns could lose everything, not insured",If they do an exit scam or get robbed,read,pre,1,18.857142857142858,1
+361,7obf5j,Centra,post,Y,PROMOTION,3,Urges ordering Centra card,"Centra NOT affected by wavecrest issue, order yours today",read,pre,0,4.255555555555556,0
+362,iycdrh7,FTX,comment,N,NEUTRAL,3,BTC price,,read,post,0,1168.3387096774193,0
+363,h09mn3o,Celsius,comment,N,NEUTRAL,3,Stablecoins,,read,pre,1,18.857142857142858,0
+364,ds2j21n,Centra,comment,N,NEUTRAL,3,Taxes,,read,pre,0,4.255555555555556,0
+365,i1y9u9c,Celsius,comment,Y,WARNING,2,Reports funds stuck in limbo,pretty much limbo for any coins there,read,pre,1,18.857142857142858,0
+366,kangv8y,Celsius,comment,N,NEUTRAL,3,About Binance,,read,post,1,65.60317460317461,0
+367,jyq1qe8,OneCoin,comment,Y,AFTERMATH,2,Hopes fugitive founder gets caught and jailed,I hope she gets caught and jailed,read,post,1,17.666666666666668,0
+368,i4v1rjl,Celsius,comment,N,NEUTRAL,3,HDAO staking,,read,pre,0,233.70967741935485,0
+369,dn6casm,Centra,comment,N,NEUTRAL,3,BTC pricing,,read,pre,1,1.0,0
+370,h7yj5d7,OneCoin,comment,N,NEUTRAL,3,Deleted,,read,post,0,54.46774193548387,1
+371,gk23xbq,Celsius,comment,N,NEUTRAL,3,Banking,,read,pre,1,18.857142857142858,0
+372,ivdtd7k,FTX,comment,Y,AFTERMATH,2,Refers to the FTX fiasco,best ELI5 comment about the ftx fiasco,read,pre,0,249.56451612903223,0
+373,iareaw9,Celsius,comment,Y,PROMOTION,1,Dismisses red flags about Celsius,your reasons now are no more than,read,pre,1,18.857142857142858,0
+374,gniws60,Celsius,comment,N,NEUTRAL,3,Airdrops,,read,pre,1,18.857142857142858,0
+375,j5sam3v,Celsius,comment,N,NEUTRAL,2,About FTX and CZ,,read,post,1,65.60317460317461,0
+376,ini4f7q,FTX,comment,N,NEUTRAL,2,Gaming,,read,pre,0,249.56451612903223,0
+377,drgefsp,Centra,comment,N,NEUTRAL,1,Vague,,read,pre,0,4.255555555555556,0
+378,j5snp9x,Celsius,comment,N,NEUTRAL,3,Insult,,read,post,0,494.0161290322581,0
+379,dswberm,OneCoin,comment,N,NEUTRAL,3,About Gainer,,read,pre,1,6.206349206349207,0
+380,l138gpg,OneCoin,comment,N,NEUTRAL,3,Tip bot,,read,post,0,54.46774193548387,0
+381,h0bgw5i,Celsius,comment,N,NEUTRAL,3,Exchange custody,,read,pre,0,233.70967741935485,0
+382,en0igp2,Celsius,comment,N,NEUTRAL,1,Unnamed ponzi,,read,pre,1,18.857142857142858,0
+383,f3596zf,OneCoin,comment,N,NEUTRAL,3,About Advocare,,read,post,1,17.666666666666668,0
+384,hvy32fv,Celsius,comment,N,NEUTRAL,3,Unido,,read,pre,0,233.70967741935485,1
+385,h4xwxex,Celsius,comment,N,NEUTRAL,3,Thanks,,read,pre,0,233.70967741935485,1
+386,eaonjos,OneCoin,comment,Y,WARNING,3,OneCoin known as ponzi,"Just google onecoin, first thing that pops up",read,pre,1,6.206349206349207,0
+387,iwc089t,FTX,comment,Y,WARNING,1,Accuses fraud behind closed doors,All the fraud they have been pulling,read,post,1,110.25396825396824,1
+388,hvdio16,Celsius,comment,N,NEUTRAL,2,Leverage,,read,pre,1,18.857142857142858,0
+389,dsvhpox,OneCoin,comment,N,NEUTRAL,3,Thanks,,read,pre,0,18.41935483870968,0
+390,j2szbl1,OneCoin,comment,N,NEUTRAL,3,Crypto FUD joke,,read,post,1,17.666666666666668,0
+391,hh8nt0s,Celsius,comment,N,NEUTRAL,3,About Tether,,read,pre,1,18.857142857142858,0
+392,zi0ub5,Celsius,post,Y,AFTERMATH,3,Author lost all money after Celsius collapse,"June 2022 comes around, Celsius runs with all my money",read,post,1,65.60317460317461,0
+393,hcifbzc,FTX,comment,N,NEUTRAL,3,No mention of FTX,,read,pre,0,249.56451612903223,1
+394,kdodfkl,Celsius,comment,N,NEUTRAL,2,"Generic sale joke, no Celsius tie",,read,post,0,494.0161290322581,0
+395,ivqtqml,FTX,comment,N,NEUTRAL,2,No content tied to FTX,,read,post,0,1168.3387096774193,0
+396,id9uzkd,Celsius,comment,Y,WARNING,2,"Reports paused withdrawals, users not expecting funds back","But transfers along with withdrawals have been ""paused""",read,post,1,65.60317460317461,0
+397,7ntxfw,Centra,post,Y,WARNING,2,"Asks if Centra is scam, notes others sketched out",some people seem sketched out by these guys,read,pre,1,1.0,0
+398,dn7ehu1,Centra,comment,N,NEUTRAL,2,"Generic praise of an answer, no project tie",,read,pre,0,4.255555555555556,1
+399,j2rx5m9,OneCoin,comment,N,NEUTRAL,2,General remark about Ponzi term misuse,,read,post,1,17.666666666666668,0
+400,ddtlv8d,OneCoin,comment,Y,WARNING,2,"Says OneCoin harms bitcoin's name, must stop it",every OneCoin video mentions bitcoin. They are trying,read,pre,0,18.41935483870968,0
+401,ig73uzz,Celsius,comment,Y,AFTERMATH,2,Discusses bankruptcy filing legal effects,Automatic stay on any pending litigation upon the bankruptcy,read,post,1,65.60317460317461,0
+402,ds2jo0o,Centra,comment,N,NEUTRAL,3,About alcohol laws,,read,pre,0,4.255555555555556,0
+403,izl7bmk,FTX,comment,Y,NEUTRAL,1,"Joke about CZ calling SBF fraud, no clear stance",I was on toilet when CZ tweet,read,post,1,110.25396825396824,0
+404,je40co7,FTX,comment,Y,AFTERMATH,2,Describes FTX failure from withdrawals as past,FTX couldn't handle a few billion in withdrawals,read,post,1,110.25396825396824,0
+405,ivs5t9j,FTX,comment,Y,AFTERMATH,2,Blames customers for losses in FTX collapse,"I'd say 40% customer fault, 60% FTX",read,post,0,1168.3387096774193,0
+406,iffk3lq,FTX,comment,N,NEUTRAL,2,"Vague, nothing ties to FTX",,read,pre,0,249.56451612903223,0
+407,dhdp5ac,OneCoin,comment,Y,WARNING,2,Notes red flags in video description,"youtube videos description area, huge red flags",read,pre,1,6.206349206349207,0
+408,gpob1sz,Centra,comment,N,NEUTRAL,3,"About BAT, VET, IOTA",,read,post,0,28.64516129032258,0
+409,j2l2cac,Celsius,comment,N,NEUTRAL,2,"Loss joke, no Celsius tie",,read,post,1,65.60317460317461,1
+410,jkhmfsl,FTX,comment,N,NEUTRAL,2,"About banks vs DeFi, no FTX",,read,post,1,110.25396825396824,0
+411,jklbrat,FTX,comment,N,NEUTRAL,2,About Binance Australia licence,,read,post,1,110.25396825396824,1
+412,dsunkxi,OneCoin,comment,N,NEUTRAL,2,"About procurrency coin, not OneCoin",,read,pre,1,6.206349206349207,0
+413,jvaionj,OneCoin,comment,N,NEUTRAL,1,Sarcastic but unspecified scheme,,read,post,1,17.666666666666668,0
+414,gpninpz,Centra,comment,N,NEUTRAL,2,"Comment on a read, no Centra tie",,read,post,1,3.523809523809524,0
+415,if6lr6a,OneCoin,comment,N,NEUTRAL,2,"Mocks FBI, no OneCoin tie",,read,post,0,54.46774193548387,1
+416,h8g4s6w,FTX,comment,N,NEUTRAL,3,About oracles and API3,,read,pre,0,249.56451612903223,0
+417,hctb1y7,FTX,comment,Y,NEUTRAL,2,"Calls FUD over SBF withdrawal mechanism, mild",a clever improvement of the withdrawal mechanism,read,pre,1,19.65079365079365,0
+418,gpntosn,OneCoin,comment,N,NEUTRAL,2,About Mt Gox,,read,post,0,54.46774193548387,1
+419,jkhixbo,FTX,comment,N,NEUTRAL,2,About a bank's practices,,read,post,1,110.25396825396824,0
+420,ds2n5uy,Centra,comment,Y,NEUTRAL,2,Explains how crypto cards like Centra pay stores,"You pay Tenx,Centra,Monaco or whatever card you use",read,pre,0,4.255555555555556,1
+421,k72fkyj,Celsius,comment,N,NEUTRAL,2,General profit-taking advice,,read,post,1,65.60317460317461,0
+422,hkv56td,FTX,comment,N,NEUTRAL,2,Generic remark,,read,pre,0,249.56451612903223,1
+423,ds0zjlk,Centra,comment,N,NEUTRAL,3,About Ripple/XRP,,read,pre,0,4.255555555555556,1
+424,jnddukq,FTX,comment,N,NEUTRAL,2,Generic HODL advice,,read,post,0,1168.3387096774193,1
+425,ds2rfmo,Centra,comment,Y,NEUTRAL,2,"Says no idea how Centra works, praises TenX",i have no idea how centra works,read,pre,0,4.255555555555556,0
+426,gpml8dg,Centra,comment,N,NEUTRAL,2,About Dent,,read,post,0,28.64516129032258,1
+427,igj4vmg,Celsius,comment,N,NEUTRAL,1,Vague about rich people prison,,read,post,0,494.0161290322581,0
+428,jgbqwfg,Celsius,comment,Y,NEUTRAL,1,Comments on withdrawals going to Lido,how much of the withdrawals are going to Lido,read,post,1,65.60317460317461,0
+429,iazl48o,FTX,comment,N,NEUTRAL,2,"KuCoin-related reply, no FTX",,read,pre,1,19.65079365079365,0
+430,8gfnlv,Centra,post,N,NEUTRAL,2,"General top-100 analysis, Centra not shown",,read,post,1,3.523809523809524,1
+431,dxs25t6,Centra,comment,Y,WARNING,2,Calls Centra founders scammers,I hope Ray and Sam are made an example,read,post,1,3.523809523809524,0
+432,jz2euuj,Centra,comment,Y,WARNING,1,Wants SEC to sue these guys,The SEC should do their job and sue these guys,read,post,0,28.64516129032258,1
+433,lpgfikj,Centra,comment,N,NEUTRAL,2,General influencer question,,read,post,0,28.64516129032258,1
+434,ds2o97d,Centra,comment,N,NEUTRAL,3,About Ripple,,read,pre,0,4.255555555555556,0
+435,k07ppcx,Centra,comment,N,NEUTRAL,1,"Unnamed person, no Centra tie",,read,post,1,3.523809523809524,1
+436,igjfuvs,Celsius,comment,N,NEUTRAL,3,About an ex,,read,post,1,65.60317460317461,1
+437,h4rgc37,Celsius,comment,N,NEUTRAL,3,About Algo/Atomic staking APY,,read,pre,1,18.857142857142858,1
+438,idsfry0,Centra,comment,N,NEUTRAL,3,Network security technical talk,,read,post,0,28.64516129032258,1
+439,dsvaifd,OneCoin,comment,N,NEUTRAL,1,"About Crypto Jay, no OneCoin tie",,read,pre,1,6.206349206349207,0
+440,j1ol9z1,FTX,comment,Y,NEUTRAL,2,Joke about SBF,Sounds like SBF is also into kpop,read,post,0,1168.3387096774193,1
+441,hiv5qs2,Celsius,comment,N,NEUTRAL,2,About BSC experiment,,read,pre,0,233.70967741935485,0
+442,kk2ncv5,FTX,comment,N,NEUTRAL,3,Market timing retort,,read,post,0,1168.3387096774193,1
+443,earcdan,OneCoin,comment,N,NEUTRAL,3,About exchange UX,,read,pre,0,18.41935483870968,0
+444,iau0efr,FTX,comment,N,NEUTRAL,1,"Withdrawing funds, but exchange unnamed",,read,pre,1,19.65079365079365,0
+445,iwvdvxr,FTX,comment,N,NEUTRAL,1,"Generic scam remark, no FTX tie",,read,post,1,110.25396825396824,1
+446,k0bdthr,FTX,comment,N,NEUTRAL,2,Price talk,,read,post,0,1168.3387096774193,1
+447,if89f40,FTX,comment,N,NEUTRAL,1,"Hypothetical exchange bankruptcy, FTX not named",,read,pre,1,19.65079365079365,0
+448,iaynvzs,Celsius,comment,Y,WARNING,3,"Reports insolvency claim, warns users remove funds",Another user alleges Celsius is insolvent and warns,read,pre,1,18.857142857142858,1
+449,hcmrxut,FTX,comment,N,NEUTRAL,3,Tax talk,,read,pre,1,19.65079365079365,1
+450,hcs24m9,FTX,comment,N,NEUTRAL,1,"Generic lending scam question, FTX unnamed",,read,pre,1,19.65079365079365,1
+451,ivprp88,FTX,comment,N,NEUTRAL,1,"About CZ, dying company unnamed",,read,post,0,1168.3387096774193,1
+452,hh29md7,OneCoin,comment,N,NEUTRAL,3,Garbage Pail Kids joke,,read,post,0,54.46774193548387,0
+453,ds2zgj6,Centra,comment,Y,WARNING,3,"Calls Centra team fraudulent, fake CEO, stay away",Centra card team is possibly THE biggest fradulent team,read,pre,1,1.0,1
+454,h0bmv8f,Celsius,comment,N,NEUTRAL,2,General staking opinion,,read,pre,1,18.857142857142858,1
+455,h6r49w5,Celsius,comment,N,NEUTRAL,2,General CeFi vs DeFi,,read,pre,0,233.70967741935485,0
+456,gcgkzuu,FTX,comment,N,NEUTRAL,3,"Promotes SynLev, not FTX",,read,pre,1,19.65079365079365,1
+457,ddyckob,OneCoin,comment,Y,WARNING,2,Implies Ruja's OneCoin is Ponzi for suckers,There will always be suckers falling for Ponzi schemes,read,pre,1,6.206349206349207,0
+458,if7z039,FTX,comment,N,NEUTRAL,3,General key safety opinion,,read,pre,1,19.65079365079365,0
+459,dn7d1ph,Centra,comment,N,NEUTRAL,2,"General ICO scam claim, Centra unnamed",,read,pre,1,1.0,1
+460,drcs81j,Centra,comment,N,NEUTRAL,3,No content,,read,pre,0,4.255555555555556,0
+461,icrkrln,Celsius,comment,Y,WARNING,2,"Says signs were there, removed funds from Celsius",I removed a large sum off of Celsius,read,post,0,494.0161290322581,1
+462,iekjcbh,Celsius,comment,N,NEUTRAL,2,Generic aphorism,,read,post,0,494.0161290322581,1
+463,miiymtl,FTX,comment,Y,WARNING,1,"Distrusts arena-sponsoring companies, implies FTX",I never trust any company that puts their name,read,post,0,1168.3387096774193,0
+464,dh98p7e,OneCoin,comment,N,NEUTRAL,3,Sentiment talk,,read,pre,0,18.41935483870968,0
+465,dn7mzrv,Centra,comment,Y,WARNING,2,"Notes odd stuff, suspects incompetence not scam",there has been some odd stuff with them,read,pre,1,1.0,0
+466,jah01li,Celsius,comment,N,NEUTRAL,3,About Bitcoin,,read,post,0,494.0161290322581,0
+467,jwjldrl,Celsius,comment,N,NEUTRAL,3,Exit strategy advice,,read,post,0,494.0161290322581,1
+468,ds3faps,Centra,comment,N,NEUTRAL,2,General fiat conversion opinion,,read,pre,0,4.255555555555556,0
+469,iwrhxdc,FTX,comment,N,NEUTRAL,1,"Guilt rhetoric, person unnamed",,read,post,1,110.25396825396824,0
+470,ds2fdal,Centra,comment,N,NEUTRAL,1,"Card fees, Centra unnamed",,read,pre,0,4.255555555555556,0
+471,dn7dkl2,Centra,comment,N,NEUTRAL,2,General ICO remark,,read,pre,1,1.0,1
+472,kw14q7f,Celsius,comment,N,NEUTRAL,3,Moderator bot,,read,post,0,494.0161290322581,1
+473,dsv6xue,OneCoin,comment,N,NEUTRAL,3,About DOGE,,read,pre,1,6.206349206349207,0
+474,jodoy7l,Celsius,comment,N,NEUTRAL,2,Vague joke,,read,post,0,494.0161290322581,1
+475,krg5nku,Centra,comment,N,NEUTRAL,3,Generic phrase,,read,post,0,28.64516129032258,0
+476,dgccf9m,OneCoin,comment,N,NEUTRAL,3,About Roger Ver,,read,pre,0,18.41935483870968,1
+477,dsvamsu,OneCoin,comment,N,NEUTRAL,2,About PlexCoin,,read,pre,1,6.206349206349207,0
+478,dsw3u45,OneCoin,comment,N,NEUTRAL,2,Joke about a list,,read,pre,1,6.206349206349207,0
+479,iwisthk,FTX,comment,N,NEUTRAL,3,Critiques article on energy,,read,post,0,1168.3387096774193,0
+480,j245gaf,FTX,comment,N,NEUTRAL,1,Vague corruption remark,,read,post,0,1168.3387096774193,1
+481,yt1r7x,FTX,post,Y,AFTERMATH,2,Authorities raiding FTX Bahamas office,When authorities show up at the FTX Bahamas office,read,post,0,1168.3387096774193,0
+482,igzau1x,Celsius,comment,N,NEUTRAL,3,Question about poll,,read,post,0,494.0161290322581,1
+483,ivfgkb0,Celsius,comment,N,NEUTRAL,1,General exchange reserve opinion,,read,post,1,65.60317460317461,0
+484,dn7ds84,Centra,comment,N,NEUTRAL,2,Generic scam caution,,read,pre,1,1.0,0
+485,mdruefl,FTX,comment,N,NEUTRAL,2,Joke,,read,post,1,110.25396825396824,0
+486,ivl7wsj,Celsius,comment,Y,AFTERMATH,1,Discusses bankruptcy card and SEC review,playing this kind of bankruptcy card,read,post,1,65.60317460317461,0
+487,icknh1j,Celsius,comment,N,NEUTRAL,1,"About Nexo, Gemini, BitcoLoan",,read,post,1,65.60317460317461,0
+488,idsbfpo,Centra,comment,N,NEUTRAL,3,"About dashcoin, peercoin",,read,post,0,28.64516129032258,0
+489,hfxb8bb,Celsius,comment,N,NEUTRAL,3,"General money psychology, no Celsius",,read,pre,1,18.857142857142858,0
+490,dqe2756,Centra,comment,N,NEUTRAL,3,Lists other coins,,read,pre,0,4.255555555555556,0
+491,dsv092b,OneCoin,comment,N,NEUTRAL,2,About Very coin,,read,pre,1,6.206349206349207,0
+492,jt1iauh,FTX,comment,Y,AFTERMATH,3,Discusses plea deals and SBF prosecution,SBF is screwed either way at this point,read,post,0,1168.3387096774193,0
+493,ihwfd47,OneCoin,comment,N,NEUTRAL,2,General FUD remark,,read,post,1,17.666666666666668,1
+494,ig43mdo,Celsius,comment,N,NEUTRAL,2,Question about Kraken,,read,post,0,494.0161290322581,1
+495,ds0yohw,Centra,comment,N,NEUTRAL,3,About Ripple,,read,pre,0,4.255555555555556,0
+496,iarfllb,Celsius,comment,Y,WARNING,2,Thanks others for warning about Celsius,I am not on Celsius but thanks for the warning,read,pre,1,18.857142857142858,0
+497,dn5zqdp,Centra,comment,N,NEUTRAL,3,"Insult, no content",,read,pre,0,4.255555555555556,0
+498,ds2j6ud,Centra,comment,N,NEUTRAL,3,Mentions SALT,,read,pre,0,4.255555555555556,1
+499,fb21r8m,OneCoin,comment,N,NEUTRAL,1,Unspecified scheme,,read,post,0,54.46774193548387,1
+500,dnlybbr,OneCoin,comment,Y,WARNING,3,Calls OneCoin promoter a slimy scammer,Slimy scammer dares to compare pos onecoin to Apple,read,pre,1,6.206349206349207,0
+501,i1i5fl7,FTX,comment,N,NEUTRAL,2,General coin longevity remark,,read,pre,1,19.65079365079365,0
+502,gtbylpa,Celsius,comment,N,NEUTRAL,3,Brave BAT withdrawal how-to,,read,pre,1,18.857142857142858,0
+503,dlbw6d8,Centra,comment,N,NEUTRAL,1,"Warns about some ICO, Centra unnamed",,read,pre,1,1.0,0
+504,dghxqqd,OneCoin,comment,N,NEUTRAL,1,"Argument about scambuster claims, OneCoin unnamed",,read,pre,1,6.206349206349207,1
+505,gvf3fc6,OneCoin,comment,N,NEUTRAL,3,About Safemoon,,read,post,1,17.666666666666668,1
+506,dsv52iu,OneCoin,comment,N,NEUTRAL,2,About PAC coin,,read,pre,0,18.41935483870968,0
+507,ivgxsyb,FTX,comment,N,NEUTRAL,2,General off-ramp options,,read,pre,1,19.65079365079365,0
+508,ds0vjwo,Centra,comment,N,NEUTRAL,1,"Video authenticity, project unnamed",,read,pre,1,1.0,0
+509,dh94may,OneCoin,comment,N,NEUTRAL,3,About ETH valuation,,read,pre,0,18.41935483870968,1
+510,k0afp5w,OneCoin,comment,N,NEUTRAL,1,General scammer punishment,,read,post,1,17.666666666666668,1
+511,jiba3qn,Centra,comment,N,NEUTRAL,1,"Calls something scam, Centra not named",,read,post,1,3.523809523809524,0
+512,kc7t9vp,FTX,comment,N,NEUTRAL,3,Shitcoin definition,,read,post,1,110.25396825396824,0
+513,lpfz1bc,Centra,comment,N,NEUTRAL,3,About Doge,,read,post,0,28.64516129032258,1
+514,igpqwwe,Celsius,comment,N,NEUTRAL,1,"Generic bankruptcy point, Celsius unnamed",,read,post,1,65.60317460317461,0
+515,dx6nom0,Centra,comment,Y,NEUTRAL,2,Dismisses Centra's relevance,As of centra has anything to do with it,read,post,0,28.64516129032258,0
+516,k0amjao,OneCoin,comment,Y,AFTERMATH,2,Discusses Ruja's disappearance,starting to get plastic surgery before she disappeared,read,post,1,17.666666666666668,0
+517,go2mspw,Celsius,comment,N,NEUTRAL,2,Earnings chat,,read,pre,0,233.70967741935485,0
+518,h0a48v4,Celsius,comment,Y,WARNING,3,Warns of counterparty risk depositing in Celsius,counterparty risk from Celsius itself,read,pre,1,18.857142857142858,0
+519,dsvqxxd,OneCoin,comment,N,NEUTRAL,3,About RainbowCurrency,,read,pre,0,18.41935483870968,1
+520,ijshv2e,Celsius,comment,Y,AFTERMATH,3,Ripple bidding on bankrupt Celsius assets,assets of bankrupt crypto lender Celsius Network,read,post,1,65.60317460317461,0
+521,k07wa1l,Centra,comment,N,NEUTRAL,1,"Sarcasm, project unnamed",,read,post,0,28.64516129032258,0
+522,iomz774,FTX,comment,N,NEUTRAL,2,Crypto as ponzi generally,,read,pre,1,19.65079365079365,1
+523,fb1yh3b,OneCoin,comment,N,NEUTRAL,3,No content,,read,post,0,54.46774193548387,1
+524,gpq1v89,Centra,comment,N,NEUTRAL,3,Personal life,,read,post,0,28.64516129032258,0
+525,ds2kaco,Centra,comment,N,NEUTRAL,3,Beer laws,,read,pre,0,4.255555555555556,0
+526,iyn4fbu,FTX,comment,N,NEUTRAL,3,General crypto scam perception,,read,post,1,110.25396825396824,0
+527,jxrsu7t,OneCoin,comment,N,NEUTRAL,3,Generic remark,,read,post,0,54.46774193548387,1
+528,i88k6c2,Celsius,comment,N,NEUTRAL,2,Stablecoin peg talk,,read,pre,0,233.70967741935485,1
+529,hhl6h7g,FTX,comment,N,NEUTRAL,3,Market cap explanation,,read,pre,1,19.65079365079365,0
+530,ic9t6ly,Celsius,comment,N,NEUTRAL,3,Ledger advice,,read,post,0,494.0161290322581,0
+531,kxddgtj,FTX,comment,Y,AFTERMATH,2,Political bribery seen in hindsight after collapse,"Now that all this has happened, it. Makes sense",read,post,1,110.25396825396824,0
+532,k1qq0yf,Celsius,comment,N,NEUTRAL,3,Congrats on buying coin,,read,post,0,494.0161290322581,0
+533,ivrgizn,FTX,comment,N,NEUTRAL,2,Generic bitcoin slogan,,read,post,0,1168.3387096774193,1
+534,k081n1v,Centra,comment,N,NEUTRAL,2,General promotion question,,read,post,1,3.523809523809524,1
+535,k0b80d4,OneCoin,comment,N,NEUTRAL,1,"Reward amount, unnamed",,read,post,0,54.46774193548387,1
+536,ds2inak,Centra,comment,Y,NEUTRAL,3,Neutral question about Centra card,Has anyone here actually tried the Centra card?,read,pre,0,4.255555555555556,1
+537,iarogrz,Celsius,comment,N,NEUTRAL,2,Generic shitcoin warning,,read,pre,1,18.857142857142858,0
+538,kym9o1z,Celsius,comment,N,NEUTRAL,3,Market sentiment,,read,post,0,494.0161290322581,1
+539,i8f6dgh,FTX,comment,N,NEUTRAL,3,About Luna and Shib,,read,pre,0,249.56451612903223,0
+540,ds1bytb,Centra,comment,N,NEUTRAL,3,Privacy coin opinion,,read,pre,0,4.255555555555556,0
+541,go2boef,Celsius,comment,N,NEUTRAL,2,Bill payment note,,read,pre,0,233.70967741935485,0
+542,jicy3lt,Centra,comment,N,NEUTRAL,1,Fell for unnamed scam,,read,post,1,3.523809523809524,0
+543,hx2v30u,Celsius,comment,N,NEUTRAL,3,Diversify advice,,read,pre,0,233.70967741935485,0
+544,ds0vq0t,Centra,comment,Y,NEUTRAL,2,Defends Centra card shipping as real,These videos and pictures are from the developers of Centra,read,pre,0,4.255555555555556,0
+545,iwkjgpj,Celsius,comment,N,NEUTRAL,3,Sympathy,,read,post,0,494.0161290322581,0
+546,ddy80eb,OneCoin,comment,Y,PROMOTION,2,Tweet urging convert bitcoin into onecoin,time to convert all my #bitcoin into #onecoin,read,pre,0,18.41935483870968,0
+547,j77rfpj,FTX,comment,N,NEUTRAL,1,"Something sounded fake, unnamed",,read,post,1,110.25396825396824,0
+548,k2u8ket,OneCoin,comment,N,NEUTRAL,3,Thanks,,read,post,0,54.46774193548387,0
+549,m3moq61,FTX,comment,N,NEUTRAL,2,Rage bait remark,,read,post,0,1168.3387096774193,0
+550,h0ck3tg,Celsius,comment,N,NEUTRAL,1,"About Midas, BlockFi; Celsius not named",,read,pre,1,18.857142857142858,0
+551,jur898l,Celsius,comment,N,NEUTRAL,2,Vague,,read,post,0,494.0161290322581,1
+552,ds8667r,Centra,comment,N,NEUTRAL,3,Grammar,,read,pre,0,4.255555555555556,1
+553,hpr7oum,FTX,comment,N,NEUTRAL,2,General optimism,,read,pre,0,249.56451612903223,0
+554,j90h5sn,Celsius,comment,N,NEUTRAL,1,Generic exchange-token warning,,read,post,1,65.60317460317461,1
+555,i5k7ekb,OneCoin,comment,N,NEUTRAL,3,About Bitgert,,read,post,0,54.46774193548387,0
+556,dsvvww4,OneCoin,comment,N,NEUTRAL,2,About Billion Bit Club,,read,pre,1,6.206349206349207,0
+557,idq4o8j,Centra,comment,N,NEUTRAL,3,Banter,,read,post,0,28.64516129032258,0
+558,jiaqnlo,Centra,comment,N,NEUTRAL,1,"Scam confirmed, project unnamed",,read,post,1,3.523809523809524,0
+559,ic9z9jy,Celsius,comment,Y,AFTERMATH,2,Defends people who lost money on Celsius,regular people who potentially lost money,read,post,1,65.60317460317461,0
+560,idq5t5l,Centra,comment,N,NEUTRAL,3,Software libraries,,read,post,0,28.64516129032258,0
+561,i4sjfzn,Celsius,comment,N,NEUTRAL,2,SEC sarcasm,,read,pre,0,233.70967741935485,0
+562,ddybcfl,OneCoin,comment,N,NEUTRAL,3,Joke,,read,pre,0,18.41935483870968,1
+563,hm8w3lo,OneCoin,comment,N,NEUTRAL,3,Question,,read,post,0,54.46774193548387,0
+564,go08wl2,FTX,comment,N,NEUTRAL,3,About Audius,,read,pre,0,249.56451612903223,1
+565,k0aslq0,Centra,comment,N,NEUTRAL,2,"About Taylor Swift and FTX, not Centra",,read,post,1,3.523809523809524,0
+566,ds2sklg,Centra,comment,N,NEUTRAL,3,Taxes,,read,pre,0,4.255555555555556,0
+567,if7m8xa,FTX,comment,Y,WARNING,1,Quip on suspended withdrawals,Everybody has a plan until they get hit with suspended,read,pre,1,19.65079365079365,1
+568,jias2v7,Centra,comment,Y,AFTERMATH,2,Centra cofounder Karony should serve prison time,Phoney Baloney Karony needs to serve some serious time,read,post,1,3.523809523809524,0
+569,k081qn2,Centra,comment,N,NEUTRAL,2,Unnamed person,,read,post,0,28.64516129032258,0
+570,dmhruc0,OneCoin,comment,N,NEUTRAL,3,Advice,,read,pre,0,18.41935483870968,0
+571,at1snv,Celsius,post,Y,WARNING,3,"Doubts unverifiable claims, considers scam",I would have scrapped this in  the scam folder,read,pre,1,18.857142857142858,0
+572,joqk3zp,Celsius,comment,N,NEUTRAL,3,Fed printing,,read,post,0,494.0161290322581,1
+573,j2txrk3,OneCoin,comment,N,NEUTRAL,1,"Fraud unnamed, media talk",,read,post,1,17.666666666666668,0
+574,irec2eq,Celsius,comment,Y,AFTERMATH,2,Bankruptcy court not redacting client info,redact that info in bankruptcy proceedings,read,post,1,65.60317460317461,0
+575,krgbooi,Centra,comment,N,NEUTRAL,3,Bitcoin defense,,read,post,0,28.64516129032258,1
+576,dsvbd2f,OneCoin,comment,N,NEUTRAL,2,Ponzi definition,,read,pre,1,6.206349206349207,0
+577,hvejptg,Celsius,comment,N,NEUTRAL,3,DeFi hacks,,read,pre,1,18.857142857142858,0
+578,ds2hrp4,Centra,comment,N,NEUTRAL,2,Fee numbers,,read,pre,0,4.255555555555556,0
+579,dpa98zo,Centra,comment,N,NEUTRAL,1,"Calls something scam, Centra unnamed",,read,pre,1,1.0,1
+580,if8wzbr,FTX,comment,N,NEUTRAL,2,About Voyager,,read,pre,1,19.65079365079365,0
+581,idrur1d,Centra,comment,N,NEUTRAL,3,Code reuse,,read,post,0,28.64516129032258,0
+582,ig4w5qd,Celsius,comment,N,NEUTRAL,1,Generic ponzinomics,,read,post,1,65.60317460317461,0
+583,j2sq9qs,OneCoin,comment,N,NEUTRAL,3,Stocks as ponzi,,read,post,1,17.666666666666668,0
+584,hhpmjnx,OneCoin,comment,N,NEUTRAL,2,Joke,,read,post,1,17.666666666666668,0
+585,kbdbzt2,OneCoin,comment,N,NEUTRAL,3,Moderator bot,,read,post,1,17.666666666666668,1
+586,ds0vdu9,Centra,comment,N,NEUTRAL,1,"Fake video claim, project unnamed",,read,pre,1,1.0,1
+587,izdujtw,FTX,comment,N,NEUTRAL,1,Generic fraudster remark,,read,post,1,110.25396825396824,0
+588,jv212vv,FTX,comment,N,NEUTRAL,3,TV character joke,,read,post,0,1168.3387096774193,0
+589,ic5p2et,Celsius,comment,Y,NEUTRAL,2,Bot post linking Celsius withdrawal pause,celsius_network_is_pausing_all_withdrawls_swaps,read,post,1,65.60317460317461,0
+590,i4u2jvb,Celsius,comment,N,NEUTRAL,3,Investor accreditation,,read,pre,1,18.857142857142858,0
+591,hbzk2ih,Celsius,comment,N,NEUTRAL,3,Joke,,read,pre,0,233.70967741935485,0
+592,hm8bx8z,OneCoin,comment,N,NEUTRAL,1,Shill campaign unspecified,,read,post,0,54.46774193548387,0
+593,iegxnco,FTX,comment,N,NEUTRAL,2,"About Celsius, BlockFi, Luna bailouts",,read,pre,1,19.65079365079365,1
+594,j2u9fpf,OneCoin,comment,N,NEUTRAL,3,Ponzi term argument,,read,post,1,17.666666666666668,0
+595,lh53sf7,OneCoin,comment,N,NEUTRAL,3,Tip,,read,post,0,54.46774193548387,0
+596,hb2alop,Celsius,comment,N,NEUTRAL,3,About Polygon Titan,,read,pre,1,18.857142857142858,0
+597,18nu77b,Centra,post,N,NEUTRAL,3,Scam joke,,read,post,1,3.523809523809524,1
+598,j4avfyp,FTX,comment,N,NEUTRAL,3,FOMO,,read,post,0,1168.3387096774193,0
+599,ix4ud59,FTX,comment,N,NEUTRAL,1,Garbled joke,,read,post,0,1168.3387096774193,0
+600,iefqlv7,FTX,comment,N,NEUTRAL,3,Source credibility,,read,pre,0,249.56451612903223,0
+601,kcoxif9,Celsius,comment,N,NEUTRAL,3,Personal holdings,,read,post,1,65.60317460317461,1
+602,gehtit4,Celsius,comment,N,NEUTRAL,2,"Regulation, BlockFi",,read,pre,1,18.857142857142858,0
+603,jz2ftii,Centra,comment,N,NEUTRAL,1,Names unspecified,,read,post,0,28.64516129032258,0
+604,k08yhjd,Centra,comment,N,NEUTRAL,2,Influencer shilling generally,,read,post,1,3.523809523809524,0
+605,hyeuwvj,FTX,comment,N,NEUTRAL,1,"Exchange giveaway to Ukrainians, unnamed",,read,pre,1,19.65079365079365,0
+606,dgxwqdm,OneCoin,comment,N,NEUTRAL,1,"BTC holding remark, no OneCoin tie",,read,pre,0,18.41935483870968,1
+607,h8km4e6,Celsius,comment,N,NEUTRAL,3,Tax complaint,,read,pre,0,233.70967741935485,1
+608,kjvzsuo,Celsius,comment,N,NEUTRAL,3,Moderator bot,,read,post,0,494.0161290322581,0
+609,iwb644m,FTX,comment,N,NEUTRAL,3,General crypto losses,,read,post,0,1168.3387096774193,0
+610,iwyycpe,FTX,comment,N,NEUTRAL,3,General crypto remark,,read,post,0,1168.3387096774193,0
+611,gvjya6c,Celsius,comment,N,NEUTRAL,3,Tax traceability,,read,pre,1,18.857142857142858,1
+612,8e49d6,Centra,post,Y,AFTERMATH,3,Co-founder arrested and charged with fraud,Centra's Third Co-Founded Arrested and Charged With Fraud,read,post,1,3.523809523809524,0
+613,f3598hl,OneCoin,comment,N,NEUTRAL,1,Generic ponzi recovery question,,read,post,1,17.666666666666668,0
+614,hpqvdzc,FTX,comment,N,NEUTRAL,3,Crane joke,,read,pre,0,249.56451612903223,0
+615,ivd0nv6,FTX,comment,N,NEUTRAL,3,About Binance,,read,pre,0,249.56451612903223,1
+616,if7on95,FTX,comment,N,NEUTRAL,1,"Withdrawal talk, exchange unnamed",,read,pre,1,19.65079365079365,0
+617,6tf98s,OneCoin,post,Y,WARNING,2,Regulator fines OneCoin,OneCoin Fined 2.5 Million Euros by Italy Competition,read,pre,0,18.41935483870968,0
+618,iwc6qa6,FTX,comment,N,NEUTRAL,1,"Title only, FTX not named",,read,post,1,110.25396825396824,1
+619,dydb9p0,OneCoin,comment,N,NEUTRAL,3,Generic,,read,pre,0,18.41935483870968,0
+620,iceo4d9,Celsius,comment,Y,WARNING,3,Reports frozen withdrawals and restructuring,Celsius is in a big big financial trouble as it froze withdrawals,read,post,1,65.60317460317461,1
+621,66fetk,OneCoin,post,Y,AFTERMATH,3,Retrospective story of OneCoin scam,How Onecoin Became One of the Biggest Scams,read,pre,1,6.206349206349207,0
+622,hvd0b9v,Celsius,comment,Y,PROMOTION,2,"Says Celsius seems legit, more power to them","so far it seems legit and if so, more power",read,pre,1,18.857142857142858,0
+623,fb2h4xo,OneCoin,comment,N,NEUTRAL,3,Insult,,read,post,0,54.46774193548387,1
+624,dulua1i,Celsius,comment,N,NEUTRAL,2,Crypto loans generally,,read,pre,1,18.857142857142858,0
+625,jrtbw4d,Celsius,comment,N,NEUTRAL,1,"Sentencing, person unnamed",,read,post,1,65.60317460317461,0
+626,j9qbjq7,FTX,comment,Y,AFTERMATH,3,"Bond house bought with FTX money, faked date",The house they used for the bond was bought with FTX money,read,post,1,110.25396825396824,0
+627,ic8ql91,Celsius,comment,N,NEUTRAL,3,About Tether,,read,post,1,65.60317460317461,0
+628,djoqipn,OneCoin,comment,N,NEUTRAL,2,Joke,,read,pre,0,18.41935483870968,1
+629,dgwcahj,OneCoin,comment,N,NEUTRAL,3,Joke,,read,pre,0,18.41935483870968,0
+630,iw21h0y,FTX,comment,N,NEUTRAL,1,"Exit scam claim, project unnamed",,read,post,1,110.25396825396824,1
+631,dgcwf73,OneCoin,comment,N,NEUTRAL,3,Bitcoin scaling,,read,pre,0,18.41935483870968,0
+632,ds2r0wa,Centra,comment,N,NEUTRAL,2,Crypto POS general,,read,pre,0,4.255555555555556,0
+633,jz2p3gl,Centra,comment,N,NEUTRAL,2,Influencer promotion generally,,read,post,1,3.523809523809524,0
+634,hh7blsb,FTX,comment,N,NEUTRAL,3,About BODAV2,,read,pre,0,249.56451612903223,1
+635,dt9sbww,OneCoin,comment,N,NEUTRAL,2,About BitSequence,,read,pre,1,6.206349206349207,0
+636,i68teru,Celsius,comment,N,NEUTRAL,3,Perps explanation,,read,pre,0,233.70967741935485,0
+637,ilecmed,Celsius,comment,N,NEUTRAL,1,Unnamed coin rug pull,,read,post,1,65.60317460317461,0
+638,djomv2m,OneCoin,comment,N,NEUTRAL,3,Joke,,read,pre,0,18.41935483870968,1
+639,dmzju3h,Centra,comment,N,NEUTRAL,1,"Suspicious slack, project unnamed",,read,pre,0,4.255555555555556,0
+640,ddyfnz0,OneCoin,comment,N,NEUTRAL,3,Generic,,read,pre,0,18.41935483870968,0
+641,idrhwue,Centra,comment,N,NEUTRAL,3,Bitcoin nodes,,read,post,0,28.64516129032258,0
+642,i6ys0vf,Celsius,comment,N,NEUTRAL,2,About CDC card,,read,pre,0,233.70967741935485,0
+643,jg9zzzn,Celsius,comment,N,NEUTRAL,2,ETH hype,,read,post,1,65.60317460317461,1
+644,dgwvqpj,OneCoin,comment,Y,PROMOTION,1,"Defends arrested representatives, disputes guilt",Arrest does not prove guilt especially in India,read,pre,0,18.41935483870968,0
+645,jibesw4,Centra,comment,N,NEUTRAL,2,Joke about Stake.com,,read,post,0,28.64516129032258,1
+646,ds1bhlx,Centra,comment,N,NEUTRAL,3,About Ripple,,read,pre,0,4.255555555555556,1
+647,dhdagog,OneCoin,comment,Y,WARNING,2,Anticipates OneCoin's downfall,The mainstream media will love onecoin's downfall,read,pre,0,18.41935483870968,0
+648,g69grph,OneCoin,comment,N,NEUTRAL,3,Banks money laundering,,read,post,0,54.46774193548387,0
+649,hcsumiy,FTX,comment,N,NEUTRAL,2,General market manipulation,,read,pre,0,249.56451612903223,0
+650,juipyaw,OneCoin,comment,N,NEUTRAL,3,Stacking,,read,post,0,54.46774193548387,0
+651,hx7x68r,Celsius,comment,N,NEUTRAL,3,About CDC LoungeKey,,read,pre,0,233.70967741935485,1
+652,lh4l6x7,OneCoin,comment,Y,AFTERMATH,2,News on asset freeze and victims,OneCoin ‘Cryptoqueen’ asset freeze does little to help victims,read,post,0,54.46774193548387,0
+653,gyk94qr,OneCoin,comment,N,NEUTRAL,3,Reality show,,read,post,0,54.46774193548387,0
+654,j1mfr28,FTX,comment,N,NEUTRAL,3,Joke,,read,post,1,110.25396825396824,0
+655,6jsjuw,OneCoin,post,Y,WARNING,2,Countries launch investigations against OneCoin,Three Additional Countries Launch Investigations Against OneCoin,read,pre,0,18.41935483870968,1
+656,lh4ryfx,OneCoin,comment,N,NEUTRAL,3,Tip,,read,post,0,54.46774193548387,0
+657,j29hjtj,FTX,comment,N,NEUTRAL,2,YouTuber recommendation,,read,post,0,1168.3387096774193,0
+658,dgxvtby,OneCoin,comment,N,NEUTRAL,1,"Personal fight, OneCoin unnamed",,read,pre,0,18.41935483870968,1
+659,h4red0l,Celsius,comment,N,NEUTRAL,3,Promotes Balanced on ICX,,read,pre,1,18.857142857142858,0
+660,dsw2bey,OneCoin,comment,N,NEUTRAL,2,About COLX,,read,pre,1,6.206349206349207,0
+661,hvcnk4k,Celsius,comment,N,NEUTRAL,1,"Defends startups' terms, Celsius unnamed",,read,pre,1,18.857142857142858,0
+662,ei70tb5,OneCoin,comment,Y,AFTERMATH,3,"Victim's money gone, hopes for justice",onecoin was a scam and his money is gone,read,post,1,17.666666666666668,1
+663,eaqfamr,OneCoin,comment,N,NEUTRAL,3,Christmas food,,read,pre,0,18.41935483870968,1
+664,h9e96eh,OneCoin,comment,N,NEUTRAL,1,"Scam stories, project unnamed",,read,post,1,17.666666666666668,0
+665,nokb0mk,Celsius,comment,N,NEUTRAL,3,Tax,,read,post,0,494.0161290322581,0
+666,i1glr7n,Celsius,comment,N,NEUTRAL,3,Economy,,read,pre,0,233.70967741935485,1
+667,hp5z41s,FTX,comment,N,NEUTRAL,3,Exchange suggestions,,read,pre,0,249.56451612903223,0
+668,iy10jzw,Celsius,comment,N,NEUTRAL,3,Crypto use cases,,read,post,0,494.0161290322581,1
+669,ds3fx1o,Centra,comment,N,NEUTRAL,2,Volatility,,read,pre,0,4.255555555555556,0
+670,ds0uzyw,Centra,comment,N,NEUTRAL,1,Unnamed company office,,read,pre,0,4.255555555555556,0
+671,p42hyg,OneCoin,post,N,NEUTRAL,2,Satirical fake coin; OneCoin only as joke reference,,read,post,1,17.666666666666668,0
+672,jnd7297,FTX,comment,N,NEUTRAL,3,About Yieldy,,read,post,0,1168.3387096774193,0
+673,cdhtxv,OneCoin,post,N,NEUTRAL,2,About Gainbitcoin; OneCoin only listed,,read,post,1,17.666666666666668,0
+674,hyf8vbg,FTX,comment,Y,PROMOTION,1,Defends FTX $25 Ukrainian giveaway,It's very much a free $25 in crypto,read,pre,1,19.65079365079365,0
+675,jj4rhyq,Celsius,comment,N,NEUTRAL,3,BTC holding,,read,post,0,494.0161290322581,0
+676,icsb19y,Celsius,comment,N,NEUTRAL,3,Shitcoins,,read,post,1,65.60317460317461,0
+677,hycm7q1,Celsius,comment,N,NEUTRAL,3,Promotes solanaprime,,read,pre,1,18.857142857142858,1
+678,710xlc,Centra,post,Y,WARNING,3,"Warns Centra ICO site hacked, twitter compromised",Warning: Centra Tech ICO just started and their website,read,pre,1,1.0,0
+679,dwqzg81,OneCoin,comment,N,NEUTRAL,3,Other coins,,read,pre,0,18.41935483870968,0
+680,gvjj5kk,Celsius,comment,N,NEUTRAL,3,Typo,,read,pre,0,233.70967741935485,1
+681,ivb19yl,FTX,comment,Y,WARNING,3,"Details FTT flywheel scheme, Alameda insolvency",FTX is not a force for good in the industry,read,pre,1,19.65079365079365,0
+682,hm19rqq,OneCoin,comment,N,NEUTRAL,3,ETH tokens,,read,post,0,54.46774193548387,0
+683,k2u62fk,OneCoin,comment,N,NEUTRAL,3,Generic scam advice,,read,post,1,17.666666666666668,0
+684,ih7e0dc,Celsius,comment,N,NEUTRAL,1,Vague,,read,post,1,65.60317460317461,0
+685,jysjke3,OneCoin,comment,N,NEUTRAL,1,"Big scam story, unnamed",,read,post,1,17.666666666666668,0
+686,ih68h6j,Celsius,comment,N,NEUTRAL,1,"Caught in epic scam, project unnamed",,read,post,1,65.60317460317461,0
+687,ds2uzst,Centra,comment,N,NEUTRAL,3,Fiat workarounds,,read,pre,0,4.255555555555556,1
+688,hct2pj9,FTX,comment,Y,NEUTRAL,2,Says FTX hack rumor false alarm,FTX was not hacked and 45000 BTC are still fully,read,pre,1,19.65079365079365,1
+689,dwqu2lm,Centra,comment,Y,PROMOTION,2,Cites Centra's alliance membership approvingly,Centra is part of the Ethereum Alliance,read,post,1,3.523809523809524,1
+690,jibtf55,Centra,comment,N,NEUTRAL,1,"Address registration, unnamed",,read,post,1,3.523809523809524,0
+691,huniqt1,FTX,comment,N,NEUTRAL,3,Monero question,,read,pre,0,249.56451612903223,1
+692,jv2u5la,FTX,comment,N,NEUTRAL,2,Joke,,read,post,0,1168.3387096774193,0
+693,jcmiuc9,FTX,comment,N,NEUTRAL,3,Bitcoin,,read,post,0,1168.3387096774193,0
+694,iau41sh,FTX,comment,N,NEUTRAL,3,About KuCoin,,read,pre,0,249.56451612903223,0
+695,dswcny3,OneCoin,comment,N,NEUTRAL,1,Unnamed project,,read,pre,1,6.206349206349207,1
+696,8e3c2f,Centra,post,Y,AFTERMATH,3,SEC crackdown on fraudulent ICO,crack down on everyone involved in Centra Tech’s fraudulent ICO,read,post,1,3.523809523809524,0
+697,lvh483g,FTX,comment,N,NEUTRAL,2,Vague,,read,post,0,1168.3387096774193,1
+698,16ggfbp,Centra,post,Y,AFTERMATH,3,"Recounts founders charged, ICO a massive scam",the founders were eventually charged with fraud,read,post,1,3.523809523809524,1
+699,ds2f0si,Centra,comment,N,NEUTRAL,3,Vague,,read,pre,0,4.255555555555556,1
+700,h0bwicf,Celsius,comment,N,NEUTRAL,2,Exchange risk generally,,read,pre,1,18.857142857142858,1
+701,qab01i,OneCoin,post,N,NEUTRAL,2,Scam-awareness test; OneCoin only named in fake bio,previously top 10 crypto projects as Bitconnect and Onecoin,read,post,1,17.666666666666668,1
+702,s6afng,FTX,post,N,NEUTRAL,3,General withdrawal question listing FTX among exchanges,Cheapest way to withdraw BTC from several exchanges?,read,pre,1,19.65079365079365,1
+703,dnlyr2u,OneCoin,comment,N,NEUTRAL,2,"Generic remark, no tie to OneCoin",Don't want anyone falling for scams.,read,pre,1,6.206349206349207,0
+704,iw6gg6q,FTX,comment,Y,AFTERMATH,2,"Self-custody calls after damage already done, implies FTX collapse",after the damage has been done,read,post,1,110.25396825396824,0
+705,dnyoc5y,OneCoin,comment,Y,WARNING,3,Calls OneCoin scheme a scam people keep falling for,continue falling for this scam?,read,pre,1,6.206349206349207,0
+706,7a36tl,Centra,post,N,NEUTRAL,2,"Hashtag spam, no project content",,read,pre,0,4.255555555555556,0
+707,gw8ymo6,Celsius,comment,N,NEUTRAL,2,"General BTC loan advice, no Celsius mention",take out a loan on BTC,read,pre,1,18.857142857142858,1
+708,gtc25wk,Celsius,comment,N,NEUTRAL,1,"Withdrawal question, platform not named",Is it the only account to withdraw BAT?,read,pre,1,18.857142857142858,0
+709,hp4tfcz,FTX,comment,N,NEUTRAL,3,"About moons, not FTX",Isn’t that like 50k in moons?,read,pre,0,249.56451612903223,0
+710,8nojjj,OneCoin,post,Y,AFTERMATH,2,"Friend lost money, asks about recovering funds",Is his money gone for good,read,pre,1,6.206349206349207,0
+711,if7jdec,FTX,comment,Y,NEUTRAL,1,Comments on sub speculation about fund movements,they just see them moving and start jumping,read,pre,0,249.56451612903223,1
+712,h6a1aba,FTX,comment,N,NEUTRAL,2,About youtuber affiliate links and leverage generally,Youtubers are pushing their affiliate links,read,pre,1,19.65079365079365,1
+713,k084k0p,Centra,comment,N,NEUTRAL,1,"Generic skepticism about celebs, Centra not named","Always be skeptical, think critically.",read,post,0,28.64516129032258,0
+714,ds12eph,Centra,comment,N,NEUTRAL,3,About XRP transactions,,read,pre,0,4.255555555555556,1
+715,n4ldrum,Centra,comment,N,NEUTRAL,1,No project named,"Forget the price charts, this is what winning",read,post,0,28.64516129032258,1
+716,gnhyeyu,Celsius,comment,N,NEUTRAL,3,About Compound Finance lending,I use Compound Finance to lend out USDC/USDT,read,pre,1,18.857142857142858,0
+717,k1aimmk,Celsius,comment,N,NEUTRAL,3,About CZ and market,,read,post,0,494.0161290322581,1
+718,h4maxkk,OneCoin,comment,N,NEUTRAL,3,Off-topic chat,,read,post,0,54.46774193548387,1
+719,kz3r2gk,FTX,comment,N,NEUTRAL,2,Voting bot joke,,read,post,0,1168.3387096774193,0
+720,i4h1sxf,Celsius,comment,N,NEUTRAL,2,"Accuses a user, not Celsius",You sound like a scammer.,read,pre,1,18.857142857142858,1
+721,ddxyvxo,OneCoin,comment,N,NEUTRAL,3,Off-topic philosophical comment,,read,pre,0,18.41935483870968,1
+722,h4rg4lo,Celsius,comment,N,NEUTRAL,3,Shibswap joke,I put my house in shibswap,read,pre,0,233.70967741935485,0
+723,iy7mko1,FTX,comment,N,NEUTRAL,1,Unnamed person; no explicit FTX tie,,read,post,0,1168.3387096774193,0
+724,dwu5z63,Centra,comment,N,NEUTRAL,2,"About Binance/CZ handling, not Centra",liking someone (CZ) and business should be entirely separated,read,post,1,3.523809523809524,0
+725,lpffwww,Centra,comment,N,NEUTRAL,1,"Celebrity endorsements generally, Centra not named",,read,post,1,3.523809523809524,0
+726,dozis1k,Centra,comment,N,NEUTRAL,1,Unnamed scam; no tie to Centra,There was already an epic thread on this scam.,read,pre,1,1.0,1
+727,iko35h4,Celsius,comment,N,NEUTRAL,3,Generic reply,,read,post,0,494.0161290322581,0
+728,gnihu1c,Celsius,comment,N,NEUTRAL,3,About Moons,,read,pre,1,18.857142857142858,0
+729,h661h5o,Celsius,comment,Y,WARNING,2,Says Celsius lending is much higher risk than staking,which is much higher risk than staking,read,pre,0,233.70967741935485,0
+730,7njj9s,Centra,post,Y,PROMOTION,2,Showcases using Centra card for purchases,Buying beer in Walmart with XRP using Centra card,read,pre,0,4.255555555555556,1
+731,hfxgngr,Celsius,comment,N,NEUTRAL,3,General crypto personal remark,,read,pre,0,233.70967741935485,0
+732,dnv2xx6,Centra,comment,N,NEUTRAL,1,"Crypto card sector generally, Centra not named",in the crypto card sector,read,pre,0,4.255555555555556,0
+733,5olcoq,OneCoin,post,Y,WARNING,3,"Advised boss OneCoin is scam, stay away",I advised him it was a scam and to stay away,read,pre,1,6.206349206349207,0
+734,j5j0k25,OneCoin,comment,N,NEUTRAL,3,About Thodex founder arrest,"The founder of Thodex, one of Turkey's largest",read,post,1,17.666666666666668,0
+735,dsv39pe,OneCoin,comment,N,NEUTRAL,1,"Generic anti-scammer comment, OneCoin not named",,read,pre,1,6.206349206349207,1
+736,jyqkzdm,OneCoin,comment,N,NEUTRAL,2,"Joke about a person, no OneCoin tie",,read,post,0,54.46774193548387,1
+737,dsw9quo,OneCoin,comment,N,NEUTRAL,3,About IBCcoin,IBCcoin also seems pretty scammy.,read,pre,1,6.206349206349207,0
+738,i2nbz0s,Celsius,comment,N,NEUTRAL,3,"Regulation concern, no Celsius tie",,read,pre,1,18.857142857142858,0
+739,ivaxzw4,FTX,comment,N,NEUTRAL,2,"Joke, no FTX mention",,read,pre,1,19.65079365079365,1
+740,drvy253,Centra,comment,N,NEUTRAL,3,"Warns about HitBTC, not Centra",Stay away from HitBTC.,read,pre,1,1.0,0
+741,gpogvc2,OneCoin,comment,N,NEUTRAL,2,About Binance issues,Binance is going to be added to this list,read,post,1,17.666666666666668,0
+742,k0c6tmi,OneCoin,comment,N,NEUTRAL,1,"Faked death unclear subject, OneCoin not named",,read,post,1,17.666666666666668,1
+743,goxcg29,FTX,comment,N,NEUTRAL,3,Generic thanks,,read,pre,0,249.56451612903223,1
+744,dmh2srv,OneCoin,comment,N,NEUTRAL,3,General Bitcoin investing chat,,read,pre,1,6.206349206349207,1
+745,h4qapox,Celsius,comment,N,NEUTRAL,1,"Compounding setting, platform unnamed",,read,pre,0,233.70967741935485,0
+746,hctf8dc,FTX,comment,N,NEUTRAL,1,"Hot wallet suspicion, exchange unnamed",They basically created the largest hot wallet ever,read,pre,1,19.65079365079365,0
+747,e57zqjv,OneCoin,comment,Y,WARNING,3,"Explains OneCoin as ponzi, red flags, raids",(listed as a ponzi-scheme),read,pre,1,6.206349206349207,0
+748,f32lzlf,OneCoin,comment,N,NEUTRAL,2,Question about cloud mining,,read,post,1,17.666666666666668,0
+749,jd7htp7,OneCoin,comment,N,NEUTRAL,3,Off-topic,,read,post,1,17.666666666666668,1
+750,61rkxa,OneCoin,post,Y,WARNING,2,Uses OneCoin as scam comparison for BU,Bitcoin Unlimited is Onecoin like scam,read,pre,1,6.206349206349207,1
+751,l160d64,FTX,comment,N,NEUTRAL,3,About Binance p2p,,read,post,0,1168.3387096774193,0
+752,jt1y67j,OneCoin,comment,N,NEUTRAL,2,"Wording argument, no OneCoin tie",,read,post,0,54.46774193548387,0
+753,i5j0eyb,OneCoin,comment,N,NEUTRAL,2,General market scam volume,,read,post,1,17.666666666666668,0
+754,dn9k8vl,Centra,comment,N,NEUTRAL,1,Red flag about unnamed party,Inability to handle criticism is another red flag,read,pre,1,1.0,0
+755,djnzi3w,OneCoin,comment,N,NEUTRAL,3,Mining joke,,read,pre,0,18.41935483870968,0
+756,kx018ic,FTX,comment,Y,AFTERMATH,3,Discusses FTX already going down,they went down sooner rather than later,read,post,1,110.25396825396824,1
+757,k08162v,Centra,comment,N,NEUTRAL,1,"Generic celebrity coin advice, Centra unnamed",,read,post,1,3.523809523809524,0
+758,jyq13ug,OneCoin,comment,N,NEUTRAL,1,"Prison joke, no OneCoin named",,read,post,0,54.46774193548387,0
+759,ds2rpiq,Centra,comment,N,NEUTRAL,2,XRP sarcasm,,read,pre,0,4.255555555555556,0
+760,dn07f4g,Centra,comment,N,NEUTRAL,1,Unnamed project question,,read,pre,0,4.255555555555556,0
+761,ivncxuz,Celsius,comment,Y,AFTERMATH,2,References post-Celsius industry fallout,I made a post a few months ago after Celsius,read,post,0,494.0161290322581,0
+762,ijauqck,FTX,comment,N,NEUTRAL,3,Generic help request,,read,pre,0,249.56451612903223,1
+763,h61sp1r,Celsius,comment,N,NEUTRAL,2,"Price talk, coin unnamed",,read,pre,0,233.70967741935485,1
+764,gylbk62,OneCoin,comment,N,NEUTRAL,3,Joke,,read,post,0,54.46774193548387,0
+765,ivrm0hb,FTX,comment,N,NEUTRAL,2,No context,,read,post,0,1168.3387096774193,0
+766,id6pti2,FTX,comment,Y,WARNING,2,Notes tail risk of staking with FTX,you're always going to be exposed to tail risk,read,pre,1,19.65079365079365,0
+767,dwto01o,Centra,comment,N,NEUTRAL,3,About Tron and Enjin,,read,post,0,28.64516129032258,0
+768,dgcocll,OneCoin,comment,N,NEUTRAL,3,About r/btc,,read,pre,0,18.41935483870968,0
+769,jtmpoh5,OneCoin,comment,N,NEUTRAL,3,Reddit settings advice,,read,post,0,54.46774193548387,0
+770,h63t1rf,Celsius,comment,N,NEUTRAL,2,General hardware wallet advice,,read,pre,0,233.70967741935485,0
+771,jyt3xi4,OneCoin,comment,N,NEUTRAL,3,Automated bot message,,read,post,1,17.666666666666668,0
+772,hszens2,FTX,comment,N,NEUTRAL,2,About recovery scammers generally,,read,pre,1,19.65079365079365,0
+773,dwu6xpo,Centra,comment,N,NEUTRAL,3,About Bitconnect/BCC listing,,read,post,0,28.64516129032258,0
+774,hc8iuj6,FTX,comment,N,NEUTRAL,3,Coinbase Pro withdrawal,,read,pre,1,19.65079365079365,0
+775,dnar76w,Centra,comment,Y,NEUTRAL,1,Speculates on card adding Ethereum,Ethereum card soon I guess?,read,pre,0,4.255555555555556,1
+776,djot22y,OneCoin,comment,N,NEUTRAL,3,Personal mining farm dispute,,read,pre,1,6.206349206349207,1
+777,ivgvha0,FTX,comment,Y,NEUTRAL,2,Speculation about GME and FTX,Womder if it has anything to do with gme x ftx,read,pre,0,249.56451612903223,0
+778,dydn7xe,Centra,comment,N,NEUTRAL,3,About EOS speculation,,read,post,0,28.64516129032258,0
+779,dwuw3aq,Centra,comment,N,NEUTRAL,3,About XVG delisting,,read,post,1,3.523809523809524,1
+780,ssg9zz,FTX,post,Y,NEUTRAL,3,Plain mention of FTX ad,Larry David's FTX Superbowl ad,read,pre,0,249.56451612903223,0
+781,ift4j9q,FTX,comment,N,NEUTRAL,1,"Withdrawals, exchange unnamed",,read,pre,1,19.65079365079365,0
+782,i9ple66,FTX,comment,N,NEUTRAL,1,"Court framing, subject unnamed",,read,pre,1,19.65079365079365,0
+783,k07jzeo,Centra,comment,N,NEUTRAL,3,Automated bot message,,read,post,1,3.523809523809524,1
+784,dnuk0do,Centra,comment,Y,WARNING,3,"Claims Centra founders shady, definitely a scam",This is definitely a huge scam.,read,pre,1,1.0,0
+785,do2oi1j,Centra,comment,N,NEUTRAL,1,Unnamed person called scammer,,read,pre,1,1.0,0
+786,qj4a91,Celsius,post,Y,PROMOTION,1,Says Celsius and similar lenders are really good,Many of them are really good.,read,pre,0,233.70967741935485,1
+787,djnsa1m,OneCoin,comment,N,NEUTRAL,3,Off-topic,,read,pre,0,18.41935483870968,0
+788,gylrws0,OneCoin,comment,N,NEUTRAL,3,Off-topic joke,,read,post,0,54.46774193548387,1
+789,ds2oq6d,Centra,comment,N,NEUTRAL,3,Sarcastic generic comment,,read,pre,0,4.255555555555556,1
+790,gpn2kpd,Centra,comment,N,NEUTRAL,3,About ETC/ETH,,read,post,0,28.64516129032258,1
+791,j0gnav2,FTX,comment,Y,AFTERMATH,3,FTX fraud discussed as past event,FTX still went and did all the fraud,read,post,1,110.25396825396824,1
+792,ivdtqh3,FTX,comment,N,NEUTRAL,1,Unnamed person insulted,,read,pre,1,19.65079365079365,0
+793,dl1x074,OneCoin,comment,N,NEUTRAL,1,Unnamed coin listing,,read,pre,0,18.41935483870968,1
+794,dsv6jxi,OneCoin,comment,N,NEUTRAL,2,About support scams generally,,read,pre,1,6.206349206349207,0
+795,6r2wfn,OneCoin,post,N,NEUTRAL,2,Warning about Bcash; OneCoin only comparison,Bcash is currently a bit like Onecoin,read,pre,1,6.206349206349207,0
+796,k0gvjw1,FTX,comment,N,NEUTRAL,2,About SOL outlook,,read,post,0,1168.3387096774193,1
+797,j2sb15d,OneCoin,comment,N,NEUTRAL,2,"General crypto skepticism, OneCoin unnamed",,read,post,0,54.46774193548387,1
+798,f3hv6zw,OneCoin,comment,N,NEUTRAL,2,General fraud discussion,,read,post,1,17.666666666666668,1
+799,hygocwy,FTX,comment,N,NEUTRAL,2,General withdrawal limit info,,read,pre,1,19.65079365079365,1
+800,jyqf4mw,OneCoin,comment,Y,AFTERMATH,2,"Podcast on missing founder, speculates she was murdered",I reckon she was murdered.,read,post,0,54.46774193548387,0
+801,j749lwo,FTX,comment,N,NEUTRAL,2,About BCH shorting on Binance/Bitfinex,,read,post,1,110.25396825396824,0
+802,dgby7pg,OneCoin,comment,N,NEUTRAL,2,General herd behavior remark,,read,pre,0,18.41935483870968,0
+803,j4aitbb,FTX,comment,N,NEUTRAL,3,Joke,,read,post,0,1168.3387096774193,0
+804,b0msu7,OneCoin,post,Y,AFTERMATH,3,"Describes OneCoin ponzi, leader arrested, founder on run",Leader Arrested But Founder Still on the Run,read,post,1,17.666666666666668,0
+805,igrj3ka,Celsius,comment,N,NEUTRAL,3,Simple question,,read,post,0,494.0161290322581,1
+806,h65puxp,Celsius,comment,N,NEUTRAL,3,Generic thanks,,read,pre,0,233.70967741935485,0
+807,iolhoj5,FTX,comment,N,NEUTRAL,3,Market volatility talk,,read,pre,0,249.56451612903223,1
+808,i839vhm,Celsius,comment,N,NEUTRAL,3,About Terra depeg,,read,pre,1,18.857142857142858,0
+809,iw48cia,FTX,comment,N,NEUTRAL,1,"Sarcasm about insurance, exchange unnamed",,read,post,1,110.25396825396824,1
+810,k1ivgfb,Celsius,comment,N,NEUTRAL,2,About Bitboy,,read,post,1,65.60317460317461,1
+811,yxupol,FTX,post,Y,AFTERMATH,3,Asks about holdings in FTX bankruptcy filing,the new document about the bankruptcy today,read,post,1,110.25396825396824,0
+812,gnirta7,Celsius,comment,N,NEUTRAL,2,Critique of a guide,,read,pre,1,18.857142857142858,1
+813,hkvu0ks,FTX,comment,N,NEUTRAL,3,Leverage joke,,read,pre,1,19.65079365079365,0
+814,ddyjhzk,OneCoin,comment,Y,WARNING,2,Calls OneCoin operators fraudsters running a scam,One coin will blow over and the fraudters money,read,pre,1,6.206349206349207,0
+815,gc7us9h,OneCoin,comment,N,NEUTRAL,3,About ERG,,read,post,0,54.46774193548387,0
+816,lh56lrp,OneCoin,comment,Y,AFTERMATH,1,Wonders where fugitive founder hides,Wonder where she is hiding nowadays,read,post,0,54.46774193548387,0
+817,dsw61vb,OneCoin,comment,N,NEUTRAL,2,About embercoin,,read,pre,0,18.41935483870968,0
+818,h574o39,FTX,comment,Y,NEUTRAL,2,Comments on FTX marketing move,Smart guy for pulling this marketing move,read,pre,0,249.56451612903223,0
+819,iw29ugg,Celsius,comment,N,NEUTRAL,2,"General lending criticism, Celsius unnamed",,read,post,0,494.0161290322581,0
+820,kwz1fbp,FTX,comment,N,NEUTRAL,3,Celebration chat,,read,post,0,1168.3387096774193,0
+821,i4s2u2w,Celsius,comment,N,NEUTRAL,3,No context,,read,pre,0,233.70967741935485,0
+822,i9ra0q5,FTX,comment,N,NEUTRAL,3,About Wormhole hack,,read,pre,0,249.56451612903223,0
+823,iyi47zx,FTX,comment,N,NEUTRAL,1,Shady exchanges generally,,read,post,0,1168.3387096774193,0
+824,hhkoi4l,FTX,comment,N,NEUTRAL,3,About Binance.US,,read,pre,0,249.56451612903223,0
+825,ds2haw9,Centra,comment,N,NEUTRAL,2,"General adoption, Centra unnamed",,read,pre,0,4.255555555555556,0
+826,j0umv5l,FTX,comment,N,NEUTRAL,3,Bot message on Binance Coin,,read,post,1,110.25396825396824,0
+827,dduu4we,OneCoin,comment,N,NEUTRAL,1,"Scams generally, OneCoin unnamed",,read,pre,1,6.206349206349207,0
+828,gx1jjgy,Celsius,comment,N,NEUTRAL,3,Energy production comment,,read,pre,0,233.70967741935485,0
+829,dro82ha,Centra,comment,N,NEUTRAL,2,"About Monaco, comparison only",someone who knows a bit about Monaco,read,pre,1,1.0,0
+830,gzqgiyq,OneCoin,comment,N,NEUTRAL,2,Generic joke,,read,post,1,17.666666666666668,0
+831,dmr5c4a,Centra,comment,Y,WARNING,3,Suspects Centra scam due to odd airdrop,Centra seems like it may be a scam,read,pre,1,1.0,0
+832,gpnxykr,OneCoin,comment,N,NEUTRAL,2,"List discussion, other incidents",,read,post,1,17.666666666666668,0
+833,gyl2ylw,OneCoin,comment,N,NEUTRAL,2,Rugpull joke,,read,post,0,54.46774193548387,0
+834,h1vv5rk,Celsius,comment,N,NEUTRAL,3,Off-topic,,read,pre,0,233.70967741935485,0
+835,iwiup8a,Celsius,comment,N,NEUTRAL,2,About Bitconnect and ponzis generally,,read,post,1,65.60317460317461,0
+836,j2s9d2w,OneCoin,comment,N,NEUTRAL,2,Ponzi definition debate,,read,post,1,17.666666666666668,0
+837,yo6vbm,FTX,post,Y,WARNING,3,"Argues FTX insolvent, urges users get off",GTFO FTX and BINANCE,read,pre,1,19.65079365079365,0
+838,dswz0bm,OneCoin,comment,N,NEUTRAL,2,Sticky suggestion,,read,pre,1,6.206349206349207,0
+839,j0qydyn,FTX,comment,Y,AFTERMATH,2,Discusses Fried (SBF) arrested,Fried being arrested,read,post,0,1168.3387096774193,0
+840,h3xasxl,FTX,comment,N,NEUTRAL,3,Insult,,read,pre,0,249.56451612903223,0
+841,j51rf4n,FTX,comment,N,NEUTRAL,1,"Bankruptcy remark, no FTX named",,read,post,1,110.25396825396824,0
+842,hw95syo,FTX,comment,N,NEUTRAL,3,Joke,,read,pre,0,249.56451612903223,0
+843,iedkmmj,FTX,comment,N,NEUTRAL,1,"Withdrawals fine, platform unnamed",,read,pre,1,19.65079365079365,0
+844,izqkgc6,Celsius,comment,N,NEUTRAL,3,Advice off-topic,,read,post,0,494.0161290322581,0
+845,jyro3gl,OneCoin,comment,Y,AFTERMATH,1,Remarks on huge scam and hiding founder,This is a pretty huge scam,read,post,1,17.666666666666668,0
+846,ivdng0m,FTX,comment,N,NEUTRAL,2,Exchanges generally,,read,pre,0,249.56451612903223,1
+847,iwsokga,FTX,comment,N,NEUTRAL,1,Exchange unnamed,,read,post,0,1168.3387096774193,1
+848,drgfcuq,Centra,comment,N,NEUTRAL,3,Government comment,,read,pre,1,1.0,0
+849,j61rrzl,FTX,comment,Y,AFTERMATH,2,Discusses charges and parents' role in fraud,his parents absolutely played a role in this fraud,read,post,1,110.25396825396824,0
+850,wsh2gk,Celsius,post,Y,AFTERMATH,2,Lists Celsius among firms that already collapsed,"end up with the likes of Celsius, Voyager",read,post,1,65.60317460317461,0
+851,ifzk861,Celsius,comment,N,NEUTRAL,1,"Withdrawals reopening, platform unnamed",,read,post,1,65.60317460317461,0
+852,e22cyc,OneCoin,post,Y,AFTERMATH,3,OneCoin lawyer convicted,OneCoin scam lawyer gets convicted for money laundering,read,post,1,17.666666666666668,1
+853,if87mgv,OneCoin,comment,Y,AFTERMATH,1,FBI top 10 refers to OneCoin founder,diversity in the FBI top 10,read,post,0,54.46774193548387,1
+854,h6438vr,Celsius,comment,N,NEUTRAL,3,Joke,,read,pre,0,233.70967741935485,0
+855,t0vzwx,Celsius,post,N,NEUTRAL,2,DeFi complexity; Celsius aside only,,read,pre,1,18.857142857142858,0
+856,ihqeieh,Celsius,comment,Y,AFTERMATH,3,Celsius court filing and bankruptcy creditor issues,Alex Mashinsky said in a court filing,read,post,1,65.60317460317461,0
+857,dmfr2uf,OneCoin,comment,N,NEUTRAL,3,Correlation question,,read,pre,1,6.206349206349207,0
+858,hhsb0bh,Celsius,comment,N,NEUTRAL,1,Subject unnamed,,read,pre,0,233.70967741935485,0
+859,dqd512n,Centra,comment,N,NEUTRAL,3,Other coins,,read,pre,0,4.255555555555556,0
+860,r1wvki,OneCoin,post,N,NEUTRAL,2,Hypothetical rug pull in top 50,,read,post,1,17.666666666666668,1
+861,dpya93w,Centra,comment,N,NEUTRAL,2,"Crypto card tax, Centra unnamed",,read,pre,1,1.0,0
+862,dwu4suq,Centra,comment,N,NEUTRAL,2,About Binance,,read,post,1,3.523809523809524,0
+863,drpaltf,Centra,comment,N,NEUTRAL,2,Tax question,,read,pre,0,4.255555555555556,0
+864,huo5ots,FTX,comment,N,NEUTRAL,3,Regulation argument,,read,pre,1,19.65079365079365,1
+865,ds0uavh,Centra,comment,N,NEUTRAL,1,"Video comment, unnamed",,read,pre,1,1.0,0
+866,ixamlok,FTX,comment,N,NEUTRAL,3,Vague comment,,read,post,0,1168.3387096774193,0
+867,ds2u955,Centra,comment,N,NEUTRAL,2,Vague,,read,pre,0,4.255555555555556,0
+868,i8ryf7h,Celsius,comment,N,NEUTRAL,1,Unnamed scammer CEO,,read,pre,1,18.857142857142858,0
+869,ihkae4q,Celsius,comment,N,NEUTRAL,1,Unnamed scammy project,,read,post,1,65.60317460317461,0
+870,dnbc2oa,Centra,comment,Y,PROMOTION,2,Enthusiastic praise of Centra,now we have real proof what Centra stands for,read,pre,0,4.255555555555556,0
+871,h55op72,FTX,comment,N,NEUTRAL,3,About Goldman Sachs,,read,pre,1,19.65079365079365,0
+872,hi3ijba,Celsius,comment,N,NEUTRAL,3,Transfer advice,,read,pre,1,18.857142857142858,1
+873,e843syd,OneCoin,comment,N,NEUTRAL,2,Vague question,,read,pre,0,18.41935483870968,0
+874,iwp960p,FTX,comment,Y,AFTERMATH,2,"Calls SBF scammer, punishment talk post-collapse",dirty scammers like SBF,read,post,1,110.25396825396824,1
+875,ky1bc55,OneCoin,comment,N,NEUTRAL,1,"Fund tracing, unnamed",,read,post,0,54.46774193548387,0
+876,djnltvh,OneCoin,comment,N,NEUTRAL,3,Joke,,read,pre,0,18.41935483870968,1
+877,icshobb,Celsius,comment,N,NEUTRAL,2,Vague,,read,post,0,494.0161290322581,1
+878,hhr9ggj,OneCoin,comment,N,NEUTRAL,1,Unnamed scam chick reference,,read,post,1,17.666666666666668,0
+879,jelyc69,Celsius,comment,N,NEUTRAL,1,Lost money in unnamed debacle,,read,post,1,65.60317460317461,0
+880,gnhouac,Celsius,comment,N,NEUTRAL,1,"Interest rates generally, Celsius unnamed",,read,pre,1,18.857142857142858,1
+881,l8ire1p,Celsius,comment,Y,AFTERMATH,3,"Lost savings in Celsius crash, final payout",My final payout was $8k.,read,post,1,65.60317460317461,0
+882,dpyb1ze,Centra,comment,Y,PROMOTION,1,Advocates spending via Centra-like cards,use TenX or Centra or whatever card,read,pre,0,4.255555555555556,0
+883,dn2iyvc,Centra,comment,N,NEUTRAL,1,"Unnamed card project, uncertain stance",,read,pre,1,1.0,0
+884,hkg5set,Celsius,comment,N,NEUTRAL,2,Passive income remark,,read,pre,1,18.857142857142858,0
+885,h9e7zlk,OneCoin,comment,N,NEUTRAL,1,Unnamed scam,,read,post,1,17.666666666666668,1
+886,h0jn66i,Celsius,comment,N,NEUTRAL,3,About Compound,,read,pre,0,233.70967741935485,1
+887,hhpn20q,OneCoin,comment,N,NEUTRAL,1,Generic ponzi remark,,read,post,1,17.666666666666668,1
+888,icgi5qz,Celsius,comment,N,NEUTRAL,3,About Tether,,read,post,1,65.60317460317461,0
+889,62f7o1,OneCoin,post,Y,WARNING,2,Calls OneCoin Ponzi with doubling promise,the Ponzi OneCoin promised investors they'd double,read,pre,1,6.206349206349207,0
+890,jibd2de,Centra,comment,N,NEUTRAL,3,About SafeMoon,,read,post,0,28.64516129032258,0
+891,gy7main,FTX,comment,N,NEUTRAL,3,Off-topic,,read,pre,0,249.56451612903223,0
+892,hune9u3,FTX,comment,N,NEUTRAL,3,About Monero joke,,read,pre,0,249.56451612903223,1
+893,hwrpwez,FTX,comment,N,NEUTRAL,3,Off-topic,,read,pre,0,249.56451612903223,1
+894,dwu4fec,Centra,comment,N,NEUTRAL,3,About Binance listings and Ripple,,read,post,1,3.523809523809524,1
+895,scbvvx,FTX,post,Y,NEUTRAL,3,Plain news about FTX CEO and Solana,FTX CEO defends Solana following latest network outage,read,pre,0,249.56451612903223,0
+896,mf3pxuq,Centra,comment,N,NEUTRAL,1,"Scam vibes from article, project unnamed",,read,post,1,3.523809523809524,1
+897,ijmkkih,FTX,comment,N,NEUTRAL,1,"Excitement, project unnamed",,read,pre,0,249.56451612903223,0
+898,ds2lwcr,Centra,comment,N,NEUTRAL,3,About Costco liquor,,read,pre,0,4.255555555555556,0
+899,ds384ad,Centra,comment,Y,PROMOTION,1,Likely praises Centra card real-world use,It is good to see crypto is coming out,read,pre,0,4.255555555555556,1
+900,dsxsnwx,OneCoin,comment,N,NEUTRAL,3,About Dash,,read,pre,0,18.41935483870968,0
+901,jxrltko,OneCoin,comment,N,NEUTRAL,3,General greed remark,,read,post,0,54.46774193548387,0
+902,gylx097,OneCoin,comment,N,NEUTRAL,3,"General investing, Polkadot",,read,post,0,54.46774193548387,1
+903,izchovq,Centra,comment,N,NEUTRAL,3,Automated bot message,,read,post,1,3.523809523809524,0
+904,h5gm4rh,Celsius,comment,N,NEUTRAL,2,Staking lock comment,,read,pre,0,233.70967741935485,1
+905,hgmvl08,Celsius,comment,N,NEUTRAL,1,"Withdrawal experience, platform unnamed",,read,pre,1,18.857142857142858,1
+906,k0ewv6f,FTX,comment,N,NEUTRAL,3,About Justin Sun,,read,post,1,110.25396825396824,0
+907,hhyil5m,FTX,comment,N,NEUTRAL,3,Off-topic,,read,pre,0,249.56451612903223,1
+908,dpywojc,Centra,comment,N,NEUTRAL,2,Merchant fees generally,,read,pre,1,1.0,0
+909,hu8n84q,FTX,comment,N,NEUTRAL,3,About SOL,,read,pre,0,249.56451612903223,0
+910,dmy2j4z,Centra,comment,Y,PROMOTION,3,Invites joining Centra subreddit,Join us on r/CentraTech while it's still,read,pre,0,4.255555555555556,1
+911,jyrfitm,OneCoin,comment,Y,AFTERMATH,2,Compares OneCoin founder's $4B scam to Theranos,$4 billion is insanity.,read,post,0,54.46774193548387,0
+912,k0eq4mn,OneCoin,comment,N,NEUTRAL,1,Generic scammer comeuppance,,read,post,1,17.666666666666668,0
+913,jn9y0kz,Celsius,comment,N,NEUTRAL,3,Off-topic,,read,post,0,494.0161290322581,0
+914,iyl4nyt,FTX,comment,N,NEUTRAL,1,"Joke, FTX not named",,read,post,0,1168.3387096774193,0
+915,7mpjul,Centra,post,N,NEUTRAL,2,About Cryptopay; Centra comparison only,It's a competitor to TenX and Centra,read,pre,1,1.0,0
+916,igm4bet,Celsius,comment,N,NEUTRAL,3,About Voyager and Coinbase,,read,post,1,65.60317460317461,0
+917,dgxp9av,OneCoin,comment,N,NEUTRAL,1,Fighting unnamed scammers,,read,pre,1,6.206349206349207,0
+918,dfd4zqu,OneCoin,comment,N,NEUTRAL,3,Consensus debate,,read,pre,0,18.41935483870968,1
+919,1knsued,FTX,post,Y,AFTERMATH,3,FTX bankruptcy repayments,FTX Will Hand Out Over $5 Billion in Bankruptcy Repayments,read,post,1,110.25396825396824,0
+920,ilfqlxb,Celsius,comment,N,NEUTRAL,3,Macro bear market factors,,read,post,0,494.0161290322581,0
+921,gnijb3w,Celsius,comment,N,NEUTRAL,3,Moons question,,read,pre,0,233.70967741935485,1
+922,nd5tj2p,Celsius,comment,Y,NEUTRAL,2,"Warns of phishing impersonating Celsius, not project itself",its not really from Celsius,read,post,1,65.60317460317461,0
+923,gpoqa1i,OneCoin,comment,N,NEUTRAL,3,About Eve Online,,read,post,1,17.666666666666668,1
+924,j1uf1wk,FTX,comment,N,NEUTRAL,1,Unnamed fraudster,,read,post,1,110.25396825396824,1
+925,7964cn,Centra,post,Y,WARNING,2,Article on ICO problems focused on Centra,NYTimes article on problems with ICOs (focused on Centra ICO),read,pre,0,4.255555555555556,1
+926,dn62mms,Centra,comment,N,NEUTRAL,3,Rate comment,,read,pre,0,4.255555555555556,1
+927,jiaykks,Centra,comment,N,NEUTRAL,1,"Hodl comment, unnamed",,read,post,0,28.64516129032258,0
+928,k72boue,Celsius,comment,N,NEUTRAL,3,Consumerism remark,,read,post,0,494.0161290322581,0
+929,dybogzy,Centra,comment,N,NEUTRAL,3,About Aion,,read,post,0,28.64516129032258,0
+930,7o1lwc,OneCoin,post,N,NEUTRAL,2,"About BTC, OneCoin comparison",,read,pre,1,6.206349206349207,0
+931,ixp86q9,FTX,comment,N,NEUTRAL,2,About coindesk reporting,,read,post,0,1168.3387096774193,1
+932,keekqnf,Centra,comment,N,NEUTRAL,3,Vague,,read,post,0,28.64516129032258,0
+933,aztfv2,OneCoin,post,Y,AFTERMATH,3,OneCoin mastermind arrested,OneCoin Ponzi Scheme Mastermind Arrested,read,post,1,17.666666666666668,1
+934,hiuzguk,Celsius,comment,N,NEUTRAL,3,About a game,,read,pre,0,233.70967741935485,0
+935,ih6048a,Celsius,comment,N,NEUTRAL,1,"Losses on unnamed project, Luna mention",,read,post,1,65.60317460317461,1
+936,dwufnoe,Centra,comment,N,NEUTRAL,3,RBI tweet bot,,read,post,0,28.64516129032258,1
+937,k4oedrw,FTX,comment,N,NEUTRAL,3,Vague,,read,post,0,1168.3387096774193,0
+938,ds2pq8z,Centra,comment,N,NEUTRAL,2,General crypto payment praise,,read,pre,1,1.0,0
+939,dwu1f5w,Centra,comment,N,NEUTRAL,2,About Binance listing scam coins,,read,post,1,3.523809523809524,0
+940,gdcqen8,Celsius,comment,N,NEUTRAL,3,Price question,,read,pre,1,18.857142857142858,1
+941,j9bcczf,OneCoin,comment,N,NEUTRAL,1,"Joke, OneCoin unnamed",,read,post,0,54.46774193548387,1
+942,ddyvfaf,OneCoin,comment,N,NEUTRAL,2,Unnamed knock-off paypal,,read,pre,0,18.41935483870968,1
+943,hcun4ss,FTX,comment,Y,PROMOTION,2,"Offers proof FTX BTC withdrawable, not hacked",I'll post proof here,read,pre,1,19.65079365079365,1
+944,jd7drld,OneCoin,comment,N,NEUTRAL,3,Joke,,read,post,0,54.46774193548387,0
+945,ds2ovji,Centra,comment,N,NEUTRAL,3,Market cap comment,,read,pre,0,4.255555555555556,0
+946,dsv8rvr,OneCoin,comment,N,NEUTRAL,3,Upvote,,read,pre,0,18.41935483870968,1
+947,lou0scu,FTX,comment,N,NEUTRAL,1,"Prosecutor remark, unnamed",,read,post,1,110.25396825396824,1
+948,jum5kqs,OneCoin,comment,N,NEUTRAL,3,Generic advice,,read,post,0,54.46774193548387,0
+949,fxgx7p6,Celsius,comment,N,NEUTRAL,1,"Card order, platform unnamed",,read,pre,0,233.70967741935485,0
+950,ix7ded1,FTX,comment,N,NEUTRAL,1,"Political donations, unnamed",,read,post,0,1168.3387096774193,1
+951,dsum8t8,OneCoin,comment,N,NEUTRAL,3,About Chain.group,,read,pre,1,6.206349206349207,0
+952,iw4ba21,FTX,comment,N,NEUTRAL,1,Speculation on unnamed person fleeing,,read,post,1,110.25396825396824,0
+953,hp3x8ap,FTX,comment,N,NEUTRAL,3,About Loopring wallet,,read,pre,1,19.65079365079365,1
+954,i8kig9p,Celsius,comment,N,NEUTRAL,3,About Nexo,,read,pre,0,233.70967741935485,1
+955,j0r47ap,OneCoin,comment,N,NEUTRAL,1,Generic ponzi claim,,read,post,1,17.666666666666668,0
+956,hislcka,FTX,comment,N,NEUTRAL,3,Crypto morality,,read,pre,0,249.56451612903223,0
+957,dqece73,Centra,comment,N,NEUTRAL,2,Unnamed coin quiz,,read,pre,0,4.255555555555556,1
+958,ic12y5m,FTX,comment,Y,AFTERMATH,2,"Calls SBF 'Bankman-Fraud', past actions",Read about Sam Bankman-Fraud,read,pre,1,19.65079365079365,0
+959,k9v9xbv,FTX,comment,N,NEUTRAL,3,Sub behavior remark,,read,post,1,110.25396825396824,0
+960,ihpjkeb,Celsius,comment,N,NEUTRAL,3,Token value remark,,read,post,1,65.60317460317461,1
+961,dsz9hov,Centra,comment,N,NEUTRAL,3,Bot message,,read,pre,0,4.255555555555556,1
+962,ivpgrql,FTX,comment,N,NEUTRAL,1,Unnamed person running scam,,read,post,1,110.25396825396824,0
+963,gykq58e,OneCoin,comment,N,NEUTRAL,3,Documentary question generic,,read,post,0,54.46774193548387,0
+964,i8fwr6g,FTX,comment,N,NEUTRAL,1,"Disaster, unnamed",,read,pre,0,249.56451612903223,1
+965,idtk5pm,Centra,comment,N,NEUTRAL,3,51% attack debate,,read,post,1,3.523809523809524,0
+966,jzeo9gq,Celsius,comment,Y,AFTERMATH,3,Mashinsky getting punished after Celsius,Glad to see Machinsky finally get what’s coming,read,post,1,65.60317460317461,1
+967,idr3t8p,Centra,comment,N,NEUTRAL,3,About log4j,,read,post,0,28.64516129032258,1
+968,ds3qk3r,Centra,comment,N,NEUTRAL,2,XRP beer purchase debate,,read,pre,0,4.255555555555556,1
+969,hby77m0,Celsius,comment,N,NEUTRAL,3,About SOL,,read,pre,1,18.857142857142858,0
+970,dwwzbdq,Centra,comment,N,NEUTRAL,1,Unnamed token SEC case,,read,post,1,3.523809523809524,1
+971,dgxz1f9,OneCoin,comment,N,NEUTRAL,3,Vague,,read,pre,0,18.41935483870968,1
+972,ghhgsca,Celsius,comment,N,NEUTRAL,3,"About UNI, AXN, HEX, CEL",,read,pre,0,233.70967741935485,1
+973,796gkg,Centra,post,Y,WARNING,3,"Red flags on Centra team, fake card doubts",Be Careful with Centra / Celebrity-endorsed ICO's!,read,pre,1,1.0,0
+974,fi49ofk,OneCoin,comment,N,NEUTRAL,2,Generic shitcoin claim,,read,post,1,17.666666666666668,0
+975,dn7w48f,Centra,comment,N,NEUTRAL,1,"Card comparison, unnamed",,read,pre,0,4.255555555555556,1
+976,7wg2a1,Centra,post,Y,NEUTRAL,3,Bot event list including Centra listing,Centra (CTR) - Listing on Top Exchange,read,pre,0,4.255555555555556,0
+977,jiepfqu,Centra,comment,N,NEUTRAL,2,About SafeMoon/Karony entity,,read,post,0,28.64516129032258,0
+978,ivaoc8w,OneCoin,comment,N,NEUTRAL,3,About Adele Spitzeder,,read,post,1,17.666666666666668,1
+979,k07xhre,Centra,comment,N,NEUTRAL,2,Generic advice,,read,post,1,3.523809523809524,0
+980,if1mxew,FTX,comment,N,NEUTRAL,1,"Generic exchange warning, FTX unnamed",,read,pre,1,19.65079365079365,0
+981,i4parzm,Celsius,comment,N,NEUTRAL,3,About BUSD,,read,pre,1,18.857142857142858,0
+982,i9pempv,FTX,comment,N,NEUTRAL,1,Unnamed person on yield farming,,read,pre,1,19.65079365079365,1
+983,gym8n0u,OneCoin,comment,N,NEUTRAL,3,Vague,,read,post,0,54.46774193548387,0
+984,js0t8rm,Celsius,comment,N,NEUTRAL,3,Joke,,read,post,0,494.0161290322581,0
+985,dyby98u,Centra,comment,N,NEUTRAL,3,Gaming coin question,,read,post,0,28.64516129032258,0
+986,k0f6qgy,Celsius,comment,N,NEUTRAL,3,"Generic thanks, nothing ties it to Celsius",Thanks for the update Sir.. This post,read,post,0,494.0161290322581,0
+987,ds2m2hb,Centra,comment,Y,NEUTRAL,1,"Technical point on crypto-priced credit, likely the card, no stance",you pay with *credit denominated in crypto*,read,pre,0,4.255555555555556,1
+988,dwqg55d,Centra,comment,N,NEUTRAL,3,"Promotes a different service, MyWish, not Centra",I'll recommend you [MyWish],read,post,0,28.64516129032258,0
+989,i4pcl78,Celsius,comment,N,NEUTRAL,3,"Bare request for a source, no project content",How so? Do you have source ?,read,pre,0,233.70967741935485,0
+990,dp0f95o,Centra,comment,Y,NEUTRAL,1,"Wait-and-see on app and card delivery, mildly hopeful",So let's wait and see whether they deliver,read,pre,0,4.255555555555556,1
+991,igtnqnc,Celsius,comment,Y,AFTERMATH,1,Discusses terms-of-service move already pulled on customers,slip this in their TOS for new customers,read,post,0,494.0161290322581,1
+992,ivl5xqg,FTX,comment,N,NEUTRAL,2,"About CZ and market prices, not FTX itself",CZ is a market manipulator in all senses,read,post,0,1168.3387096774193,0
+993,icvtt4w,Celsius,comment,N,NEUTRAL,3,About a person who points out scams generally,He points out scams. Some of them,read,post,1,65.60317460317461,0
+994,iolnh13,FTX,comment,N,NEUTRAL,3,"Praise for a post, no FTX content",Great to see some quality analysis,read,pre,0,249.56451612903223,0
+995,icfzznt,Celsius,comment,N,NEUTRAL,3,General stablecoin market comment,Stablecoins have brought in the funds for,read,post,0,494.0161290322581,1
+996,k70t5hj,Celsius,comment,N,NEUTRAL,3,General comment on spending BTC,if you traded your BTC for things,read,post,0,494.0161290322581,0
+997,dwu94by,Centra,comment,N,NEUTRAL,2,"About Bitconnect and live projects, Centra not mentioned","Bitconnects value came from the ""lending"" ponzi",read,post,1,3.523809523809524,0
+998,jyq2evs,OneCoin,comment,Y,AFTERMATH,1,"Joke about the wanted fugitive, implies collapse happened",The world’s most wanted woman is Margot,read,post,0,54.46774193548387,0
+999,ds2nbs7,Centra,comment,Y,NEUTRAL,1,Neutral view on card as temporary payment solution,This is just a temporary solution.,read,pre,0,4.255555555555556,0
+1000,iyagtxy,Celsius,comment,Y,AFTERMATH,2,Lists collapses including Celsius as past CeFi failures,"You forgot the collapse of Hodlnaut, another",read,post,0,494.0161290322581,0
