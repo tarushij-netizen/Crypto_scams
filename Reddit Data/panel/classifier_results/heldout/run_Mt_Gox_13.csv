@@ -1,0 +1,157 @@
+set_id,variant,seed,exchange,role,t0,week,source,n_messages,n_pred_warning,sum_prob
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,0,panel,218,38,46.429
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,0,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,1,panel,327,121,117.25
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,1,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,2,panel,429,127,134.459
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,2,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,3,panel,305,81,86.278
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,3,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,4,panel,155,40,42.548
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,4,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,5,panel,233,70,69.563
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,5,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,6,panel,186,53,59.153
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,6,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,7,panel,97,17,20.19
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,7,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,8,panel,195,50,55.618
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,8,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,9,panel,209,54,57.877
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,9,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,10,panel,339,98,103.192
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,10,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,11,panel,404,84,94.87
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,11,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,12,panel,257,63,64.898
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,12,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,13,panel,808,210,223.602
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,13,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,14,panel,652,123,141.458
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,14,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,15,panel,1252,232,272.874
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,15,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,16,panel,1061,182,214.457
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,16,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,17,panel,888,187,204.833
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,17,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,18,panel,449,85,91.03
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,18,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,19,panel,554,115,127.632
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,19,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,20,panel,285,58,63.711
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,20,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,21,panel,397,110,119.111
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,21,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,22,panel,417,116,121.255
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,22,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,23,panel,341,105,108.563
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,23,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,24,panel,561,190,190.923
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,24,own,0,0,0.0
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,25,panel,575,229,233.754
+Mt. Gox,main,13,Mt. Gox,case,2014-02-07,25,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,0,panel,62,6,7.087
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,0,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,1,panel,94,23,21.55
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,1,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,2,panel,150,22,25.78
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,2,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,3,panel,191,18,24.791
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,3,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,4,panel,103,10,14.127
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,4,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,5,panel,120,22,24.073
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,5,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,6,panel,110,16,18.425
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,6,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,7,panel,90,8,10.188
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,7,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,8,panel,112,13,14.963
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,8,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,9,panel,136,23,25.961
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,9,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,10,panel,212,20,28.393
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,10,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,11,panel,418,42,58.94
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,11,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,12,panel,351,37,45.496
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,12,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,13,panel,613,75,97.724
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,13,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,14,panel,499,31,45.958
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,14,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,15,panel,1355,280,307.412
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,15,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,16,panel,628,68,90.503
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,16,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,17,panel,587,90,98.636
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,17,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,18,panel,333,37,46.974
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,18,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,19,panel,475,50,65.386
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,19,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,20,panel,200,11,17.033
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,20,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,21,panel,212,17,21.365
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,21,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,22,panel,310,27,38.675
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,22,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,23,panel,262,18,26.518
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,23,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,24,panel,348,49,59.458
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,24,own,0,0,0.0
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,25,panel,326,51,59.539
+Mt. Gox,main,13,Bitstamp,control,2014-02-07,25,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,0,panel,217,27,34.501
+Mt. Gox,main,13,Coinbase,control,2014-02-07,0,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,1,panel,217,34,38.316
+Mt. Gox,main,13,Coinbase,control,2014-02-07,1,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,2,panel,278,53,58.604
+Mt. Gox,main,13,Coinbase,control,2014-02-07,2,own,1,0,0.322
+Mt. Gox,main,13,Coinbase,control,2014-02-07,3,panel,315,46,55.315
+Mt. Gox,main,13,Coinbase,control,2014-02-07,3,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,4,panel,298,60,64.186
+Mt. Gox,main,13,Coinbase,control,2014-02-07,4,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,5,panel,246,57,56.35
+Mt. Gox,main,13,Coinbase,control,2014-02-07,5,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,6,panel,227,36,41.827
+Mt. Gox,main,13,Coinbase,control,2014-02-07,6,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,7,panel,159,35,35.47
+Mt. Gox,main,13,Coinbase,control,2014-02-07,7,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,8,panel,246,43,43.487
+Mt. Gox,main,13,Coinbase,control,2014-02-07,8,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,9,panel,413,78,82.787
+Mt. Gox,main,13,Coinbase,control,2014-02-07,9,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,10,panel,372,52,58.688
+Mt. Gox,main,13,Coinbase,control,2014-02-07,10,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,11,panel,819,115,129.919
+Mt. Gox,main,13,Coinbase,control,2014-02-07,11,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,12,panel,900,129,150.401
+Mt. Gox,main,13,Coinbase,control,2014-02-07,12,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,13,panel,1491,363,379.366
+Mt. Gox,main,13,Coinbase,control,2014-02-07,13,own,5,5,4.616
+Mt. Gox,main,13,Coinbase,control,2014-02-07,14,panel,1359,293,318.081
+Mt. Gox,main,13,Coinbase,control,2014-02-07,14,own,0,0,0.0
+Mt. Gox,main,13,Coinbase,control,2014-02-07,15,panel,3199,650,726.576
+Mt. Gox,main,13,Coinbase,control,2014-02-07,15,own,35,14,13.475
+Mt. Gox,main,13,Coinbase,control,2014-02-07,16,panel,2007,336,371.47
+Mt. Gox,main,13,Coinbase,control,2014-02-07,16,own,369,81,85.31
+Mt. Gox,main,13,Coinbase,control,2014-02-07,17,panel,1565,250,286.814
+Mt. Gox,main,13,Coinbase,control,2014-02-07,17,own,426,107,115.482
+Mt. Gox,main,13,Coinbase,control,2014-02-07,18,panel,1621,240,284.77
+Mt. Gox,main,13,Coinbase,control,2014-02-07,18,own,395,151,150.699
+Mt. Gox,main,13,Coinbase,control,2014-02-07,19,panel,1464,311,337.073
+Mt. Gox,main,13,Coinbase,control,2014-02-07,19,own,831,340,345.726
+Mt. Gox,main,13,Coinbase,control,2014-02-07,20,panel,757,103,122.909
+Mt. Gox,main,13,Coinbase,control,2014-02-07,20,own,315,127,123.548
+Mt. Gox,main,13,Coinbase,control,2014-02-07,21,panel,763,96,114.384
+Mt. Gox,main,13,Coinbase,control,2014-02-07,21,own,254,68,73.474
+Mt. Gox,main,13,Coinbase,control,2014-02-07,22,panel,1164,141,175.09
+Mt. Gox,main,13,Coinbase,control,2014-02-07,22,own,312,64,69.723
+Mt. Gox,main,13,Coinbase,control,2014-02-07,23,panel,874,132,149.103
+Mt. Gox,main,13,Coinbase,control,2014-02-07,23,own,306,71,75.032
+Mt. Gox,main,13,Coinbase,control,2014-02-07,24,panel,772,73,88.304
+Mt. Gox,main,13,Coinbase,control,2014-02-07,24,own,185,36,41.047
+Mt. Gox,main,13,Coinbase,control,2014-02-07,25,panel,829,133,153.767
+Mt. Gox,main,13,Coinbase,control,2014-02-07,25,own,108,30,29.401

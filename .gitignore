@@ -18,3 +18,8 @@ venv/
 **/checkpoint-*/
 *.safetensors
 *.pt
+
+**/classifier_results/final_model/
+**/mentions_*.csv.gz
+*.zst
+**/dissent_sample.csv
